@@ -321,13 +321,21 @@ export default function HomePage() {
     <div className="flex h-screen w-full flex-col bg-slate-950 text-slate-50 transition-colors duration-300">
       <ToastHost toasts={toasts} onDismiss={dismissToast} />
 
-      {/* Main Content & Sidebar Layout */}
-      <div className="flex flex-1 overflow-hidden">
+      <Header
+        title={selectedFolder || "Todas as Pastas"}
+        subtitle={headerSubtitle}
+        queryInput={queryInput}
+        setQueryInput={setQueryInput}
+        onSearch={handleSearch}
+        onToggleSidebar={() => setIsSidebarOpen(true)}
+      />
+
+      <div className="flex min-h-0 flex-1 overflow-hidden">
 
       {/* Sidebars Container */}
       <div className={`
         ${isSidebarOpen ? "fixed inset-0 z-50 flex bg-black/60 backdrop-blur-sm xl:hidden" : "hidden"} 
-        xl:static xl:z-auto xl:flex xl:bg-transparent border-r border-slate-800/60
+        xl:static xl:z-auto xl:flex xl:shrink-0 xl:bg-transparent border-r border-slate-800/60
       `} onClick={() => setIsSidebarOpen(false)}>
         <div 
           className="flex h-full overflow-x-auto bg-slate-950 shadow-2xl xl:shadow-none"
@@ -370,33 +378,22 @@ export default function HomePage() {
       </div>
 
       {/* Main Content Area */}
-      <main className="flex-1 overflow-y-auto">
-        <Header
-          title={selectedFolder || "Todas as Pastas"}
-          subtitle={headerSubtitle}
-          queryInput={queryInput}
-          setQueryInput={setQueryInput}
-          onSearch={handleSearch}
-          onToggleSidebar={() => setIsSidebarOpen(true)}
-        />
-
-          <section className="mx-auto max-w-[1600px] px-5 pb-6 pt-8 sm:px-8">
+      <main className="min-w-0 flex-1 overflow-y-auto">
+          <section className="px-4 pb-6 pt-5 sm:px-6">
 
 
             {loading ? (
-              <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6">
+              <div className="grid gap-4 [grid-template-columns:repeat(auto-fill,minmax(240px,1fr))]">
                 {SKELETON_PLACEHOLDERS.map((index) => (
                   <div
                     key={index}
-                    className="animate-cascade overflow-hidden rounded-2xl bg-slate-900/60 p-4 shadow-sm ring-1 ring-slate-800/60 backdrop-blur"
+                    className="animate-cascade overflow-hidden rounded-2xl bg-slate-900/60 shadow-sm ring-1 ring-slate-800/60"
                     style={{ animationDelay: `${index * 60}ms` }}
                   >
-                    <div className="mb-3 h-40 overflow-hidden rounded-xl shimmer" />
-                    <div className="h-4 w-3/4 rounded-full bg-slate-800" />
-                    <div className="mt-2 h-3 w-1/2 rounded-full bg-slate-800" />
-                    <div className="mt-4 flex items-center gap-2">
-                      <div className="h-3 w-16 rounded-full bg-slate-800" />
-                      <div className="h-3 w-14 rounded-full bg-slate-800" />
+                    <div className="aspect-video w-full shimmer" />
+                    <div className="space-y-2 p-3">
+                      <div className="h-4 w-3/4 rounded-full bg-slate-800" />
+                      <div className="h-3 w-1/2 rounded-full bg-slate-800" />
                     </div>
                   </div>
                 ))}
@@ -406,81 +403,70 @@ export default function HomePage() {
                 Nenhum vídeo encontrado. Verifique o MEDIA_ROOT e clique em Reindexar.
               </div>
             ) : (
-              <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6">
+              <div className="grid gap-4 [grid-template-columns:repeat(auto-fill,minmax(240px,1fr))]">
                 {videos.map((video, index) => (
                   <Link
                     key={video.id}
                     href={`/video?id=${video.id}`}
-                    className="group relative overflow-hidden rounded-2xl bg-slate-900/60 shadow-sm ring-1 ring-slate-800/60 transition-all duration-200 ease-in-out hover:-translate-y-0.5 hover:shadow-lg hover:ring-indigo-500/50"
+                    className="group relative flex flex-col overflow-hidden rounded-2xl bg-slate-900/60 shadow-sm ring-1 ring-slate-800/60 transition-all duration-200 ease-in-out hover:-translate-y-0.5 hover:shadow-lg hover:ring-indigo-500/50"
                     style={{ animation: "cascadeFade 0.55s ease both", animationDelay: `${index * 60}ms` }}
                   >
-                    <div className="relative aspect-video w-full overflow-hidden rounded-t-2xl bg-black cursor-pointer">
+                    <div className="relative aspect-video w-full shrink-0 overflow-hidden bg-slate-950">
                       {video.thumbnail_url ? (
                         <img
                           src={resolveMediaUrl(video.thumbnail_url)}
                           alt={video.title}
-                          className="absolute inset-0 h-full w-full object-contain transition-transform duration-500 ease-out group-hover:scale-105"
+                          className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
                           loading="lazy"
                         />
                       ) : (
                         <>
                           <div className="absolute inset-0 bg-gradient-to-br from-slate-800 via-slate-900 to-slate-950" />
-                          <div className="absolute inset-0 flex items-center justify-center text-slate-500">
-                            <div className="flex h-12 w-12 items-center justify-center rounded-full bg-slate-800/80 shadow-sm ring-1 ring-slate-700/80">
-                              <PlayIcon className="h-5 w-5" aria-hidden />
+                          <div className="absolute inset-0 flex items-center justify-center">
+                            <div className="flex h-14 w-14 items-center justify-center rounded-full bg-slate-800/90 shadow-lg ring-1 ring-slate-600/80 transition-transform duration-200 group-hover:scale-110">
+                              <PlayIcon className="h-6 w-6 text-slate-300" aria-hidden />
                             </div>
                           </div>
                         </>
                       )}
-                      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/90 via-black/30 to-transparent" />
-                      <div className="absolute bottom-3 left-3 inline-flex items-center rounded-full bg-black/60 px-3 py-1 text-[11px] font-semibold uppercase tracking-wide text-slate-200 shadow-sm ring-1 ring-white/10 backdrop-blur">
-                        {video.type === "hls" ? "HLS" : "MP4"}
-                      </div>
-                      <div className="absolute bottom-3 right-3 inline-flex items-center rounded-full bg-black/60 px-2.5 py-1 text-[11px] font-semibold text-slate-200 shadow-sm ring-1 ring-white/10 backdrop-blur">
-                        {video.duration_ms ? formatTimeMs(video.duration_ms) : "--"}
+
+                      <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/95 via-black/50 to-transparent px-3 pb-3 pt-10">
+                        <h2 className="line-clamp-2 text-sm font-semibold leading-snug text-white transition-colors group-hover:text-indigo-300">
+                          {video.title}
+                        </h2>
+                        <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
+                          <span className="inline-flex rounded-full bg-black/50 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-slate-200 ring-1 ring-white/10">
+                            {video.type === "hls" ? "HLS" : "MP4"}
+                          </span>
+                          {video.duration_ms ? (
+                            <span className="inline-flex rounded-full bg-black/50 px-2 py-0.5 text-[10px] font-semibold text-slate-200 ring-1 ring-white/10">
+                              {formatTimeMs(video.duration_ms)}
+                            </span>
+                          ) : null}
+                          <span className="inline-flex rounded-full bg-black/50 px-2 py-0.5 text-[10px] font-medium text-slate-300 ring-1 ring-white/10">
+                            {formatFileSize(video.size_bytes)}
+                          </span>
+                        </div>
                       </div>
 
                       {activeWatchers[video.id] && activeWatchers[video.id].length > 0 && (
-                        <div className="absolute right-3 top-3 z-10 flex flex-col items-end gap-1.5 pointer-events-none">
-                          <div className="inline-flex items-center justify-center gap-1.5 rounded-full bg-indigo-500/95 px-2.5 py-1 text-[11px] font-bold text-white shadow-md ring-1 ring-white/20 backdrop-blur-md transition-all">
+                        <div className="absolute right-2 top-2 z-10 flex flex-col items-end gap-1.5 pointer-events-none">
+                          <div className="inline-flex items-center justify-center gap-1.5 rounded-full bg-indigo-500/95 px-2 py-0.5 text-[10px] font-bold text-white shadow-md ring-1 ring-white/20 backdrop-blur-md">
                             <span className="relative flex h-2 w-2">
                               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-200 opacity-75"></span>
                               <span className="relative inline-flex rounded-full h-2 w-2 bg-white"></span>
                             </span>
-                            Assistindo: {activeWatchers[video.id].length}
+                            {activeWatchers[video.id].length}
                           </div>
-
                           <div className="flex flex-col items-end gap-1 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                             {activeWatchers[video.id].map(ip => (
-                              <span key={ip} className="rounded-md bg-slate-900/80 px-2 py-0.5 text-[9px] font-mono font-medium text-slate-100 shadow-sm backdrop-blur">
+                              <span key={ip} className="rounded-md bg-slate-900/90 px-1.5 py-0.5 text-[9px] font-mono text-slate-100 backdrop-blur">
                                 {ip}
                               </span>
                             ))}
                           </div>
                         </div>
                       )}
-                    </div>
-
-                    <div className="relative space-y-2 p-4">
-                      <div className="space-y-1">
-                        <h2 className="line-clamp-2 text-base font-semibold tracking-tight text-slate-200 transition-colors duration-200 group-hover:text-indigo-400">
-                          {video.title}
-                        </h2>
-                        <p className="line-clamp-1 text-[11px] uppercase tracking-wide text-slate-500">
-                          {video.path}
-                        </p>
-                        <p className="line-clamp-2 text-xs text-slate-400 mt-1">
-                          {video.description && video.description.trim().length > 0
-                            ? video.description
-                            : "Sem descrição cadastrada."}
-                        </p>
-                      </div>
-
-                      <div className="flex items-center gap-2 text-[11px] text-slate-500">
-                        <span className="inline-flex items-center gap-1 rounded-full bg-slate-800/60 px-2 py-1 font-semibold text-slate-400 ring-1 ring-slate-700/60">
-                          {formatFileSize(video.size_bytes)}
-                        </span>
-                      </div>
                     </div>
                   </Link>
                 ))}

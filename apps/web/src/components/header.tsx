@@ -87,8 +87,8 @@ export function Header({ title = "Apogee", subtitle, queryInput, setQueryInput, 
     }, []);
 
     return (
-        <header className="sticky top-0 z-30 border-b border-slate-200/70 bg-white/80 backdrop-blur-md transition-all duration-200 ease-in-out dark:border-slate-900/50 dark:bg-slate-950/80">
-            <div className="mx-auto flex max-w-[1600px] flex-col gap-3 px-5 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-8">
+        <header className="z-30 shrink-0 border-b border-slate-200/70 bg-white/80 backdrop-blur-md transition-all duration-200 ease-in-out dark:border-slate-900/50 dark:bg-slate-950/80">
+            <div className="flex w-full flex-col gap-3 px-5 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-8">
                 <div className="flex items-center gap-3">
                     {onToggleSidebar && (
                         <button

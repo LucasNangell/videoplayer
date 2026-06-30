@@ -677,8 +677,8 @@ function VideoDetailContent() {
                             </div>
                         </aside>
 
-                        <div className="min-w-0 xl:pl-6 h-full min-h-0">
-                            <div className="h-full min-h-0 flex flex-col gap-5">
+                        <div className="min-h-0 min-w-0 h-full overflow-y-auto xl:pl-6">
+                            <div className="flex min-h-0 flex-col gap-5 pb-4">
                                 <div className="min-w-0">
                                     <VideoPlayer
                                         sourceUrl={sourceUrl}
