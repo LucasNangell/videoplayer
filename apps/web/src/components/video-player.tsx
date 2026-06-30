@@ -135,7 +135,7 @@ export function VideoPlayer({
   return (
     <div
       ref={containerRef}
-      className={`rounded-2xl border border-slate-200 bg-slate-900 shadow-sm group relative overflow-hidden ${isFullscreen ? 'fixed inset-0 z-50 rounded-none w-screen h-screen flex flex-row' : 'w-full p-3'}`}
+      className={`group relative overflow-hidden rounded-2xl border border-slate-800 bg-slate-900 shadow-2xl shadow-indigo-950/20 ${isFullscreen ? 'fixed inset-0 z-50 rounded-none w-screen h-screen flex flex-row' : 'w-full p-3'}`}
     >
       {/* Video Area */}
       <div className={`relative flex flex-col ${isFullscreen ? 'flex-1 h-full bg-black' : 'w-full'}`}>
@@ -157,7 +157,7 @@ export function VideoPlayer({
               <button
                 type="button"
                 onClick={() => onAddMarker(controllerRef.current?.getCurrentTimeMs() ?? 0)}
-                className="rounded-lg bg-brand-500 px-3 py-2 text-sm font-semibold text-white hover:bg-brand-700"
+                className="rounded-xl bg-indigo-600 px-3 py-2 text-sm font-semibold text-white transition-all duration-200 ease-in-out hover:-translate-y-0.5 hover:bg-indigo-700 hover:shadow-lg"
               >
                 Adicionar marcador
               </button>
@@ -169,7 +169,7 @@ export function VideoPlayer({
             <button
               type="button"
               onClick={toggleFullscreen}
-              className="rounded-lg border border-slate-600 bg-slate-800 px-3 py-2 text-sm font-medium text-slate-200 hover:bg-slate-700"
+              className="rounded-xl border border-slate-600 bg-slate-800 px-3 py-2 text-sm font-medium text-slate-200 transition-all duration-200 ease-in-out hover:-translate-y-0.5 hover:bg-slate-700 hover:shadow-lg"
             >
               Tela Cheia
             </button>

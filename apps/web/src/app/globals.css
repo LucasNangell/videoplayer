@@ -15,23 +15,24 @@
 .dark {
   color-scheme: dark;
   --mesh:
-    radial-gradient(120% 140% at 10% 10%, rgba(15, 23, 42, 0.95) 0%, rgba(30, 41, 59, 0.9) 35%, transparent 70%),
-    radial-gradient(120% 120% at 80% 20%, rgba(15, 23, 42, 0.9) 0%, rgba(30, 41, 59, 0.92) 40%, transparent 75%),
-    radial-gradient(160% 140% at 30% 90%, rgba(15, 23, 42, 0.9) 0%, rgba(30, 41, 59, 0.92) 38%, transparent 70%),
-    linear-gradient(135deg, #0f172a 0%, #1e293b 45%, #020617 100%);
+    radial-gradient(120% 140% at 10% 10%, rgba(2, 6, 23, 0.98) 0%, rgba(15, 23, 42, 0.95) 35%, transparent 70%),
+    radial-gradient(120% 120% at 80% 20%, rgba(2, 6, 23, 0.95) 0%, rgba(15, 23, 42, 0.92) 40%, transparent 75%),
+    radial-gradient(160% 140% at 30% 90%, rgba(2, 6, 23, 0.95) 0%, rgba(15, 23, 42, 0.92) 38%, transparent 70%),
+    linear-gradient(135deg, #020617 0%, #0f172a 45%, #020617 100%);
 }
 
 body {
-  min-height: 100vh;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
   background: var(--mesh);
   color: #0f172a;
   position: relative;
-  overflow-x: hidden;
   transition: color 0.3s ease, background 0.3s ease;
 }
 
 .dark body {
-  color: #f8fafc;
+  color: #f1f5f9;
 }
 
 body::before {
@@ -70,6 +71,12 @@ body::before {
 }
 
 .shimmer {
+  background: linear-gradient(90deg, #1e293b 25%, #334155 50%, #1e293b 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite linear;
+}
+
+:not(.dark) .shimmer {
   background: linear-gradient(110deg, #f4f7fb 8%, #e5ebf3 18%, #f4f7fb 33%);
   background-size: 200% 100%;
   animation: shimmer 1.05s ease-in-out infinite;
@@ -102,7 +109,93 @@ a {
   text-decoration: none;
 }
 
+/* Video.js dark overrides */
 .video-js {
   border-radius: 0.75rem;
   overflow: hidden;
+  background-color: transparent;
+}
+
+.video-js .vjs-control-bar {
+  background: transparent !important;
+  background-image: none !important;
+}
+
+.video-js .vjs-progress-holder {
+  height: 0.35em;
+}
+
+.video-js .vjs-play-progress,
+.video-js .vjs-slider-bar {
+  background-color: #6366f1 !important;
+}
+
+.video-js .vjs-load-progress {
+  background: rgba(99, 102, 241, 0.25) !important;
+}
+
+.video-js .vjs-play-progress::before {
+  color: #06b6d4 !important;
+}
+
+.video-js .vjs-big-play-button {
+  background-color: rgba(99, 102, 241, 0.85) !important;
+  border-color: rgba(99, 102, 241, 0.5) !important;
+}
+
+/* Marker timeline */
+.marker-timeline {
+  position: relative;
+}
+
+.marker-timeline::before {
+  content: "";
+  position: absolute;
+  left: 0.375rem;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  width: 2px;
+  background-color: #1e293b;
+  border-radius: 1px;
+}
+
+.marker-timeline-item {
+  position: relative;
+  padding-left: 1.25rem;
+}
+
+.marker-timeline-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 0.625rem;
+  height: 0.625rem;
+  border-radius: 9999px;
+  background-color: #334155;
+  border: 2px solid #1e293b;
+  z-index: 1;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.marker-timeline-item-active::before {
+  background-color: #34d399;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.3);
+}
+
+.marker-timeline-item-active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 0.625rem;
+  height: 0.625rem;
+  border-radius: 9999px;
+  background-color: #34d399;
+  animation: ping 1.5s cubic-bezier(0, 0, 0.2, 1) infinite;
+  opacity: 0.5;
+  z-index: 0;
 }

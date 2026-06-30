@@ -10,9 +10,9 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="pt-BR">
-      <body>
-        <ThemeProvider defaultTheme="light" storageKey="video-player-theme">
+    <html lang="pt-BR" className="dark" suppressHydrationWarning>
+      <body className="flex h-screen w-screen flex-col overflow-hidden">
+        <ThemeProvider defaultTheme="dark" storageKey="video-player-theme">
           {children}
         </ThemeProvider>
       </body>

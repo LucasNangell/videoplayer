@@ -565,17 +565,17 @@ function VideoDetailContent() {
     }
 
     return (
-        <main className="h-screen overflow-hidden px-4 py-4 md:px-6 md:py-5 transition-colors duration-300 dark:bg-slate-950">
+        <main className="h-screen overflow-hidden bg-slate-950 px-4 py-4 transition-colors duration-300 md:px-6 md:py-5">
             <ToastHost toasts={toasts} onDismiss={dismissToast} />
 
-            <section className="h-full w-full rounded-2xl border border-slate-200 bg-white/90 p-4 shadow-xl backdrop-blur-sm md:p-5 dark:border-slate-800 dark:bg-slate-900/90 flex flex-col overflow-hidden">
-                <header className="mb-4 shrink-0 flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 pb-4 dark:border-slate-800">
+            <section className="flex h-full w-full flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60 p-4 shadow-xl backdrop-blur-sm md:p-5">
+                <header className="mb-4 flex shrink-0 flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-4">
                     <div>
-                        <Link href="/" className="text-sm font-semibold text-brand-700 hover:text-brand-500 dark:text-brand-400 dark:hover:text-brand-300">
+                        <Link href="/" className="text-sm font-semibold text-indigo-400 transition-all duration-200 ease-in-out hover:text-indigo-300">
                             {"<- Voltar para biblioteca"}
                         </Link>
-                        <h1 className="mt-1 text-xl font-bold text-slate-900 dark:text-slate-100">{video?.title ?? "Carregando..."}</h1>
-                        <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">{video?.path}</p>
+                        <h1 className="mt-1 text-xl font-bold text-slate-100">{video?.title ?? "Carregando..."}</h1>
+                        <p className="mt-1 text-xs text-slate-400">{video?.path}</p>
                     </div>
 
                     <div className="flex items-center gap-3">
@@ -589,13 +589,13 @@ function VideoDetailContent() {
                         <button
                             onClick={() => fileInputRef.current?.click()}
                             disabled={uploadingThumbnail}
-                            className="hidden lg:inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-700 shadow-sm hover:bg-slate-50 disabled:opacity-60 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
+                            className="hidden items-center gap-2 rounded-xl border border-slate-700 bg-slate-800 px-4 py-2 text-sm font-medium text-slate-200 shadow-sm transition-all duration-200 ease-in-out hover:-translate-y-0.5 hover:bg-slate-700 hover:shadow-lg disabled:opacity-60 lg:inline-flex"
                         >
                             {uploadingThumbnail ? "Enviando..." : "Alterar Capa"}
                         </button>
                         <button
                             onClick={handleOpenImportModal}
-                            className="hidden lg:inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-700 shadow-sm hover:bg-slate-50 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
+                            className="hidden items-center gap-2 rounded-xl border border-slate-700 bg-slate-800 px-4 py-2 text-sm font-medium text-slate-200 shadow-sm transition-all duration-200 ease-in-out hover:-translate-y-0.5 hover:bg-slate-700 hover:shadow-lg lg:inline-flex"
                         >
                             <svg viewBox="0 0 20 20" fill="currentColor" className="w-4 h-4 text-slate-500 dark:text-slate-400">
                                 <path fillRule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clipRule="evenodd" />
@@ -606,14 +606,14 @@ function VideoDetailContent() {
                         <button
                             type="button"
                             onClick={() => setIsMobileGroupsOpen(true)}
-                            className="rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-700 xl:hidden dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+                            className="rounded-xl border border-slate-700 px-3 py-2 text-sm text-slate-200 transition-all duration-200 ease-in-out hover:bg-slate-800 xl:hidden"
                         >
                             Grupos
                         </button>
                         <button
                             type="button"
                             onClick={() => setMobileMarkersOpen(true)}
-                            className="rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-700 xl:hidden dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+                            className="rounded-xl border border-slate-700 px-3 py-2 text-sm text-slate-200 transition-all duration-200 ease-in-out hover:bg-slate-800 xl:hidden"
                         >
                             Marcadores
                         </button>
@@ -658,12 +658,12 @@ function VideoDetailContent() {
                             </div>
                         </div>
 
-                        <aside className="hidden xl:flex h-full min-h-0 flex-col bg-slate-50 dark:bg-slate-900/50 border-r border-slate-200 dark:border-slate-800">
-                            <div className="border-b border-slate-200 p-4 dark:border-slate-800">
-                                <h2 className="text-base font-semibold text-slate-900 dark:text-slate-100">Marcadores</h2>
+                        <aside className="hidden h-full min-h-0 flex-col border-r border-slate-800/60 bg-slate-900/60 xl:flex">
+                            <div className="border-b border-slate-800/60 p-4">
+                                <h2 className="text-base font-semibold text-slate-100">Marcadores</h2>
                                 <SearchInput value={markerSearchQuery} onChange={setMarkerSearchQuery} placeholder="Buscar marcadores..." ariaLabel="Buscar marcadores" />
                             </div>
-                            <div className="flex-1 min-h-0 overflow-y-auto p-4">
+                            <div className="min-h-0 flex-1 overflow-y-auto p-4">
                                 <MarkerList
                                     markers={filteredMarkers}
                                     activeMarkerId={activeMarkerId}
@@ -806,16 +806,20 @@ function VideoDetailContent() {
                                         groupByGroup={false}
                                     />
                                 </div>
-                                <div className="grid gap-3 rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-900/50">
+                                <details className="rounded-xl border border-slate-800/60 bg-slate-900/50" open={isEditing}>
+                                    <summary className="cursor-pointer select-none px-4 py-3 text-sm font-semibold text-slate-200 transition-all duration-200 ease-in-out hover:text-indigo-400">
+                                        Detalhes do vídeo
+                                    </summary>
+                                    <div className="grid gap-3 border-t border-slate-800/60 p-4">
                                     <div className="grid gap-3 md:grid-cols-2 md:items-center">
-                                        <label className="text-sm font-semibold text-slate-800 dark:text-slate-200" htmlFor="video-title">
+                                        <label className="text-sm font-semibold text-slate-200" htmlFor="video-title">
                                             Título
                                         </label>
                                         <input
                                             id="video-title"
                                             value={titleInput}
                                             onChange={(event) => setTitleInput(event.target.value)}
-                                            className={`w-full rounded-lg border px-3 py-2 text-sm text-slate-900 outline-none focus:ring-2 dark:text-slate-100 ${isEditing ? 'border-slate-300 bg-white focus:border-brand-500 focus:ring-brand-100 dark:border-slate-600 dark:bg-slate-800 dark:focus:ring-brand-900' : 'border-transparent bg-transparent'}`}
+                                            className={`w-full rounded-xl border px-3 py-2 text-sm text-slate-100 outline-none focus:ring-2 ${isEditing ? 'border-slate-600 bg-slate-800 focus:border-indigo-500 focus:ring-indigo-500/40' : 'border-transparent bg-transparent'}`}
                                             maxLength={120}
                                             placeholder="Digite o titulo que sera mostrado"
                                             readOnly={!isEditing}
@@ -823,20 +827,20 @@ function VideoDetailContent() {
                                     </div>
 
                                     <div className="grid gap-2">
-                                        <label className="text-sm font-semibold text-slate-800 dark:text-slate-200" htmlFor="video-description">
+                                        <label className="text-sm font-semibold text-slate-200" htmlFor="video-description">
                                             Descrição
                                         </label>
                                         <textarea
                                             id="video-description"
                                             value={descriptionInput}
                                             onChange={(event) => setDescriptionInput(event.target.value)}
-                                            className={`min-h-[56px] w-full rounded-lg border px-3 py-2 text-sm text-slate-900 outline-none focus:ring-2 dark:text-slate-100 ${isEditing ? 'border-slate-300 bg-white focus:border-brand-500 focus:ring-brand-100 dark:border-slate-600 dark:bg-slate-800 dark:focus:ring-brand-900' : 'border-transparent bg-transparent'}`}
+                                            className={`min-h-[56px] w-full rounded-xl border px-3 py-2 text-sm text-slate-100 outline-none focus:ring-2 ${isEditing ? 'border-slate-600 bg-slate-800 focus:border-indigo-500 focus:ring-indigo-500/40' : 'border-transparent bg-transparent'}`}
                                             maxLength={2000}
                                             placeholder="Resumo curto sobre este vídeo"
                                             readOnly={!isEditing}
                                         />
                                         {isEditing && (
-                                            <p className="text-xs text-slate-500 dark:text-slate-400">
+                                            <p className="text-xs text-slate-500">
                                                 Esse título e descrição são usados apenas para exibição; o arquivo original não é alterado.
                                             </p>
                                         )}
@@ -847,7 +851,7 @@ function VideoDetailContent() {
                                             <button
                                                 type="button"
                                                 onClick={() => setIsEditing(true)}
-                                                className="inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm transition hover:bg-slate-50 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
+                                                className="inline-flex items-center justify-center rounded-xl border border-slate-600 bg-slate-800 px-4 py-2 text-sm font-semibold text-slate-200 shadow-sm transition-all duration-200 ease-in-out hover:-translate-y-0.5 hover:bg-slate-700 hover:shadow-lg"
                                             >
                                                 Editar
                                             </button>
@@ -856,13 +860,14 @@ function VideoDetailContent() {
                                                 type="button"
                                                 onClick={handleSaveDetails}
                                                 disabled={savingDetails}
-                                                className="inline-flex items-center justify-center rounded-lg bg-brand-500 px-4 py-2 text-sm font-semibold text-white transition hover:bg-brand-700 disabled:cursor-not-allowed disabled:opacity-60"
+                                                className="inline-flex items-center justify-center rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white transition-all duration-200 ease-in-out hover:-translate-y-0.5 hover:bg-indigo-700 hover:shadow-lg disabled:cursor-not-allowed disabled:opacity-60"
                                             >
                                                 {savingDetails ? "Salvando..." : "Salvar detalhes"}
                                             </button>
                                         )}
                                     </div>
-                                </div>
+                                    </div>
+                                </details>
                             </div>
                         </div>
                     </div>

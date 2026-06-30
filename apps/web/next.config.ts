@@ -17,10 +17,18 @@ const nextConfig = {
         source: "/media/:path*",
         destination: "http://localhost:4000/media/:path*"
       },
+      {
+        source: "/health",
+        destination: "http://localhost:4000/health"
+      },
       // Fallback pra garantir que funciona com Nginx proxyando de forma diferente
       {
         source: "/apogee/api/:path*",
         destination: "http://localhost:4000/api/:path*"
+      },
+      {
+        source: "/apogee/health",
+        destination: "http://localhost:4000/health"
       }
     ];
   },

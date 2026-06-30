@@ -11,7 +11,21 @@ const config: Config = {
           100: "#dbe9ff",
           500: "#1f67ff",
           700: "#1342a9"
+        },
+        canvas: "#020617",
+        surface: {
+          DEFAULT: "rgba(15, 23, 42, 0.6)",
+          solid: "#0f172a"
+        },
+        accent: {
+          primary: "#6366f1",
+          secondary: "#06b6d4",
+          active: "#34d399"
         }
+      },
+      borderRadius: {
+        card: "1rem",
+        input: "0.75rem"
       }
     }
   },

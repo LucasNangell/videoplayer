@@ -22,8 +22,8 @@ export function MarkerSidebar(props: MarkerSidebarProps) {
 
   return (
     <>
-      <aside className="hidden w-full max-w-sm border-l border-slate-200 bg-slate-50 p-4 lg:block h-full overflow-y-auto dark:border-slate-800 dark:bg-slate-900/50">
-        <h2 className="mb-3 text-base font-semibold text-slate-900 dark:text-slate-100">Marcadores</h2>
+      <aside className="hidden h-full w-full max-w-sm overflow-y-auto border-l border-slate-800/60 bg-slate-900/60 p-4 lg:block">
+        <h2 className="mb-3 text-base font-semibold text-slate-100">Marcadores</h2>
         <div className="mb-4">
           <SearchInput value={searchQuery} onChange={setSearchQuery} placeholder="Buscar marcadores..." ariaLabel="Buscar marcadores" />
         </div>
@@ -40,17 +40,17 @@ export function MarkerSidebar(props: MarkerSidebarProps) {
       </aside>
 
       {props.openMobile ? (
-        <div className="fixed inset-0 z-30 bg-black/50 lg:hidden" onClick={props.onCloseMobile}>
+        <div className="fixed inset-0 z-30 bg-black/60 backdrop-blur-sm lg:hidden" onClick={props.onCloseMobile}>
           <aside
-            className="absolute right-0 top-0 h-full w-[85%] max-w-sm bg-white p-4 shadow-xl dark:bg-slate-900 dark:shadow-2xl dark:shadow-black"
+            className="absolute right-0 top-0 h-full w-[85%] max-w-sm border-l border-slate-800/60 bg-slate-900 p-4 shadow-2xl shadow-black"
             onClick={(event) => event.stopPropagation()}
           >
             <div className="mb-4 flex items-center justify-between">
-              <h2 className="text-base font-semibold text-slate-900 dark:text-slate-100">Marcadores</h2>
+              <h2 className="text-base font-semibold text-slate-100">Marcadores</h2>
               <button
                 type="button"
                 onClick={props.onCloseMobile}
-                className="rounded-md border border-slate-300 px-2 py-1 text-xs text-slate-700 dark:border-slate-600 dark:text-slate-300"
+                className="rounded-xl border border-slate-700 px-2 py-1 text-xs text-slate-300 transition-all duration-200 ease-in-out hover:bg-slate-800"
               >
                 Fechar
               </button>

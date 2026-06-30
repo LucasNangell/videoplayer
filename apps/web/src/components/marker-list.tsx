@@ -32,22 +32,17 @@ export function MarkerList({
         if (!activeMarkerId || !listRef.current) return;
         const activeElement = listRef.current.querySelector(`[data-marker-id="${activeMarkerId}"]`) as HTMLElement;
         if (activeElement) {
-            // Find the scrollable container (the one with overflow-y-auto)
             const container = activeElement.closest(".overflow-y-auto");
             if (container) {
                 const containerRect = container.getBoundingClientRect();
                 const elementRect = activeElement.getBoundingClientRect();
-
-                // Calculate the position relative to the container
                 const relativeTop = elementRect.top - containerRect.top;
                 const targetScrollTop = container.scrollTop + relativeTop - (containerRect.height / 2) + (elementRect.height / 2);
-
                 container.scrollTo({
                     top: targetScrollTop,
                     behavior: "smooth"
                 });
             } else {
-                // Fallback if container not found, but try to avoid window scroll
                 activeElement.scrollIntoView({ behavior: "smooth", block: "center" });
             }
         }
@@ -61,7 +56,7 @@ export function MarkerList({
 
     if (filteredMarkers.length === 0) {
         return (
-            <div className="rounded-xl border border-dashed border-slate-300 bg-slate-50 p-4 text-sm text-slate-600 dark:border-slate-700 dark:bg-slate-900/50 dark:text-slate-400">
+            <div className="rounded-xl border border-dashed border-slate-700 bg-slate-900/50 p-4 text-sm text-slate-400">
                 {filter ? "Nenhum marcador encontrado." : "Nenhum marcador ainda. Pause o video e clique em \"Adicionar marcador\"."}
             </div>
         );
@@ -70,16 +65,20 @@ export function MarkerList({
     const renderMarkerItem = (marker: Marker) => {
         const active = marker.id === activeMarkerId;
         return (
-            <li key={marker.id} data-marker-id={marker.id}>
+            <li
+                key={marker.id}
+                data-marker-id={marker.id}
+                className={`marker-timeline-item ${active ? "marker-timeline-item-active" : ""}`}
+            >
                 <div
                     draggable={draggableItems}
                     onDragStart={(event) => {
                         if (!draggableItems) return;
                         event.dataTransfer.setData("markerId", marker.id);
                     }}
-                    className={`flex items-center gap-1 rounded-xl border p-3 ${active
-                        ? "border-brand-500 bg-brand-50 shadow-sm dark:bg-indigo-500/20 dark:border-indigo-400 dark:text-indigo-100"
-                        : "border-slate-200 bg-white hover:border-slate-300 dark:border-slate-700 dark:bg-slate-800 dark:hover:border-slate-600"
+                    className={`flex items-center gap-1 rounded-xl border p-3 transition-all duration-200 ease-in-out ${active
+                        ? "border-indigo-400/60 bg-indigo-500/20 shadow-sm"
+                        : "border-slate-700/60 bg-slate-800/60 hover:border-slate-600"
                         }`}
                 >
                     <button
@@ -87,18 +86,18 @@ export function MarkerList({
                         onClick={() => onSelect(marker)}
                         className="flex flex-1 items-center gap-1 text-left"
                     >
-                        <p className={`flex-1 text-[11px] font-medium text-slate-900 break-words ${active ? "dark:text-indigo-100" : "dark:text-slate-200"}`}>{marker.title}</p>
-                        <span className="text-[10px] font-semibold uppercase tracking-wide text-slate-500 shrink-0 dark:text-slate-400">
+                        <p className={`flex-1 break-words text-[11px] font-medium ${active ? "text-indigo-100" : "text-slate-200"}`}>{marker.title}</p>
+                        <span className="shrink-0 text-[10px] font-semibold uppercase tracking-wide text-slate-400">
                             {formatTimeMs(marker.time_ms)}
                         </span>
                     </button>
 
-                    <div className="flex items-center gap-0.5 shrink-0">
+                    <div className="flex shrink-0 items-center gap-0.5">
                         <button
                             type="button"
                             onClick={() => onEdit(marker)}
                             aria-label="Editar marcador"
-                            className="flex h-5 w-5 items-center justify-center rounded-md border border-slate-300 text-slate-600 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-400 dark:hover:bg-slate-700"
+                            className="flex h-5 w-5 items-center justify-center rounded-md border border-slate-600 text-slate-400 transition-all duration-200 ease-in-out hover:bg-slate-700"
                         >
                             <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" className="h-4 w-4">
                                 <path
@@ -117,7 +116,7 @@ export function MarkerList({
                                 onDelete(marker);
                             }}
                             aria-label="Remover marcador"
-                            className="flex h-5 w-5 items-center justify-center rounded-md border border-rose-300 text-rose-600 hover:bg-rose-50 dark:border-rose-800/50 dark:text-rose-400 dark:hover:bg-rose-900/20"
+                            className="flex h-5 w-5 items-center justify-center rounded-md border border-rose-800/50 text-rose-400 transition-all duration-200 ease-in-out hover:bg-rose-900/20"
                         >
                             <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" className="h-4 w-4">
                                 <path
@@ -134,10 +133,14 @@ export function MarkerList({
         );
     };
 
+    const listContent = (items: Marker[]) => (
+        <ul className="marker-timeline space-y-2 pl-1">{items.map(renderMarkerItem)}</ul>
+    );
+
     if (!groupByGroup) {
         return (
             <div ref={listRef}>
-                <ul className="space-y-2">{filteredMarkers.map(renderMarkerItem)}</ul>
+                {listContent(filteredMarkers)}
             </div>
         );
     }
@@ -161,12 +164,10 @@ export function MarkerList({
         <div ref={listRef} className="space-y-6">
             {sortedGroupNames.map((groupName) => (
                 <div key={groupName}>
-                    <h3 className="mb-2 text-xs font-bold uppercase tracking-wider text-slate-500 border-b border-slate-200 pb-1 dark:text-slate-400 dark:border-slate-700">
+                    <h3 className="mb-2 border-b border-slate-700 pb-1 text-xs font-bold uppercase tracking-wider text-slate-500">
                         {groupName}
                     </h3>
-                    <ul className="space-y-2">
-                        {groups[groupName].map(renderMarkerItem)}
-                    </ul>
+                    {listContent(groups[groupName])}
                 </div>
             ))}
         </div>

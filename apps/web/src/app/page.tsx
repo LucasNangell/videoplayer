@@ -318,7 +318,7 @@ export default function HomePage() {
   }, [loading, total]);
 
   return (
-    <div className="flex h-screen w-full flex-col bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-50 transition-colors duration-300">
+    <div className="flex h-screen w-full flex-col bg-slate-950 text-slate-50 transition-colors duration-300">
       <ToastHost toasts={toasts} onDismiss={dismissToast} />
 
       {/* Main Content & Sidebar Layout */}
@@ -326,18 +326,18 @@ export default function HomePage() {
 
       {/* Sidebars Container */}
       <div className={`
-        ${isSidebarOpen ? "fixed inset-0 z-50 flex bg-black/50 lg:hidden" : "hidden"} 
-        xl:static xl:z-auto xl:flex xl:bg-transparent border-r border-slate-200 dark:border-slate-800
+        ${isSidebarOpen ? "fixed inset-0 z-50 flex bg-black/60 backdrop-blur-sm xl:hidden" : "hidden"} 
+        xl:static xl:z-auto xl:flex xl:bg-transparent border-r border-slate-800/60
       `} onClick={() => setIsSidebarOpen(false)}>
         <div 
-          className="flex h-full bg-white dark:bg-slate-950 overflow-x-auto shadow-2xl xl:shadow-none"
+          className="flex h-full overflow-x-auto bg-slate-950 shadow-2xl xl:shadow-none"
           onClick={(e) => e.stopPropagation()}
         >
           <FoldersSidebar
             folders={folders}
             selectedFolder={selectedFolder}
             onSelectFolder={setSelectedFolder}
-            className="w-56 shrink-0 border-r border-slate-200 dark:border-slate-800"
+            className="border-r border-slate-800/60"
           />
           <GroupsSidebar
             groups={groups}
@@ -347,7 +347,7 @@ export default function HomePage() {
             onAddGroup={handleAddGroup}
             onDeleteGroup={handleDeleteGroup}
             groupCounts={groupCounts}
-            className="w-64 shrink-0 border-r border-slate-200 dark:border-slate-800"
+            className="border-r border-slate-800/60"
           />
           <GlobalMarkersSidebar
             markers={filteredMarkers}
@@ -380,64 +380,68 @@ export default function HomePage() {
           onToggleSidebar={() => setIsSidebarOpen(true)}
         />
 
-          <section className="mx-auto max-w-6xl px-5 pb-6 pt-8 sm:px-8">
+          <section className="mx-auto max-w-[1600px] px-5 pb-6 pt-8 sm:px-8">
 
 
             {loading ? (
-              <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
+              <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6">
                 {SKELETON_PLACEHOLDERS.map((index) => (
                   <div
                     key={index}
-                    className="animate-cascade overflow-hidden rounded-2xl bg-white/70 p-4 shadow-sm ring-1 ring-slate-100/80 backdrop-blur dark:bg-slate-900/70 dark:ring-slate-800/80"
+                    className="animate-cascade overflow-hidden rounded-2xl bg-slate-900/60 p-4 shadow-sm ring-1 ring-slate-800/60 backdrop-blur"
                     style={{ animationDelay: `${index * 60}ms` }}
                   >
-                    <div className="mb-3 h-40 overflow-hidden rounded-xl shimmer dark:opacity-20" />
-                    <div className="h-4 w-3/4 rounded-full bg-slate-200/80 dark:bg-slate-800" />
-                    <div className="mt-2 h-3 w-1/2 rounded-full bg-slate-200/70 dark:bg-slate-800" />
+                    <div className="mb-3 h-40 overflow-hidden rounded-xl shimmer" />
+                    <div className="h-4 w-3/4 rounded-full bg-slate-800" />
+                    <div className="mt-2 h-3 w-1/2 rounded-full bg-slate-800" />
                     <div className="mt-4 flex items-center gap-2">
-                      <div className="h-3 w-16 rounded-full bg-slate-200/70 dark:bg-slate-800" />
-                      <div className="h-3 w-14 rounded-full bg-slate-200/70 dark:bg-slate-800" />
+                      <div className="h-3 w-16 rounded-full bg-slate-800" />
+                      <div className="h-3 w-14 rounded-full bg-slate-800" />
                     </div>
                   </div>
                 ))}
               </div>
             ) : videos.length === 0 ? (
-              <div className="rounded-2xl border border-dashed border-slate-200/70 bg-white/70 px-6 py-12 text-center text-sm text-slate-600 shadow-sm backdrop-blur">
+              <div className="rounded-2xl border border-dashed border-slate-800/60 bg-slate-900/60 px-6 py-12 text-center text-sm text-slate-400 shadow-sm backdrop-blur">
                 Nenhum vídeo encontrado. Verifique o MEDIA_ROOT e clique em Reindexar.
               </div>
             ) : (
-              <div className="grid gap-7 sm:grid-cols-2 xl:grid-cols-3">
+              <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6">
                 {videos.map((video, index) => (
                   <Link
                     key={video.id}
                     href={`/video?id=${video.id}`}
-                    className="group relative overflow-hidden rounded-2xl bg-white/80 shadow-sm ring-1 ring-slate-100/80 transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-xl hover:ring-indigo-200 dark:bg-slate-900/80 dark:ring-slate-800/80 dark:hover:ring-indigo-500/50"
+                    className="group relative overflow-hidden rounded-2xl bg-slate-900/60 shadow-sm ring-1 ring-slate-800/60 transition-all duration-200 ease-in-out hover:-translate-y-0.5 hover:shadow-lg hover:ring-indigo-500/50"
                     style={{ animation: "cascadeFade 0.55s ease both", animationDelay: `${index * 60}ms` }}
                   >
-                    <div className="relative aspect-video w-full overflow-hidden rounded-2xl bg-black cursor-pointer">
+                    <div className="relative aspect-video w-full overflow-hidden rounded-t-2xl bg-black cursor-pointer">
                       {video.thumbnail_url ? (
                         <img
                           src={resolveMediaUrl(video.thumbnail_url)}
                           alt={video.title}
-                          className="absolute inset-0 h-full w-full object-contain transition duration-500"
+                          className="absolute inset-0 h-full w-full object-contain transition-transform duration-500 ease-out group-hover:scale-105"
                           loading="lazy"
                         />
                       ) : (
                         <>
-                          <div className="absolute inset-0 bg-gradient-to-br from-slate-100 via-slate-200 to-slate-50" />
+                          <div className="absolute inset-0 bg-gradient-to-br from-slate-800 via-slate-900 to-slate-950" />
                           <div className="absolute inset-0 flex items-center justify-center text-slate-500">
-                            <div className="flex h-12 w-12 items-center justify-center rounded-full bg-white/80 shadow-sm ring-1 ring-slate-200/80">
+                            <div className="flex h-12 w-12 items-center justify-center rounded-full bg-slate-800/80 shadow-sm ring-1 ring-slate-700/80">
                               <PlayIcon className="h-5 w-5" aria-hidden />
                             </div>
                           </div>
                         </>
                       )}
-                      <div className="absolute left-4 top-4 inline-flex items-center rounded-full bg-white/80 px-3 py-1 text-[11px] font-semibold text-slate-700 shadow-sm ring-1 ring-slate-200/80 backdrop-blur">
+                      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/90 via-black/30 to-transparent" />
+                      <div className="absolute bottom-3 left-3 inline-flex items-center rounded-full bg-black/60 px-3 py-1 text-[11px] font-semibold uppercase tracking-wide text-slate-200 shadow-sm ring-1 ring-white/10 backdrop-blur">
                         {video.type === "hls" ? "HLS" : "MP4"}
+                      </div>
+                      <div className="absolute bottom-3 right-3 inline-flex items-center rounded-full bg-black/60 px-2.5 py-1 text-[11px] font-semibold text-slate-200 shadow-sm ring-1 ring-white/10 backdrop-blur">
+                        {video.duration_ms ? formatTimeMs(video.duration_ms) : "--"}
                       </div>
 
                       {activeWatchers[video.id] && activeWatchers[video.id].length > 0 && (
-                        <div className="absolute right-4 top-4 z-10 flex flex-col items-end gap-1.5 pointer-events-none">
+                        <div className="absolute right-3 top-3 z-10 flex flex-col items-end gap-1.5 pointer-events-none">
                           <div className="inline-flex items-center justify-center gap-1.5 rounded-full bg-indigo-500/95 px-2.5 py-1 text-[11px] font-bold text-white shadow-md ring-1 ring-white/20 backdrop-blur-md transition-all">
                             <span className="relative flex h-2 w-2">
                               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-200 opacity-75"></span>
@@ -457,26 +461,23 @@ export default function HomePage() {
                       )}
                     </div>
 
-                    <div className="relative space-y-3 p-4">
+                    <div className="relative space-y-2 p-4">
                       <div className="space-y-1">
-                        <h2 className="line-clamp-2 text-lg font-semibold tracking-tight text-slate-900 transition-colors duration-200 group-hover:text-indigo-700 dark:text-slate-100 dark:group-hover:text-indigo-400">
+                        <h2 className="line-clamp-2 text-base font-semibold tracking-tight text-slate-200 transition-colors duration-200 group-hover:text-indigo-400">
                           {video.title}
                         </h2>
-                        <p className="line-clamp-1 text-[11px] uppercase tracking-wide text-slate-500 transition duration-200 group-hover:text-slate-600">
+                        <p className="line-clamp-1 text-[11px] uppercase tracking-wide text-slate-500">
                           {video.path}
                         </p>
-                        <p className="line-clamp-2 text-sm text-slate-600 transition duration-200 group-hover:text-slate-700 dark:text-slate-400 dark:group-hover:text-slate-300">
+                        <p className="line-clamp-2 text-xs text-slate-400 mt-1">
                           {video.description && video.description.trim().length > 0
                             ? video.description
                             : "Sem descrição cadastrada."}
                         </p>
                       </div>
 
-                      <div className="flex items-center gap-2 text-[11px] text-slate-600">
-                        <span className="inline-flex items-center gap-1 rounded-full bg-white/70 px-2 py-1 font-semibold text-slate-700 ring-1 ring-slate-200/90">
-                          {video.duration_ms ? formatTimeMs(video.duration_ms) : "Duração --"}
-                        </span>
-                        <span className="inline-flex items-center gap-1 rounded-full bg-white/70 px-2 py-1 font-semibold text-slate-700 ring-1 ring-slate-200/90">
+                      <div className="flex items-center gap-2 text-[11px] text-slate-500">
+                        <span className="inline-flex items-center gap-1 rounded-full bg-slate-800/60 px-2 py-1 font-semibold text-slate-400 ring-1 ring-slate-700/60">
                           {formatFileSize(video.size_bytes)}
                         </span>
                       </div>
@@ -493,7 +494,7 @@ export default function HomePage() {
                     type="button"
                     disabled={page <= 1}
                     onClick={() => setPage((current) => Math.max(1, current - 1))}
-                    className="rounded-full bg-white/70 px-3 py-2 text-sm font-semibold text-slate-800 shadow-sm ring-1 ring-slate-200/80 transition hover:-translate-y-[1px] hover:ring-indigo-200 disabled:cursor-not-allowed disabled:opacity-50"
+                    className="rounded-full bg-slate-900/60 px-3 py-2 text-sm font-semibold text-slate-200 shadow-sm ring-1 ring-slate-800/60 transition-all duration-200 ease-in-out hover:-translate-y-0.5 hover:shadow-lg hover:ring-indigo-500/40 disabled:cursor-not-allowed disabled:opacity-50"
                   >
                     Anterior
                   </button>
@@ -501,13 +502,13 @@ export default function HomePage() {
                     type="button"
                     disabled={page >= totalPages}
                     onClick={() => setPage((current) => current + 1)}
-                    className="rounded-full bg-white/70 px-3 py-2 text-sm font-semibold text-slate-800 shadow-sm ring-1 ring-slate-200/80 transition hover:-translate-y-[1px] hover:ring-indigo-200 disabled:cursor-not-allowed disabled:opacity-50"
+                    className="rounded-full bg-slate-900/60 px-3 py-2 text-sm font-semibold text-slate-200 shadow-sm ring-1 ring-slate-800/60 transition-all duration-200 ease-in-out hover:-translate-y-0.5 hover:shadow-lg hover:ring-indigo-500/40 disabled:cursor-not-allowed disabled:opacity-50"
                   >
                     Próxima
                   </button>
                 </div>
 
-                <span className="inline-flex items-center justify-center rounded-full bg-white/70 px-4 py-2 text-sm font-medium text-slate-700 shadow-sm ring-1 ring-slate-200/80">
+                <span className="inline-flex items-center justify-center rounded-full bg-slate-900/60 px-4 py-2 text-sm font-medium text-slate-400 shadow-sm ring-1 ring-slate-800/60">
                   Página {page} de {totalPages}
                 </span>
               </footer>
