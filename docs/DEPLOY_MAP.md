@@ -54,9 +54,70 @@ set "REINDEX_ON_START=true"
 ```
 
 ### Passo 4: Inicialização dos Serviços
-No Windows Server, abra o CMD ou utilize scripts bat para iniciar a aplicação:
-* **Executar produção**: Dê duplo clique em [`start-production.bat`](file:///d:/Antigravity/Backup/VideoPlayer/start-production.bat). Isso abrirá dois consoles em background rodando o backend (porta `4000`) e frontend (porta `3000`).
+
+#### Opção A — PM2 (recomendado para boot automático)
+
+1. Instale o PM2 **uma vez** no servidor:
+   ```powershell
+   npm install -g pm2
+   pm2 -v
+   ```
+2. **Não** execute `start-production.bat` e PM2 ao mesmo tempo (conflito nas portas `3000` e `4000`).
+3. Na pasta de deploy (ex: `D:\VideoPlayer`), execute:
+   ```bat
+   start-pm2.bat
+   ```
+   Ou manualmente:
+   ```bat
+   pm2 start ecosystem.config.js
+   pm2 save
+   ```
+4. Verifique:
+   * Frontend: `http://10.1.1.73:3000/apogee`
+   * API health: `http://10.1.1.73:4000/health`
+   * Status: `pm2 status`
+   * Logs: `pm2 logs` ou arquivos em `logs/`
+
+**Comandos operacionais:**
+
+| Comando | Ação |
+| :--- | :--- |
+| `start-pm2.bat` | Inicia ou reinicia API + Web e salva lista PM2 |
+| `pm2 status` | Estado dos processos |
+| `pm2 logs` | Logs em tempo real |
+| `pm2 restart ecosystem.config.js --update-env` | Reinício após deploy |
+| `pm2 stop all` | Para todos os processos |
+| `pm2 delete all` | Remove processos (rollback para `.bat`) |
+
+**Boot automático após reboot do Windows Server:**
+
+1. Valide que `pm2 start` + `pm2 save` funcionam com a aplicação no ar.
+2. Escolha **uma** das opções abaixo:
+
+   **Opção B1 — Agendador de Tarefas (recomendado em Server sem login interativo):**
+   * Abra *Agendador de Tarefas* → *Criar Tarefa*.
+   * Gatilho: *Na inicialização do computador*.
+   * Ação: iniciar programa `D:\VideoPlayer\start-pm2.bat`.
+   * Conta com permissão em `D:\VideoPlayer` e leitura em `G:\Administração\Videos`.
+   * Marque *Executar estando o usuário conectado ou não*.
+
+   **Opção B2 — pm2-windows-startup:**
+   ```powershell
+   npm install -g pm2-windows-startup
+   pm2-startup install
+   pm2 save
+   ```
+   Após reboot, o PM2 executa `pm2 resurrect` e restaura os processos salvos.
+
+3. Faça um **reboot de teste** e confirme `pm2 status` e o acesso HTTP.
+
+#### Opção B — Scripts `.bat` (fallback manual)
+
+* **Executar produção**: Dê duplo clique em [`start-production.bat`](file:///d:/Antigravity/Backup/VideoPlayer/start-production.bat). Isso abrirá dois consoles rodando o backend (porta `4000`) e frontend (porta `3000`).
 * **Verificação**: Acesse `http://10.1.1.73:3000/apogee` de qualquer máquina na LAN.
+
+> [!CAUTION]
+> Os `.bat` **não** reiniciam após reboot nem após crash. Use PM2 se precisar de persistência.
 
 ---
 
@@ -65,9 +126,12 @@ No Windows Server, abra o CMD ou utilize scripts bat para iniciar a aplicação:
 ```text
 VideoPlayer/ (Diretório no servidor)
 ├── custom_env.bat              # Definição de MEDIA_ROOT e caminhos locais
-├── start-production.bat        # Script principal que inicia API e Web
-├── run-api.bat                 # Inicia API (node apps/api/dist/index.js)
-├── run-web.bat                 # Inicia Web (node apps/web/server.js)
+├── ecosystem.config.js         # Configuração PM2 (API + Web standalone)
+├── start-pm2.bat               # Inicia/reinicia via PM2 (recomendado)
+├── start-production.bat        # Fallback: duas janelas CMD
+├── run-api.bat                 # Inicia API manualmente
+├── run-web.bat                 # Inicia Web manualmente
+├── logs/                       # Logs PM2 (api-out.log, web-out.log, etc.)
 ├── diagnostico.bat             # Diagnóstico de rede, caminhos e encoding do Windows
 ├── apps/
 │   ├── api/
@@ -98,11 +162,12 @@ VideoPlayer/ (Diretório no servidor)
 ## Outras Formas de Implantação
 
 ### PM2 (Process Manager)
-Pode ser executado com o PM2 no servidor usando o arquivo de ecossistema na raiz:
-```bash
-pm2 start ecosystem.config.js
-```
+
+Documentação completa de operação e boot automático: ver **Passo 4 — Opção A** acima.
+
 * **Processos**: `lan-video-api` (porta 4000) e `lan-video-web` (porta 3000).
+* **MEDIA_ROOT**: lido de `custom_env.bat` pela API (`config.ts`); não hardcoded no ecossistema.
+* **Pré-requisito**: `npm install -g pm2` no servidor.
 
 ### Docker Compose
 Se o ambiente do servidor suportar Docker, inicie via:

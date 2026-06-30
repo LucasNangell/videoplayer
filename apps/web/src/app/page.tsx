@@ -392,8 +392,8 @@ export default function HomePage() {
                   >
                     <div className="aspect-video w-full shimmer" />
                     <div className="space-y-2 p-3">
-                      <div className="h-4 w-3/4 rounded-full bg-slate-800" />
-                      <div className="h-3 w-1/2 rounded-full bg-slate-800" />
+                      <div className="h-4 w-full rounded-full bg-slate-800" />
+                      <div className="h-3 w-1/3 rounded-full bg-slate-800" />
                     </div>
                   </div>
                 ))}
@@ -430,23 +430,16 @@ export default function HomePage() {
                         </>
                       )}
 
-                      <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/95 via-black/50 to-transparent px-3 pb-3 pt-10">
-                        <h2 className="line-clamp-2 text-sm font-semibold leading-snug text-white transition-colors group-hover:text-indigo-300">
-                          {video.title}
-                        </h2>
-                        <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
-                          <span className="inline-flex rounded-full bg-black/50 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-slate-200 ring-1 ring-white/10">
-                            {video.type === "hls" ? "HLS" : "MP4"}
+                      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-black/60 to-transparent" />
+                      <div className="absolute bottom-2 left-2 flex flex-wrap items-center gap-1.5">
+                        <span className="inline-flex rounded-full bg-black/60 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-slate-200 ring-1 ring-white/10 backdrop-blur-sm">
+                          {video.type === "hls" ? "HLS" : "MP4"}
+                        </span>
+                        {video.duration_ms ? (
+                          <span className="inline-flex rounded-full bg-black/60 px-2 py-0.5 text-[10px] font-semibold text-slate-200 ring-1 ring-white/10 backdrop-blur-sm">
+                            {formatTimeMs(video.duration_ms)}
                           </span>
-                          {video.duration_ms ? (
-                            <span className="inline-flex rounded-full bg-black/50 px-2 py-0.5 text-[10px] font-semibold text-slate-200 ring-1 ring-white/10">
-                              {formatTimeMs(video.duration_ms)}
-                            </span>
-                          ) : null}
-                          <span className="inline-flex rounded-full bg-black/50 px-2 py-0.5 text-[10px] font-medium text-slate-300 ring-1 ring-white/10">
-                            {formatFileSize(video.size_bytes)}
-                          </span>
-                        </div>
+                        ) : null}
                       </div>
 
                       {activeWatchers[video.id] && activeWatchers[video.id].length > 0 && (
@@ -467,6 +460,15 @@ export default function HomePage() {
                           </div>
                         </div>
                       )}
+                    </div>
+
+                    <div className="space-y-1.5 p-3">
+                      <h2 className="line-clamp-2 text-sm font-semibold leading-snug text-slate-200 transition-colors group-hover:text-indigo-400">
+                        {video.title}
+                      </h2>
+                      <span className="inline-flex rounded-full bg-slate-800/60 px-2 py-0.5 text-[10px] font-medium text-slate-400 ring-1 ring-slate-700/60">
+                        {formatFileSize(video.size_bytes)}
+                      </span>
                     </div>
                   </Link>
                 ))}
