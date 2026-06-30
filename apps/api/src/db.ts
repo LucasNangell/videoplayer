@@ -1,5 +1,5 @@
 import mysql, { Pool } from "mysql2/promise";
-import { readdir } from "node:fs/promises";
+import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 
 export type SqliteDatabase = Pool;
@@ -51,6 +51,7 @@ export async function runMigrations(
       description TEXT,
       transcription_path VARCHAR(512),
       thumbnail_path VARCHAR(255),
+      card_badge VARCHAR(50),
       is_title_custom TINYINT(1) NOT NULL DEFAULT 0,
       created_at VARCHAR(50) NOT NULL,
       updated_at VARCHAR(50) NOT NULL,
@@ -97,7 +98,8 @@ export async function runMigrations(
       "005_add_video_thumbnail.sql",
       "006_add_video_is_title_custom.sql",
       "007_create_marker_groups.sql",
-      "008_add_folder_to_groups.sql"
+      "008_add_folder_to_groups.sql",
+      "009_add_video_card_badge.sql"
     ];
   }
 
@@ -107,6 +109,21 @@ export async function runMigrations(
 
   for (const file of files) {
     if (!appliedSet.has(file)) {
+      const sqlPath = path.join(migrationsDir, file);
+      try {
+        const sql = await readFile(sqlPath, "utf8");
+        for (const statement of sql.split(";").map((s) => s.trim()).filter(Boolean)) {
+          await db.query(statement);
+        }
+        console.log(`[DB] Applied migration SQL in MySQL: ${file}`);
+      } catch (error) {
+        const message = error instanceof Error ? error.message : String(error);
+        if (!message.includes("Duplicate column")) {
+          throw error;
+        }
+        console.log(`[DB] Migration ${file} column already exists, skipping ALTER`);
+      }
+
       await db.query("INSERT INTO schema_migrations (name, applied_at) VALUES (?, ?)", [
         file,
         new Date().toISOString()

@@ -36,7 +36,7 @@ apps/web/
 
 ### 1. Biblioteca (Home) — `/`
 * **Arquivo**: [`apps/web/src/app/page.tsx`](file:///d:/Antigravity/Backup/VideoPlayer/apps/web/src/app/page.tsx)
-* **Função**: Mostra a lista de vídeos cadastrados. Fornece ferramentas de busca geral por nome de vídeo, navegação por pastas físicas (sidebar esquerda), visualização de grupos de marcadores e busca global de marcadores por palavra-chave.
+* **Função**: Mostra a lista de vídeos cadastrados. Fornece ferramentas de busca geral por nome de vídeo, navegação por pastas físicas (sidebar esquerda), visualização de grupos de marcadores, busca global de marcadores por palavra-chave, **modo de seleção para aplicar thumbnail em lote** (mesma imagem a vários vídeos) e **badge opcional por card** (texto personalizado no canto superior direito, editável via menu contextual ou botão ⋯).
 * **Componentes envolvidos**:
   * [`folders-sidebar.tsx`](file:///d:/Antigravity/Backup/VideoPlayer/apps/web/src/components/folders-sidebar.tsx): Navegação por árvore de diretórios.
   * [`groups-sidebar.tsx`](file:///d:/Antigravity/Backup/VideoPlayer/apps/web/src/components/groups-sidebar.tsx): Seleção e gerência de grupos lógicos.
@@ -67,7 +67,8 @@ Todos os métodos de comunicação HTTP com o backend estão centralizados no ar
 | `updateMarker` | PATCH | `/api/markers/:markerId` | Modifica título, tempo ou grupo de um marcador. |
 | `deleteMarker` | DELETE | `/api/markers/:markerId` | Remove um marcador por ID. |
 | `fetchGroups` | GET | `/api/groups` | Lista grupos de marcadores cadastrados. |
-| `uploadThumbnail` | POST | `/api/videos/:id/thumbnail` | Envia upload multipart de imagem de miniatura. |
+| `uploadThumbnail` | POST | `/api/videos/:id/thumbnail` | Envia upload multipart de imagem de miniatura (usado também em lote na biblioteca). |
+| `updateVideo` | PATCH | `/api/videos/:id` | Atualiza título, descrição ou `card_badge` de um vídeo. |
 | `registerWatcher` | POST | `/api/videos/:id/watch` | Envia batimento cardíaco indicando reprodução ativa. |
 
 ### Configuração de Rede e Proxy

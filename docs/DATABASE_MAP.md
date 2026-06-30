@@ -26,6 +26,7 @@ erDiagram
         TEXT description "Descrição textual"
         TEXT transcription_path "Caminho do arquivo txt"
         TEXT thumbnail_path "Nome da imagem miniatura"
+        TEXT card_badge "Texto opcional do badge no card"
         INTEGER is_title_custom "Flag de alteração manual (0/1)"
         TEXT created_at "Timestamp ISO"
         TEXT updated_at "Timestamp ISO"

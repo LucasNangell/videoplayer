@@ -96,7 +96,7 @@ export async function fetchVideo(id: string): Promise<VideoItem> {
 
 export async function updateVideo(
   id: string,
-  payload: { title?: string; description?: string | null }
+  payload: { title?: string; description?: string | null; card_badge?: string | null }
 ): Promise<VideoItem> {
   return request<VideoItem>(`/api/videos/${id}`, {
     method: "PATCH",

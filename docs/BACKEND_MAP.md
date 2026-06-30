@@ -46,7 +46,7 @@ apps/api/
 * `GET /health` — Retorna estado de funcionamento do servidor (`ok`).
 * `GET /api/videos` — Lista vídeos cadastrados de forma paginada. Filtros aceitos: `query` (termo textual) e `folder` (subpasta de mídias).
 * `GET /api/videos/:id` — Retorna detalhes de metadados de um único vídeo.
-* `PATCH /api/videos/:id` — Edita o título ou a descrição do vídeo diretamente no banco de dados.
+* `PATCH /api/videos/:id` — Edita o título, a descrição ou o `card_badge` (texto opcional exibido no card da biblioteca) do vídeo.
 * `POST /api/videos/:id/thumbnail` — Recebe imagem (multipart) para salvar como miniatura e atualiza `thumbnail_path`.
 * `POST /api/reindex` — Dispara o processo manual de indexação na pasta `MEDIA_ROOT`.
 

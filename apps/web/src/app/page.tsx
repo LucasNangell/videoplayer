@@ -2,9 +2,9 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import type { SVGProps } from "react";
-import { useCallback, useEffect, useMemo, useState } from "react";
-import { createMarker, fetchVideos, reindexVideos, fetchAllMarkers, resolveMediaUrl, updateMarker, fetchGroups, createGroup, deleteGroup, fetchFolders, fetchActiveWatchers, type MarkerWithVideo } from "@/lib/api";
+import type { SVGProps, ChangeEvent, MouseEvent } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { createMarker, fetchVideos, reindexVideos, fetchAllMarkers, resolveMediaUrl, updateMarker, fetchGroups, createGroup, deleteGroup, fetchFolders, fetchActiveWatchers, updateVideo, uploadThumbnail, type MarkerWithVideo } from "@/lib/api";
 import { formatFileSize, formatTimeMs } from "@/lib/format";
 import type { VideoItem } from "@/lib/types";
 import { ToastHost, type ToastItem } from "@/components/toast";
@@ -66,6 +66,17 @@ export default function HomePage() {
 
   // Mobile Sidebar State
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
+
+  // Selection & batch thumbnail
+  const [selectionMode, setSelectionMode] = useState(false);
+  const [selectedVideoIds, setSelectedVideoIds] = useState<Set<string>>(new Set());
+  const [batchUploading, setBatchUploading] = useState(false);
+  const batchThumbnailInputRef = useRef<HTMLInputElement>(null);
+
+  // Badge context menu & edit
+  const [contextMenu, setContextMenu] = useState<{ videoId: string; x: number; y: number } | null>(null);
+  const [badgeEdit, setBadgeEdit] = useState<{ videoId: string; value: string } | null>(null);
+  const [savingBadge, setSavingBadge] = useState(false);
 
   useEffect(() => {
     let mounted = true;
@@ -207,6 +218,139 @@ export default function HomePage() {
       canceled = true;
     };
   }, [page, pushToast, query, selectedFolder]);
+
+  useEffect(() => {
+    if (!contextMenu) {
+      return;
+    }
+    const close = () => setContextMenu(null);
+    document.addEventListener("click", close);
+    return () => document.removeEventListener("click", close);
+  }, [contextMenu]);
+
+  const toggleVideoSelection = useCallback((videoId: string) => {
+    setSelectedVideoIds((current) => {
+      const next = new Set(current);
+      if (next.has(videoId)) {
+        next.delete(videoId);
+      } else {
+        next.add(videoId);
+      }
+      return next;
+    });
+  }, []);
+
+  const selectAllOnPage = useCallback(() => {
+    setSelectedVideoIds(new Set(videos.map((video) => video.id)));
+  }, [videos]);
+
+  const clearSelection = useCallback(() => {
+    setSelectedVideoIds(new Set());
+  }, []);
+
+  const toggleSelectionMode = useCallback(() => {
+    setSelectionMode((current) => {
+      if (current) {
+        setSelectedVideoIds(new Set());
+      }
+      return !current;
+    });
+  }, []);
+
+  const openBadgeEdit = useCallback((videoId: string) => {
+    const video = videos.find((item) => item.id === videoId);
+    setBadgeEdit({ videoId, value: video?.card_badge ?? "" });
+  }, [videos]);
+
+  const handleCardContextMenu = useCallback((event: MouseEvent, videoId: string) => {
+    event.preventDefault();
+    setContextMenu({ videoId, x: event.clientX, y: event.clientY });
+  }, []);
+
+  async function handleSaveBadge() {
+    if (!badgeEdit) {
+      return;
+    }
+
+    setSavingBadge(true);
+    try {
+      const trimmed = badgeEdit.value.trim();
+      const updated = await updateVideo(badgeEdit.videoId, { card_badge: trimmed || null });
+      setVideos((current) => current.map((video) => (video.id === updated.id ? updated : video)));
+      pushToast("success", "Badge atualizado.");
+      setBadgeEdit(null);
+    } catch (error) {
+      const message = error instanceof Error ? error.message : "Falha ao salvar badge";
+      pushToast("error", message);
+    } finally {
+      setSavingBadge(false);
+    }
+  }
+
+  async function handleRemoveBadge() {
+    if (!badgeEdit) {
+      return;
+    }
+
+    setSavingBadge(true);
+    try {
+      const updated = await updateVideo(badgeEdit.videoId, { card_badge: null });
+      setVideos((current) => current.map((video) => (video.id === updated.id ? updated : video)));
+      pushToast("success", "Badge removido.");
+      setBadgeEdit(null);
+    } catch (error) {
+      const message = error instanceof Error ? error.message : "Falha ao remover badge";
+      pushToast("error", message);
+    } finally {
+      setSavingBadge(false);
+    }
+  }
+
+  async function handleBatchThumbnail(event: ChangeEvent<HTMLInputElement>) {
+    const file = event.target.files?.[0];
+    if (!file || selectedVideoIds.size === 0) {
+      return;
+    }
+
+    if (!file.type.startsWith("image/")) {
+      pushToast("error", "Selecione um arquivo de imagem valido.");
+      return;
+    }
+
+    setBatchUploading(true);
+    const ids = Array.from(selectedVideoIds);
+    let success = 0;
+    let failed = 0;
+
+    for (const id of ids) {
+      try {
+        await uploadThumbnail(id, file);
+        success++;
+      } catch {
+        failed++;
+      }
+    }
+
+    try {
+      const response = await fetchVideos({ query, page, pageSize: PAGE_SIZE, folder: selectedFolder });
+      const sortedItems = [...response.items].sort((a, b) => a.path.localeCompare(b.path));
+      setVideos(sortedItems);
+    } catch {
+      // ignore refresh errors
+    }
+
+    setSelectedVideoIds(new Set());
+    setBatchUploading(false);
+    if (batchThumbnailInputRef.current) {
+      batchThumbnailInputRef.current.value = "";
+    }
+
+    if (failed > 0) {
+      pushToast("error", `Thumbnail aplicada em ${success} video(s). ${failed} falha(s).`);
+    } else {
+      pushToast("success", `Thumbnail aplicada em ${success} video(s).`);
+    }
+  }
 
 
 
@@ -381,6 +525,53 @@ export default function HomePage() {
       <main className="min-w-0 flex-1 overflow-y-auto">
           <section className="px-4 pb-6 pt-5 sm:px-6">
 
+            {!loading && videos.length > 0 && (
+              <div className="mb-4 flex flex-wrap items-center gap-2">
+                <button
+                  type="button"
+                  onClick={toggleSelectionMode}
+                  className="rounded-full bg-slate-900/60 px-3 py-2 text-sm font-semibold text-slate-200 shadow-sm ring-1 ring-slate-800/60 transition-all duration-200 ease-in-out hover:-translate-y-0.5 hover:shadow-lg hover:ring-indigo-500/40"
+                >
+                  {selectionMode ? "Cancelar selecao" : "Selecionar videos"}
+                </button>
+                {selectionMode && (
+                  <>
+                    <button
+                      type="button"
+                      onClick={selectAllOnPage}
+                      className="rounded-full bg-slate-900/60 px-3 py-2 text-sm font-semibold text-slate-200 shadow-sm ring-1 ring-slate-800/60 transition-all duration-200 ease-in-out hover:-translate-y-0.5 hover:shadow-lg hover:ring-indigo-500/40"
+                    >
+                      Selecionar todos
+                    </button>
+                    <button
+                      type="button"
+                      onClick={clearSelection}
+                      disabled={selectedVideoIds.size === 0}
+                      className="rounded-full bg-slate-900/60 px-3 py-2 text-sm font-semibold text-slate-200 shadow-sm ring-1 ring-slate-800/60 transition-all duration-200 ease-in-out hover:-translate-y-0.5 hover:shadow-lg hover:ring-indigo-500/40 disabled:cursor-not-allowed disabled:opacity-50"
+                    >
+                      Limpar
+                    </button>
+                  </>
+                )}
+                {selectionMode && selectedVideoIds.size > 0 && (
+                  <button
+                    type="button"
+                    disabled={batchUploading}
+                    onClick={() => batchThumbnailInputRef.current?.click()}
+                    className="rounded-full bg-indigo-600 px-3 py-2 text-sm font-semibold text-white shadow-sm ring-1 ring-indigo-500/60 transition-all duration-200 ease-in-out hover:-translate-y-0.5 hover:bg-indigo-500 hover:shadow-lg disabled:cursor-not-allowed disabled:opacity-50"
+                  >
+                    {batchUploading ? "Aplicando..." : `Aplicar thumbnail (${selectedVideoIds.size})`}
+                  </button>
+                )}
+                <input
+                  ref={batchThumbnailInputRef}
+                  type="file"
+                  accept="image/*"
+                  className="hidden"
+                  onChange={handleBatchThumbnail}
+                />
+              </div>
+            )}
 
             {loading ? (
               <div className="grid gap-4 [grid-template-columns:repeat(auto-fill,minmax(240px,1fr))]">
@@ -405,12 +596,43 @@ export default function HomePage() {
             ) : (
               <div className="grid gap-4 [grid-template-columns:repeat(auto-fill,minmax(240px,1fr))]">
                 {videos.map((video, index) => (
-                  <Link
+                  <div
                     key={video.id}
-                    href={`/video?id=${video.id}`}
-                    className="group relative flex flex-col overflow-hidden rounded-2xl bg-slate-900/60 shadow-sm ring-1 ring-slate-800/60 transition-all duration-200 ease-in-out hover:-translate-y-0.5 hover:shadow-lg hover:ring-indigo-500/50"
+                    className={`group relative flex flex-col overflow-hidden rounded-2xl bg-slate-900/60 shadow-sm ring-1 transition-all duration-200 ease-in-out hover:-translate-y-0.5 hover:shadow-lg hover:ring-indigo-500/50 ${selectionMode && selectedVideoIds.has(video.id) ? "ring-indigo-500/70" : "ring-slate-800/60"}`}
                     style={{ animation: "cascadeFade 0.55s ease both", animationDelay: `${index * 60}ms` }}
+                    onContextMenu={(event) => handleCardContextMenu(event, video.id)}
                   >
+                    {selectionMode && (
+                      <label
+                        className="absolute left-2 top-2 z-30 flex h-7 w-7 cursor-pointer items-center justify-center rounded-md bg-slate-900/90 ring-1 ring-slate-700/80"
+                        onClick={(event) => event.stopPropagation()}
+                      >
+                        <input
+                          type="checkbox"
+                          checked={selectedVideoIds.has(video.id)}
+                          onChange={() => toggleVideoSelection(video.id)}
+                          className="h-4 w-4 rounded border-slate-600 bg-slate-800 text-indigo-500 focus:ring-indigo-500/40"
+                        />
+                      </label>
+                    )}
+
+                    <button
+                      type="button"
+                      className={`absolute left-2 z-30 flex h-7 w-7 items-center justify-center rounded-md bg-slate-900/90 text-sm font-bold text-slate-200 opacity-0 ring-1 ring-slate-700/80 transition-opacity hover:bg-slate-800 group-hover:opacity-100 ${selectionMode ? "top-11" : "top-2"}`}
+                      onClick={(event) => {
+                        event.preventDefault();
+                        event.stopPropagation();
+                        setContextMenu({ videoId: video.id, x: event.clientX, y: event.clientY });
+                      }}
+                      aria-label="Menu do video"
+                    >
+                      ⋯
+                    </button>
+
+                    <Link
+                      href={`/video?id=${video.id}`}
+                      className="flex flex-col"
+                    >
                     <div className="relative aspect-video w-full shrink-0 overflow-hidden bg-slate-950">
                       {video.thumbnail_url ? (
                         <img
@@ -430,6 +652,12 @@ export default function HomePage() {
                         </>
                       )}
 
+                      {video.card_badge ? (
+                        <span className="absolute right-2 top-2 z-20 max-w-[calc(100%-1rem)] truncate rounded-md bg-white px-2 py-0.5 text-[10px] font-semibold text-slate-900 shadow-sm">
+                          {video.card_badge}
+                        </span>
+                      ) : null}
+
                       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-black/60 to-transparent" />
                       <div className="absolute bottom-2 left-2 flex flex-wrap items-center gap-1.5">
                         <span className="inline-flex rounded-full bg-black/60 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-slate-200 ring-1 ring-white/10 backdrop-blur-sm">
@@ -443,7 +671,7 @@ export default function HomePage() {
                       </div>
 
                       {activeWatchers[video.id] && activeWatchers[video.id].length > 0 && (
-                        <div className="absolute right-2 top-2 z-10 flex flex-col items-end gap-1.5 pointer-events-none">
+                        <div className={`absolute right-2 z-10 flex flex-col items-end gap-1.5 pointer-events-none ${video.card_badge ? "top-9" : "top-2"}`}>
                           <div className="inline-flex items-center justify-center gap-1.5 rounded-full bg-indigo-500/95 px-2 py-0.5 text-[10px] font-bold text-white shadow-md ring-1 ring-white/20 backdrop-blur-md">
                             <span className="relative flex h-2 w-2">
                               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-200 opacity-75"></span>
@@ -470,7 +698,8 @@ export default function HomePage() {
                         {formatFileSize(video.size_bytes)}
                       </span>
                     </div>
-                  </Link>
+                    </Link>
+                  </div>
                 ))}
               </div>
             )}
@@ -505,7 +734,73 @@ export default function HomePage() {
           </section>
         </main>
 
+      {contextMenu && (
+        <div
+          className="fixed z-50 min-w-[140px] rounded-lg bg-slate-800 py-1 shadow-lg ring-1 ring-slate-700"
+          style={{ left: contextMenu.x, top: contextMenu.y }}
+          onClick={(event) => event.stopPropagation()}
+        >
+          <button
+            type="button"
+            className="block w-full px-4 py-2 text-left text-sm text-slate-200 hover:bg-slate-700"
+            onClick={() => {
+              openBadgeEdit(contextMenu.videoId);
+              setContextMenu(null);
+            }}
+          >
+            Editar badge
+          </button>
+        </div>
+      )}
 
+      {badgeEdit && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4"
+          onClick={() => setBadgeEdit(null)}
+        >
+          <div
+            className="w-full max-w-sm rounded-2xl border border-slate-700 bg-slate-900 p-5 shadow-xl"
+            onClick={(event) => event.stopPropagation()}
+          >
+            <h3 className="text-sm font-semibold text-slate-100">Badge do card</h3>
+            <p className="mt-1 text-xs text-slate-400">Texto exibido no canto superior direito do card.</p>
+            <input
+              type="text"
+              value={badgeEdit.value}
+              maxLength={50}
+              onChange={(event) => setBadgeEdit({ ...badgeEdit, value: event.target.value })}
+              placeholder="Ex: Novo, Destaque..."
+              className="mt-3 w-full rounded-xl border border-slate-600 bg-slate-800 px-3 py-2 text-sm text-slate-100 outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/40"
+            />
+            <div className="mt-4 flex flex-wrap gap-2">
+              <button
+                type="button"
+                disabled={savingBadge}
+                onClick={handleSaveBadge}
+                className="rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-500 disabled:opacity-50"
+              >
+                {savingBadge ? "Salvando..." : "Salvar"}
+              </button>
+              <button
+                type="button"
+                disabled={savingBadge}
+                onClick={handleRemoveBadge}
+                className="rounded-xl border border-slate-600 px-4 py-2 text-sm font-semibold text-slate-200 hover:bg-slate-800 disabled:opacity-50"
+              >
+                Remover
+              </button>
+              <button
+                type="button"
+                disabled={savingBadge}
+                onClick={() => setBadgeEdit(null)}
+                className="rounded-xl px-4 py-2 text-sm font-semibold text-slate-400 hover:text-slate-200 disabled:opacity-50"
+              >
+                Cancelar
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
 
       </div>
     </div>

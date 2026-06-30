@@ -9,6 +9,7 @@ export interface VideoItem {
   size_bytes: number | null;
   thumbnail_path?: string | null;
   thumbnail_url?: string | null;
+  card_badge?: string | null;
   playback_url: string;
   is_title_custom: boolean;
   created_at: string;

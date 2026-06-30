@@ -30,11 +30,16 @@ export const updateMarkerBodySchema = z
 export const updateVideoBodySchema = z
   .object({
     title: markerTitleSchema.optional(),
-    description: z.string().trim().max(2000).optional()
+    description: z.string().trim().max(2000).optional(),
+    card_badge: z.string().trim().max(50).nullable().optional()
   })
-  .refine((value) => value.title !== undefined || value.description !== undefined, {
-    message: "Informe ao menos um campo para atualizar"
-  });
+  .refine(
+    (value) =>
+      value.title !== undefined || value.description !== undefined || value.card_badge !== undefined,
+    {
+      message: "Informe ao menos um campo para atualizar"
+    }
+  );
 
 export const listVideosQuerySchema = z.object({
   page: z.coerce.number().int().min(1).default(1),

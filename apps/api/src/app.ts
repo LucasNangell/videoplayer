@@ -64,6 +64,7 @@ interface VideoRow {
   duration_ms: number | null;
   size_bytes: number | null;
   thumbnail_path: string | null;
+  card_badge: string | null;
   is_title_custom: number;
   created_at: string;
   updated_at: string;
@@ -99,6 +100,7 @@ function toVideoResponse(row: VideoRow) {
     size_bytes: row.size_bytes,
     thumbnail_path: row.thumbnail_path,
     thumbnail_url: row.thumbnail_path ? `/thumbnails/${row.thumbnail_path}` : null,
+    card_badge: row.card_badge?.trim() || null,
     playback_url: `/media/${encodeMediaPath(String(row.path))}`,
     is_title_custom: !!row.is_title_custom,
     created_at: row.created_at,
@@ -134,7 +136,7 @@ function isUniqueError(error: unknown): boolean {
 async function assertVideoExists(db: SqliteDatabase, videoId: string): Promise<VideoRow> {
   const [rows] = await db.execute(
     `
-      SELECT id, path, type, title, description, transcription_path, duration_ms, size_bytes, thumbnail_path, is_title_custom, created_at, updated_at
+      SELECT id, path, type, title, description, transcription_path, duration_ms, size_bytes, thumbnail_path, card_badge, is_title_custom, created_at, updated_at
       FROM videos
       WHERE id = ?
     `,
@@ -327,7 +329,7 @@ export function buildApp(input: BuildAppInput): FastifyInstance {
 
     const [itemsRows] = await db.execute(
       `
-        SELECT id, path, type, title, description, transcription_path, duration_ms, size_bytes, thumbnail_path, is_title_custom, created_at, updated_at
+        SELECT id, path, type, title, description, transcription_path, duration_ms, size_bytes, thumbnail_path, card_badge, is_title_custom, created_at, updated_at
         FROM videos
         WHERE (? = '' OR title LIKE ? OR path LIKE ? OR description LIKE ?)
           AND path LIKE ?
@@ -384,20 +386,35 @@ export function buildApp(input: BuildAppInput): FastifyInstance {
     const body = updateVideoBodySchema.parse(request.body);
     const existing = await assertVideoExists(db, request.params.id);
 
-    const nextTitle = body.title?.trim() ?? existing.title;
+    const nextTitle = body.title !== undefined ? body.title.trim() : existing.title;
     const nextDescription =
       body.description === undefined ? existing.description : body.description.trim() || null;
+    const nextCardBadge =
+      body.card_badge === undefined
+        ? existing.card_badge
+        : body.card_badge === null || body.card_badge.trim() === ""
+          ? null
+          : body.card_badge.trim();
+    const titleOrDescUpdated = body.title !== undefined || body.description !== undefined;
 
     await db.execute(
       `
         UPDATE videos
         SET title = ?,
             description = ?,
-            is_title_custom = 1,
+            card_badge = ?,
+            is_title_custom = ?,
             updated_at = ?
         WHERE id = ?
       `,
-      [nextTitle, nextDescription, new Date().toISOString(), request.params.id]
+      [
+        nextTitle,
+        nextDescription,
+        nextCardBadge,
+        titleOrDescUpdated ? 1 : existing.is_title_custom,
+        new Date().toISOString(),
+        request.params.id
+      ]
     );
 
     const updated = await assertVideoExists(db, request.params.id);
