@@ -1,0 +1,13 @@
+{
+  "statusCode": 200,
+  "headers": {
+    "content-type": "video/mp4",
+    "cache-control": "public, max-age=3600",
+    "accept-ranges": "bytes",
+    "last-modified": "Tue, 14 Oct 2025 15:58:11 GMT",
+    "content-length": "825998389",
+    "date": "Fri, 13 Feb 2026 16:12:32 GMT",
+    "connection": "keep-alive",
+    "keep-alive": "timeout=72"
+  }
+}

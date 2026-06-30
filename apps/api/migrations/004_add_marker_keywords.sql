@@ -1,0 +1,1 @@
+ALTER TABLE markers ADD COLUMN keywords TEXT DEFAULT NULL;

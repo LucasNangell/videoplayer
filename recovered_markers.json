@@ -1,0 +1,4490 @@
+[
+  {
+    "id": "08744c87-c35d-44c2-8707-e1a49e12a1d9",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 6600000,
+    "title": "Prática: Criação de Trabalho Flatwork Frente e Verso",
+    "group_name": "2026-02-19T15:31:48.930Z",
+    "keywords": "2026-02-19T15:31:48.930Z"
+  },
+  {
+    "id": "e2f5d8e1-8274-42f9-826e-d0c45342be44",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 6077000,
+    "title": "Reserva de Cola em Revistas (Lombada Quadrada)",
+    "group_name": "2026-02-19T15:31:38.259Z",
+    "keywords": "2026-02-19T15:31:38.259Z"
+  },
+  {
+    "id": "6c667496-862d-4fc5-b8cc-dd30d9d2c6ab",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 4992000,
+    "title": "Definição de Cortes: Lombada, Cabeça, Pé e Face",
+    "group_name": "2026-02-19T15:31:26.995Z",
+    "keywords": "2026-02-19T15:31:26.995Z"
+  },
+  {
+    "id": "96f1fce2-606d-464d-bf77-9f69418d0318",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 4595000,
+    "title": "Configuração de Papel e Espessura (Uso do Micrômetro)",
+    "group_name": "2026-02-19T15:31:15.843Z",
+    "keywords": "2026-02-19T15:31:15.843Z"
+  },
+  {
+    "id": "d32a51d3-1f15-4097-8f2d-299be2b35185",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 4318000,
+    "title": "Compensação de Encolhimento (Creep / Clipe)",
+    "group_name": "2026-02-19T15:31:02.714Z",
+    "keywords": "2026-02-19T15:31:02.714Z"
+  },
+  {
+    "id": "f3cb6c37-3859-4721-a0b0-fb5cd37a183a",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 4100000,
+    "title": "Regras de Layout e Centralização na Folha",
+    "group_name": "2026-02-19T15:30:50.049Z",
+    "keywords": "2026-02-19T15:30:50.049Z"
+  },
+  {
+    "id": "b2d968fb-3152-4a96-a61d-049f721d3313",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 3983000,
+    "title": "Posicionamento, Rotação e Inversão de Pinça",
+    "group_name": "2026-02-19T15:30:39.153Z",
+    "keywords": "2026-02-19T15:30:39.153Z"
+  },
+  {
+    "id": "4b62470d-bf6c-4824-aad0-2ae9255c7093",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 3303000,
+    "title": "Esquemas de Dobra e a Norma CIP4",
+    "group_name": "2026-02-19T15:30:22.762Z",
+    "keywords": "2026-02-19T15:30:22.762Z"
+  },
+  {
+    "id": "da45d006-656b-48b2-b8c9-90de19e7ea10",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 3146000,
+    "title": "Conceitos de Imposição: Produtos Encadernados vs. Desencadernados (Flatwork)",
+    "group_name": "2026-02-19T15:30:06.880Z",
+    "keywords": "2026-02-19T15:30:06.880Z"
+  },
+  {
+    "id": "802a7972-21c9-40da-939e-d896f11743bb",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 2434000,
+    "title": "Normalize: Função Distiller e Verificação de Fontes",
+    "group_name": "2026-02-19T15:29:55.424Z",
+    "keywords": "2026-02-19T15:29:55.424Z"
+  },
+  {
+    "id": "6f4dc0a3-7610-4433-ba02-4b2536c26d72",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 2272000,
+    "title": "Ajustes de Retícula e o Significado do Asterisco (*)",
+    "group_name": "2026-02-19T15:29:44.098Z",
+    "keywords": "2026-02-19T15:29:44.098Z"
+  },
+  {
+    "id": "88c885db-0660-44a0-9e06-41ac5221873a",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 2055000,
+    "title": "Controles de Saída e Freios de Coleção (Envio de chapas avulsas)",
+    "group_name": "2026-02-19T15:29:31.553Z",
+    "keywords": "2026-02-19T15:29:31.553Z"
+  },
+  {
+    "id": "78662c5e-b224-4bd2-8aab-ad3bb76dddd0",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 1906000,
+    "title": "Renderização (RIP) e Separação de Cores",
+    "group_name": "2026-02-19T15:29:17.746Z",
+    "keywords": "2026-02-19T15:29:17.746Z"
+  },
+  {
+    "id": "bc1fffab-dc49-44b8-9694-fb7125b67ee2",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 1690000,
+    "title": "Notificação e Gerenciamento de Cores Especiais (Pantone)",
+    "group_name": "2026-02-19T15:29:06.393Z",
+    "keywords": "2026-02-19T15:29:06.393Z"
+  },
+  {
+    "id": "428277c8-d061-452b-8609-025e74ee4c05",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 1331000,
+    "title": "Aba Plano: Visão do Fluxo de Processamento",
+    "group_name": "2026-02-19T15:28:51.352Z",
+    "keywords": "2026-02-19T15:28:51.352Z"
+  },
+  {
+    "id": "fc3abfb6-0335-41f3-85bb-c312b330049e",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 948000,
+    "title": "Aba Opções: Prioridade e Backup/Arquivamento Automático",
+    "group_name": "2026-02-19T15:28:34.344Z",
+    "keywords": "2026-02-19T15:28:34.344Z"
+  },
+  {
+    "id": "7c343559-c8ba-4e1a-867d-4e7ff77b2e8e",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 648000,
+    "title": "Aba Administração: Dados do Cliente e Variáveis de Montagem",
+    "group_name": "2026-02-19T15:28:17.143Z",
+    "keywords": "2026-02-19T15:28:17.143Z"
+  },
+  {
+    "id": "1de96f19-6959-4a8c-ab22-eca17d2a2907",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 593000,
+    "title": "Interface do \"Ticket\": As Seis Abas de Configuração",
+    "group_name": "2026-02-19T15:27:53.290Z",
+    "keywords": "2026-02-19T15:27:53.290Z"
+  },
+  {
+    "id": "b07587f1-5f33-4e9f-815f-c3a1b355e7cd",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 390000,
+    "title": "Arquitetura do Sistema (Diferença entre Order e Job)",
+    "group_name": "2026-02-19T15:10:13.957Z",
+    "keywords": "2026-02-19T15:10:13.957Z"
+  },
+  {
+    "id": "9b941240-dfd6-4635-bda1-1587e8fb77f3",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 10000,
+    "title": "Organização de Pastas e Estratégia de Nomenclatura (OS/Ano)",
+    "group_name": "2026-02-19T15:09:14.120Z",
+    "keywords": "2026-02-19T15:09:14.120Z"
+  },
+  {
+    "id": "c11dfd67-ad8b-4b7e-b570-3f8ddae2fb19",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 2993000,
+    "title": "Imposição",
+    "group_name": "2026-02-19T15:01:47.424Z",
+    "keywords": "2026-02-19T15:01:47.424Z"
+  },
+  {
+    "id": "9660b754-bb7f-4184-8993-8e41c28b7e39",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 12553000,
+    "title": "Casos Especiais: Montagem de Grades/Matrizes e Múltiplos Modelos",
+    "group_name": "2026-02-19T15:33:34.668Z",
+    "keywords": "2026-02-19T15:33:34.668Z"
+  },
+  {
+    "id": "ce014085-32c4-4263-9ce9-f6f42068897f",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 12043000,
+    "title": "Ajuste e Redimensionamento Automático de Tamanho de Página",
+    "group_name": "2026-02-19T15:33:23.742Z",
+    "keywords": "2026-02-19T15:33:23.742Z"
+  },
+  {
+    "id": "1ee8574a-449f-4814-bdb6-16ee48ca8c67",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 11980000,
+    "title": "Inclusão de Páginas Brancas no Trabalho",
+    "group_name": "2026-02-19T15:33:13.373Z",
+    "keywords": "2026-02-19T15:33:13.373Z"
+  },
+  {
+    "id": "038109e6-89d1-45a4-a65b-5131d384a3ae",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 11558000,
+    "title": "Gerenciamento de Páginas: Carregamento de PDFs no Banco de Páginas",
+    "group_name": "2026-02-19T15:32:58.715Z",
+    "keywords": "2026-02-19T15:32:58.715Z"
+  },
+  {
+    "id": "9614dad8-a44b-4acf-a3b6-65d319b8b9d1",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 11289000,
+    "title": "Imposição Manual e Alinhamento para Corte Seco",
+    "group_name": "2026-02-19T15:32:44.827Z",
+    "keywords": "2026-02-19T15:32:44.827Z"
+  },
+  {
+    "id": "a750d56b-786e-4a14-aff3-6c3a1f125984",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 7912000,
+    "title": "O Conceito de Submeter o Trabalho (Ícone do Foguetinho)",
+    "group_name": "2026-02-19T15:32:29.115Z",
+    "keywords": "2026-02-19T15:32:29.115Z"
+  },
+  {
+    "id": "7b0ca1ba-86bb-4e28-bbd2-74619a9d3b2b",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 7363000,
+    "title": "Seleção de Máquina e Papel (Método de Arrastar)",
+    "group_name": "2026-02-19T15:32:17.371Z",
+    "keywords": "2026-02-19T15:32:17.371Z"
+  },
+  {
+    "id": "f6b75388-07ed-4a4c-9c74-547855799ca0",
+    "video_id": "2c7c638a1c99ecb41b620c05e2e6698ed192abe5",
+    "time_ms": 7242000,
+    "title": "Uso da Ferramenta Inspector (Ctrl + I)",
+    "group_name": "2026-02-19T15:32:01.708Z",
+    "keywords": "2026-02-19T15:32:01.708Z"
+  },
+  {
+    "id": "6e257701-8679-4639-9f6a-9b5b5434f0f1",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 1034000,
+    "title": "Configurações para fluxo misto (Colorido/PB) e máquinas com reversão (SM 74)",
+    "group_name": "2026-02-19T15:53:15.013Z",
+    "keywords": "2026-02-19T15:53:15.013Z"
+  },
+  {
+    "id": "69f404fd-1900-4883-ab4f-1cdeb27b2c15",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 837000,
+    "title": "Intercalação de cadernos e montagem de múltiplos esquemas na mesma folha",
+    "group_name": "2026-02-19T15:53:02.845Z",
+    "keywords": "2026-02-19T15:53:02.845Z"
+  },
+  {
+    "id": "50a71999-4773-4c6f-b3be-03ae06737dd9",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 681000,
+    "title": "Criação de trabalhos com paginações complexas (ex: 76 páginas) e sobras de cadernos",
+    "group_name": "2026-02-19T15:52:47.542Z",
+    "keywords": "2026-02-19T15:52:47.542Z"
+  },
+  {
+    "id": "e18d0750-6c8b-4d32-bf3d-35fec5cb86a1",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 497000,
+    "title": "Uso do Inspector (Ctrl + I) para seleção de máquina e repetição de imposição",
+    "group_name": "2026-02-19T15:52:36.885Z",
+    "keywords": "2026-02-19T15:52:36.885Z"
+  },
+  {
+    "id": "2e1294c7-1139-4c92-89c0-ea1d787fa574",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 425000,
+    "title": "Seleção de esquemas de dobra e ajustes de pinça invertida ou rotação.",
+    "group_name": "2026-02-19T15:52:18.460Z",
+    "keywords": "2026-02-19T15:52:18.460Z"
+  },
+  {
+    "id": "306a5a77-e23b-41a0-a312-fce3bf4e3b6c",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 384000,
+    "title": "Uso da tecla Control para divisão automática de múltiplos cadernos em partes iguais",
+    "group_name": "2026-02-19T15:52:02.363Z",
+    "keywords": "2026-02-19T15:52:02.363Z"
+  },
+  {
+    "id": "97dc07fe-b2bd-4a30-8f38-7d7a3af37665",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 306000,
+    "title": "Gestão de Cadernos: Interface de paginação e ferramentas para dividir ou juntar cadernos",
+    "group_name": "2026-02-19T15:51:48.205Z",
+    "keywords": "2026-02-19T15:51:48.205Z"
+  },
+  {
+    "id": "b420fde9-5532-479a-939d-629856fc2133",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 183000,
+    "title": "Prática: Iniciando um trabalho editorial a partir de modelos e definição de formatos",
+    "group_name": "2026-02-19T15:51:34.469Z",
+    "keywords": "2026-02-19T15:51:34.469Z"
+  },
+  {
+    "id": "7923d15c-9a80-4089-987c-c19a7bba5444",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 144000,
+    "title": "Definição de aberturas de caderno, sangrias e \"rir americana\"",
+    "group_name": "2026-02-19T15:51:21.091Z",
+    "keywords": "2026-02-19T15:51:21.091Z"
+  },
+  {
+    "id": "a3520517-a787-404e-80ec-e41cf166a43e",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 120000,
+    "title": "Conceitos de Editorial: Materiais encadernados e a norma de esquemas de dobra",
+    "group_name": "2026-02-19T15:50:59.990Z",
+    "keywords": "2026-02-19T15:50:59.990Z"
+  },
+  {
+    "id": "e186c9c7-0297-42ec-a2d9-215c2d6e98c3",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 3000,
+    "title": "Introdução e revisão de materiais desencadernados (flatwork)",
+    "group_name": "2026-02-19T15:50:39.427Z",
+    "keywords": "2026-02-19T15:50:39.427Z"
+  },
+  {
+    "id": "1644e133-a303-4c4b-9a7d-01379611a0f5",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 7342000,
+    "title": "Prática de posicionamento de barra de cores e ajuste para acompanhar variações de papel.",
+    "group_name": "2026-02-19T16:20:10.102Z",
+    "keywords": "2026-02-19T16:20:10.102Z"
+  },
+  {
+    "id": "9cb33073-5273-4b1e-aac5-aae09c6600ac",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 6808000,
+    "title": "Lógica de Ancoragem: Conceito de bordas e lados para posicionamento dinâmico de marcas.",
+    "group_name": "2026-02-19T16:20:10.097Z",
+    "keywords": "2026-02-19T16:20:10.097Z"
+  },
+  {
+    "id": "529f0cb7-1f95-46fd-bf7e-8320af75c882",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 6738000,
+    "title": "Personalização: Carregamento de arquivos PS/PDF externos para marcas da empresa.",
+    "group_name": "2026-02-19T16:20:10.092Z",
+    "keywords": "2026-02-19T16:20:10.092Z"
+  },
+  {
+    "id": "41c10855-af28-4618-bcfa-e46d8c7c4ed1",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 6591000,
+    "title": "Hierarquia de Marcas: Diferença entre marcas de página, folha de dobra e folha de impressão.",
+    "group_name": "2026-02-19T16:20:10.086Z",
+    "keywords": "2026-02-19T16:20:10.086Z"
+  },
+  {
+    "id": "752bf1ce-e405-4d42-9755-b39b385d2253",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 6400000,
+    "title": "Gerenciamento de Marcas: Escalas de calibração Agfa e elementos visuais de qualidade.",
+    "group_name": "2026-02-19T16:20:10.081Z",
+    "keywords": "2026-02-19T16:20:10.081Z"
+  },
+  {
+    "id": "3a9da93f-a84d-4bf1-9b5d-cb3de92c1930",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 5595000,
+    "title": "Modos Digitais: Cut & Stack (corte e empilhamento), Booklet e Step & Repeat.",
+    "group_name": "2026-02-19T16:20:10.075Z",
+    "keywords": "2026-02-19T16:20:10.075Z"
+  },
+  {
+    "id": "b7d5c741-fe07-4b84-b34a-74f953fb3202",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 5535000,
+    "title": "Módulo de Impressão Digital: Uso do Auto-impose.",
+    "group_name": "2026-02-19T16:20:10.070Z",
+    "keywords": "2026-02-19T16:20:10.070Z"
+  },
+  {
+    "id": "765de046-c74f-496e-a126-d8b16c15ee88",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 4493000,
+    "title": "Criação de impressoras virtuais com \"Pinça Zero\" para casos especiais de orelha.",
+    "group_name": "2026-02-19T16:20:10.065Z",
+    "keywords": "2026-02-19T16:20:10.065Z"
+  },
+  {
+    "id": "e7420705-ddc4-4bba-b431-b06891a3a410",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 3741000,
+    "title": "Definição manual de cortes de cabeça e pé para otimização de papel.",
+    "group_name": "2026-02-19T16:20:10.061Z",
+    "keywords": "2026-02-19T16:20:10.061Z"
+  },
+  {
+    "id": "3cdae957-174b-49e3-8479-ad5454dd688c",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 2697000,
+    "title": "Resolução de conflitos de espaço: Ajuste de pinça e papel para cadernos de 12 páginas com orelha.",
+    "group_name": "2026-02-19T16:20:10.056Z",
+    "keywords": "2026-02-19T16:20:10.056Z"
+  },
+  {
+    "id": "f5cf08fa-670f-4fa8-9adc-dbb5cbbaa47d",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 2312000,
+    "title": "Configuração de \"Puxada\" ou \"Orelha\" (Lek/Lap) no produto para encadernação.",
+    "group_name": "2026-02-19T16:20:10.051Z",
+    "keywords": "2026-02-19T16:20:10.051Z"
+  },
+  {
+    "id": "a588f653-30df-4dd0-95a0-2de4dbb9b8ee",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 1980000,
+    "title": "Alimentação do sistema com formatos de folha padrão (Formato 2, Formato 3, etc.).",
+    "group_name": "2026-02-19T16:20:10.043Z",
+    "keywords": "2026-02-19T16:20:10.043Z"
+  },
+  {
+    "id": "550be1b1-bf11-4b23-92c4-a68d860efde3",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 1594000,
+    "title": "Ajuste de marcas para seguirem a compensação do miolo.",
+    "group_name": "2026-02-19T16:20:10.038Z",
+    "keywords": "2026-02-19T16:20:10.038Z"
+  },
+  {
+    "id": "19e50b6a-4a66-4516-88e4-90736a1b8442",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 1495000,
+    "title": "Medição de gramatura com micrômetro e impacto no cálculo automático de compensação.",
+    "group_name": "2026-02-19T16:20:10.032Z",
+    "keywords": "2026-02-19T16:20:10.032Z"
+  },
+  {
+    "id": "26a622e4-b470-4ee8-ac2c-9e2e3723d3c1",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 1424000,
+    "title": "Regras de compensação: Diferença entre dimensionar (escala) e deslocar (posição)",
+    "group_name": "2026-02-19T15:53:59.909Z",
+    "keywords": "2026-02-19T15:53:59.909Z"
+  },
+  {
+    "id": "48dafa98-e4f4-477f-ac53-0ae126c13e2d",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 1343000,
+    "title": "Compensação de Encolhimento (Creep): Configuração para grampo canoa",
+    "group_name": "2026-02-19T15:53:41.471Z",
+    "keywords": "2026-02-19T15:53:41.471Z"
+  },
+  {
+    "id": "faedf1ef-3a44-459b-adb2-3cdf6e7120c0",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 1199000,
+    "title": "Técnica de \"Tira e Retira\" aplicada a cadernos editoriais",
+    "group_name": "2026-02-19T15:53:28.239Z",
+    "keywords": "2026-02-19T15:53:28.239Z"
+  },
+  {
+    "id": "44bd039a-db54-467f-a074-5c19eddccf97",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 3727000,
+    "title": "Configuração de fluxos de exportação automática para pastas específicas (Export Root).",
+    "group_name": "2026-02-19T16:25:22.243Z",
+    "keywords": "2026-02-19T16:25:22.243Z"
+  },
+  {
+    "id": "a3486490-92b6-4699-9ed4-a39ec8b15dce",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 3408000,
+    "title": "Uso da ferramenta Bleed Creator para criar sangria artificial via espelhamento.",
+    "group_name": "2026-02-19T16:25:22.237Z",
+    "keywords": "2026-02-19T16:25:22.237Z"
+  },
+  {
+    "id": "2d2491bb-c822-4bb0-9e85-1e88e8daf80c",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 2698000,
+    "title": "Análise prática de relatórios de Preflight e ciência de erros no sistema.",
+    "group_name": "2026-02-19T16:25:22.232Z",
+    "keywords": "2026-02-19T16:25:22.232Z"
+  },
+  {
+    "id": "cd64523b-c7ad-4cae-bfe3-cfa8578d4e7e",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 2361000,
+    "title": "Conceito de fluxo de Export: Exportação de PDFs normalizados antes da gravação.",
+    "group_name": "2026-02-19T16:25:22.227Z",
+    "keywords": "2026-02-19T16:25:22.227Z"
+  },
+  {
+    "id": "640141b9-bd5c-4fbe-914f-c03aafa9ea98",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 1861000,
+    "title": "Verificação de sangria, resoluções mínimas e qualidade de compactação JPEG.",
+    "group_name": "2026-02-19T16:25:22.221Z",
+    "keywords": "2026-02-19T16:25:22.221Z"
+  },
+  {
+    "id": "1f1471d6-ab48-4539-a2f2-72041bd8bd51",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 1331000,
+    "title": "Configuração de parâmetros de Preflight: Definição de erros (Failure) vs. avisos (Warning).",
+    "group_name": "2026-02-19T16:25:22.216Z",
+    "keywords": "2026-02-19T16:25:22.216Z"
+  },
+  {
+    "id": "f41ea89f-91fe-4357-8ea5-098d37394be5",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 1023000,
+    "title": "Discussão sobre transparências \"normais\" vs. modos de mesclagem complexos (Multiply, Luminosity).",
+    "group_name": "2026-02-19T16:25:22.211Z",
+    "keywords": "2026-02-19T16:25:22.211Z"
+  },
+  {
+    "id": "1de44698-afad-4516-8243-1366f4399c52",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 932000,
+    "title": "Ações de correção automática: Remoção de perfis ICC e achatamento de transparências.",
+    "group_name": "2026-02-19T16:25:22.202Z",
+    "keywords": "2026-02-19T16:25:22.202Z"
+  },
+  {
+    "id": "04ecc1a5-c9da-4aa8-a58d-1b7304ed3f13",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 809000,
+    "title": "Diferenças técnicas entre arquivos PDFX1A (achatado) e PDFX4 (transparências e RGB).",
+    "group_name": "2026-02-19T16:25:22.197Z",
+    "keywords": "2026-02-19T16:25:22.197Z"
+  },
+  {
+    "id": "3ab8ff28-d5ed-4706-8866-290b49eae259",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 609000,
+    "title": "Tipos de PDF na indústria (X1A, X3, X4, X6) e suas permissões de transparência e cores.",
+    "group_name": "2026-02-19T16:25:22.191Z",
+    "keywords": "2026-02-19T16:25:22.191Z"
+  },
+  {
+    "id": "d3827b89-e166-44f9-9606-f7bb00bf3cff",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 518000,
+    "title": "Introdução ao módulo de Preflight: Perfis de verificação e listas de ações.",
+    "group_name": "2026-02-19T16:25:22.187Z",
+    "keywords": "2026-02-19T16:25:22.187Z"
+  },
+  {
+    "id": "ac918d1a-7038-4431-ae77-12972a7eb670",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 305000,
+    "title": "Criação de padrões de deslocamento de pinça (Ex: +10mm) para uso no Autoimpose.",
+    "group_name": "2026-02-19T16:25:22.182Z",
+    "keywords": "2026-02-19T16:25:22.182Z"
+  },
+  {
+    "id": "788aaf42-a19a-4248-bb7d-8c6c3007f320",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 30000,
+    "title": "Ajustes de posicionamento da montagem e deslocamento de pinça no Inspector.",
+    "group_name": "2026-02-19T16:25:22.176Z",
+    "keywords": "2026-02-19T16:25:22.176Z"
+  },
+  {
+    "id": "fbc7c48c-2378-4ce2-bef4-a2f1700bd36c",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 9171000,
+    "title": "Ajustes finais de pinça variável e compensação de folha para gravação de chapas.",
+    "group_name": "2026-02-19T16:20:10.123Z",
+    "keywords": "2026-02-19T16:20:10.123Z"
+  },
+  {
+    "id": "feb8c6c6-6e24-44c5-af82-23f892d3709f",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 8558000,
+    "title": "Estudo de Caso Final: Montagem de miolo (64 páginas) com capa integrada no mesmo ticket.",
+    "group_name": "2026-02-19T16:20:10.117Z",
+    "keywords": "2026-02-19T16:20:10.117Z"
+  },
+  {
+    "id": "2bd12dea-0476-4c38-994e-d6f883baed4e",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 7712000,
+    "title": "Configuração do \"Margeador\" (marca lateral/sideray) e ancoragem no limite do papel.",
+    "group_name": "2026-02-19T16:20:10.111Z",
+    "keywords": "2026-02-19T16:20:10.111Z"
+  },
+  {
+    "id": "916680dd-fc02-4476-ad49-fff09ad146ff",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 7600000,
+    "title": "Gravador de Marcas: Regras de automação (marcas fixas vs. manuais por máquina).",
+    "group_name": "2026-02-19T16:20:10.106Z",
+    "keywords": "2026-02-19T16:20:10.106Z"
+  },
+  {
+    "id": "3fbfa00f-5f21-4174-8522-3c320672e3bf",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 160000,
+    "title": "Normas ISO e Versões de PDF/X (X-1a, X-3, X-4 e o novo X-6).",
+    "group_name": "2026-02-19T16:35:08.005Z",
+    "keywords": "2026-02-19T16:35:08.005Z"
+  },
+  {
+    "id": "416dcdd2-8e6b-4b0d-b713-7ced45a091de",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 97000,
+    "title": "Padrões da indústria e o papel do Ghent Workgroup (GWG).",
+    "group_name": "2026-02-19T16:35:07.997Z",
+    "keywords": "2026-02-19T16:35:07.997Z"
+  },
+  {
+    "id": "c2b7da0e-e65d-44f8-9d85-bbadb97b9fc6",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 51000,
+    "title": "Recursos de verificação e gerenciamento de cores (Preflight ATP).",
+    "group_name": "2026-02-19T16:35:07.991Z",
+    "keywords": "2026-02-19T16:35:07.991Z"
+  },
+  {
+    "id": "18093385-1f32-4f6e-b252-0866f08c1025",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 15000,
+    "title": "Introdução à Normalização de PDF e Preflight.",
+    "group_name": "2026-02-19T16:35:07.987Z",
+    "keywords": "2026-02-19T16:35:07.987Z"
+  },
+  {
+    "id": "449bb9d5-d0ca-41bb-b2ae-acd42baf62b2",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 10311000,
+    "title": "Uso de variáveis de sistema (OS, Nome do Trabalho, Formato do Papel) nas marcas da chapa.",
+    "group_name": "2026-02-19T16:25:22.302Z",
+    "keywords": "2026-02-19T16:25:22.302Z"
+  },
+  {
+    "id": "e5b90bca-439f-415a-b04f-a50411e10401",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 9931000,
+    "title": "Lógica de ancoragem dinâmica de marcas em relação às bordas da chapa.",
+    "group_name": "2026-02-19T16:25:22.298Z",
+    "keywords": "2026-02-19T16:25:22.298Z"
+  },
+  {
+    "id": "e7d103f5-ae75-431f-9ca7-3a2eb6d7e4fd",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 9687000,
+    "title": "Personalização de Marcas: Importação de logotipos e uso do Gravador de Marcas.",
+    "group_name": "2026-02-19T16:25:22.293Z",
+    "keywords": "2026-02-19T16:25:22.293Z"
+  },
+  {
+    "id": "69796325-37c2-43d8-a997-76f7507148e3",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 7912000,
+    "title": "Configuração de múltiplas saídas: CTP e Prova Digital rasterizada (PDF Proofer).",
+    "group_name": "2026-02-19T16:25:22.288Z",
+    "keywords": "2026-02-19T16:25:22.288Z"
+  },
+  {
+    "id": "29c1032a-a2c9-462e-b599-b527d514bf86",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 7622000,
+    "title": "Inclusão de encartes e marcadores de página no fluxo editorial.",
+    "group_name": "2026-02-19T16:25:22.282Z",
+    "keywords": "2026-02-19T16:25:22.282Z"
+  },
+  {
+    "id": "ac04268f-9525-4d8f-9067-9068a1113b18",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 7100000,
+    "title": "Multi-produtos: Rodar capas de dois materiais diferentes na mesma montagem/chapa.",
+    "group_name": "2026-02-19T16:25:22.277Z",
+    "keywords": "2026-02-19T16:25:22.277Z"
+  },
+  {
+    "id": "14b33e38-eaae-42b2-b8aa-115a8e68146f",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 6754000,
+    "title": "Recurso para ajustar automaticamente o tamanho da página da imposição ao PDF do cliente.",
+    "group_name": "2026-02-19T16:25:22.272Z",
+    "keywords": "2026-02-19T16:25:22.272Z"
+  },
+  {
+    "id": "d771bdf2-62c2-400f-bba9-5d2aa3b1cfd5",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 6576000,
+    "title": "Criação de capas com abas/orelhas e ajuste automático de paginação.",
+    "group_name": "2026-02-19T16:25:22.269Z",
+    "keywords": "2026-02-19T16:25:22.269Z"
+  },
+  {
+    "id": "349a936d-5d60-4e4a-9e11-2123fac5e3ff",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 6375000,
+    "title": "Configuração de lombada (manual vs. automática) e páginas casadas.",
+    "group_name": "2026-02-19T16:25:22.265Z",
+    "keywords": "2026-02-19T16:25:22.265Z"
+  },
+  {
+    "id": "1e134291-5ed4-4f65-a59b-17aa71e451ce",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 6303000,
+    "title": "Editorial Avançado: Adição de capas em materiais encadernados.",
+    "group_name": "2026-02-19T16:25:22.262Z",
+    "keywords": "2026-02-19T16:25:22.262Z"
+  },
+  {
+    "id": "a91e8021-ae03-4710-b622-03bccad5929d",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 5994000,
+    "title": "Ajustes individuais de retícula, trapping e conversão de cores no fluxo misto.",
+    "group_name": "2026-02-19T16:25:22.258Z",
+    "keywords": "2026-02-19T16:25:22.258Z"
+  },
+  {
+    "id": "daf5fb79-a061-4823-8639-5b1263cc6a04",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 5713000,
+    "title": "Fluxo Misto: Gerenciamento de cadernos que saem em máquinas diferentes no mesmo trabalho.",
+    "group_name": "2026-02-19T16:25:22.255Z",
+    "keywords": "2026-02-19T16:25:22.255Z"
+  },
+  {
+    "id": "865499a1-6837-4b76-b66a-857a6ca5458b",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 4864000,
+    "title": "Impacto do Output Intent (Fogra 39, etc.) na visualização e fidelidade de cores do PDF.",
+    "group_name": "2026-02-19T16:25:22.251Z",
+    "keywords": "2026-02-19T16:25:22.251Z"
+  },
+  {
+    "id": "ca602ec5-d938-471b-85d7-a6afa5068cc3",
+    "video_id": "8a8c6056b4601c12e1475f670782217e187d51c7",
+    "time_ms": 4623000,
+    "title": "Ferramenta Resolve Spreads: Corte automático de páginas duplas em páginas individuais.",
+    "group_name": "2026-02-19T16:25:22.247Z",
+    "keywords": "2026-02-19T16:25:22.247Z"
+  },
+  {
+    "id": "d8fc87fe-74c0-4806-a1e2-665fdf3fb044",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 4414000,
+    "title": "Cálculo automático de largura de lombada baseada em gramatura.",
+    "group_name": "2026-02-19T16:35:08.123Z",
+    "keywords": "2026-02-19T16:35:08.123Z"
+  },
+  {
+    "id": "384b8ab9-8daa-4bcf-8484-046646a7cf08",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 3524000,
+    "title": "Configuração de lombada, orelhas (flaps) e páginas casadas.",
+    "group_name": "2026-02-19T16:35:08.116Z",
+    "keywords": "2026-02-19T16:35:08.116Z"
+  },
+  {
+    "id": "3f9aa9a6-d41b-42a8-8ffb-201fab6aeae1",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 3483000,
+    "title": "Editorial Avançado: Adição de capas a produtos encadernados.",
+    "group_name": "2026-02-19T16:35:08.111Z",
+    "keywords": "2026-02-19T16:35:08.111Z"
+  },
+  {
+    "id": "8c653964-bdc3-4596-b629-f5ac0c798e94",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 3109000,
+    "title": "Parâmetros individuais de retícula e saída no fluxo misto.",
+    "group_name": "2026-02-19T16:35:08.104Z",
+    "keywords": "2026-02-19T16:35:08.104Z"
+  },
+  {
+    "id": "aa0bf2e6-2578-413b-868c-f56ee16df31f",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 2930000,
+    "title": "Fluxo Misto: Gerenciamento de múltiplas máquinas no mesmo trabalho.",
+    "group_name": "2026-02-19T16:35:08.090Z",
+    "keywords": "2026-02-19T16:35:08.090Z"
+  },
+  {
+    "id": "3e323665-91a0-4173-b8fa-f741aa23e945",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 2510000,
+    "title": "Conversão para Preto e Branco diretamente na Renderização (Render).",
+    "group_name": "2026-02-19T16:35:08.075Z",
+    "keywords": "2026-02-19T16:35:08.075Z"
+  },
+  {
+    "id": "e6953695-890e-400e-9634-dd9292ac3747",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 2322000,
+    "title": "Configuração de fluxo: Parar para análise vs. Somente Alertar.",
+    "group_name": "2026-02-19T16:35:08.071Z",
+    "keywords": "2026-02-19T16:35:08.071Z"
+  },
+  {
+    "id": "5841cea2-8bde-40e1-8ca1-8570ac129626",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 2178000,
+    "title": "Divisão de páginas duplas ou espelhadas (Resolve Spreads).",
+    "group_name": "2026-02-19T16:35:08.067Z",
+    "keywords": "2026-02-19T16:35:08.067Z"
+  },
+  {
+    "id": "68415af2-b47a-4aa0-8682-e7d08cbedbd1",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 2061000,
+    "title": "Conversão automática para Tons de Cinza (Greyscale).",
+    "group_name": "2026-02-19T16:35:08.062Z",
+    "keywords": "2026-02-19T16:35:08.062Z"
+  },
+  {
+    "id": "8b5b9732-4d71-4cec-a68b-169348c16b53",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 1963000,
+    "title": "Criação automática de sangria espelhada (Bleed Creator).",
+    "group_name": "2026-02-19T16:35:08.058Z",
+    "keywords": "2026-02-19T16:35:08.058Z"
+  },
+  {
+    "id": "f3bd5f09-b2b2-4524-8dca-39b2211a5856",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 1660000,
+    "title": "Conversão de textos em curvas (Outlines) via Modelo Rápido.",
+    "group_name": "2026-02-19T16:35:08.053Z",
+    "keywords": "2026-02-19T16:35:08.053Z"
+  },
+  {
+    "id": "d7d49954-6ed4-46e3-8275-a7f0b08b3048",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 1617000,
+    "title": "Uso de Modelos Rápidos para exportação e conversão de arquivos.",
+    "group_name": "2026-02-19T16:35:08.047Z",
+    "keywords": "2026-02-19T16:35:08.047Z"
+  },
+  {
+    "id": "690eee05-e496-47d8-b4ae-3cac3d19466a",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 1118000,
+    "title": "Interpretação de relatórios de Preflight (Avisos vs. Erros).",
+    "group_name": "2026-02-19T16:35:08.041Z",
+    "keywords": "2026-02-19T16:35:08.041Z"
+  },
+  {
+    "id": "8a5edd8a-e356-42fe-8773-31bddb776bb6",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 914000,
+    "title": "Verificação de fontes, contornos cruzados e problemas de renderização.",
+    "group_name": "2026-02-19T16:35:08.037Z",
+    "keywords": "2026-02-19T16:35:08.037Z"
+  },
+  {
+    "id": "0f7e621b-1f23-43b6-92cb-8adb7964fd65",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 760000,
+    "title": "RGB Device vs. Perfil ICC incorporado (Efeito Gray-out).",
+    "group_name": "2026-02-19T16:35:08.030Z",
+    "keywords": "2026-02-19T16:35:08.030Z"
+  },
+  {
+    "id": "6a700035-8533-4e3f-a58e-773a45114a05",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 648000,
+    "title": "Auto-ajuste de Trim Box e identificação de sangria.",
+    "group_name": "2026-02-19T16:35:08.022Z",
+    "keywords": "2026-02-19T16:35:08.022Z"
+  },
+  {
+    "id": "694c7843-0593-4022-be32-0f8fe990be00",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 545000,
+    "title": "Configuração de parâmetros de Preflight por categoria.",
+    "group_name": "2026-02-19T16:35:08.019Z",
+    "keywords": "2026-02-19T16:35:08.019Z"
+  },
+  {
+    "id": "dc13df6f-059b-4ef6-8d02-62d125caa076",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 427000,
+    "title": "Ações de correção automática (Achatamento, CMYK, Remoção de ICC).",
+    "group_name": "2026-02-19T16:35:08.015Z",
+    "keywords": "2026-02-19T16:35:08.015Z"
+  },
+  {
+    "id": "85ac309b-67cd-4d88-97ce-d5a2f8218602",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 231000,
+    "title": "Diferenças técnicas: Transparência e RGB em arquivos PDF/X.",
+    "group_name": "2026-02-19T16:35:08.009Z",
+    "keywords": "2026-02-19T16:35:08.009Z"
+  },
+  {
+    "id": "bdf55a25-9721-45ea-abd1-1de046f5912e",
+    "video_id": "9afce3ff75e744a418ab5a095838fe9ead6e0967",
+    "time_ms": 582000,
+    "title": "Testes de envio de e-mail e análise de erros de conexão com o servidor (peer).",
+    "group_name": "2026-02-19T16:37:51.621Z",
+    "keywords": "2026-02-19T16:37:51.621Z"
+  },
+  {
+    "id": "644c5f01-04db-4f22-a81f-97b56341be29",
+    "video_id": "9afce3ff75e744a418ab5a095838fe9ead6e0967",
+    "time_ms": 370000,
+    "title": "Configuração prática do servidor de correio eletrônico (SMTP) no Apogee.",
+    "group_name": "2026-02-19T16:37:51.608Z",
+    "keywords": "2026-02-19T16:37:51.608Z"
+  },
+  {
+    "id": "d91c0d32-6257-4fc2-8427-3c624706c5d5",
+    "video_id": "9afce3ff75e744a418ab5a095838fe9ead6e0967",
+    "time_ms": 260000,
+    "title": "Prioridade para configuração das credenciais de e-mail do portal.",
+    "group_name": "2026-02-19T16:37:51.584Z",
+    "keywords": "2026-02-19T16:37:51.584Z"
+  },
+  {
+    "id": "76c5c341-1a45-4ca8-8d2d-e495a6d791c2",
+    "video_id": "9afce3ff75e744a418ab5a095838fe9ead6e0967",
+    "time_ms": 145000,
+    "title": "Situação atual do fluxo digital: montagem manual e envio de PDF offline.",
+    "group_name": "2026-02-19T16:37:51.562Z",
+    "keywords": "2026-02-19T16:37:51.562Z"
+  },
+  {
+    "id": "c526bf9a-9436-4a0e-ae6c-9be4e08109a4",
+    "video_id": "9afce3ff75e744a418ab5a095838fe9ead6e0967",
+    "time_ms": 131000,
+    "title": "Discussão sobre o protocolo JDF para intercâmbio de informações entre sistemas.",
+    "group_name": "2026-02-19T16:37:51.534Z",
+    "keywords": "2026-02-19T16:37:51.534Z"
+  },
+  {
+    "id": "93c8ac2a-ea72-44a6-9472-1897667011ea",
+    "video_id": "9afce3ff75e744a418ab5a095838fe9ead6e0967",
+    "time_ms": 94000,
+    "title": "Problemas detectados com a ferramenta Submit Test Tools e falha de comunicação.",
+    "group_name": "2026-02-19T16:37:51.494Z",
+    "keywords": "2026-02-19T16:37:51.494Z"
+  },
+  {
+    "id": "a79a9f4d-9fa6-4e38-a7fe-9ac1f607bd8f",
+    "video_id": "9afce3ff75e744a418ab5a095838fe9ead6e0967",
+    "time_ms": 52000,
+    "title": "Necessidade de realizar testes para identificar bloqueios de porta ou protocolo.",
+    "group_name": "2026-02-19T16:37:51.470Z",
+    "keywords": "2026-02-19T16:37:51.470Z"
+  },
+  {
+    "id": "79129c1b-b24e-4d7c-a679-5f7b544be33e",
+    "video_id": "9afce3ff75e744a418ab5a095838fe9ead6e0967",
+    "time_ms": 0,
+    "title": "Início da reunião e pauta: integração de impressoras digitais e portal de aprovação.",
+    "group_name": "2026-02-19T16:37:51.437Z",
+    "keywords": "2026-02-19T16:37:51.437Z"
+  },
+  {
+    "id": "d5d18a4e-9be2-46d4-b19a-ac397a163614",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 10984000,
+    "title": "Quick Proof: Impressão direta via arrasto e drivers GDI.",
+    "group_name": "2026-02-19T16:35:08.179Z",
+    "keywords": "2026-02-19T16:35:08.179Z"
+  },
+  {
+    "id": "19bf4389-652a-4c95-8af5-1258dd4b8f4a",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 10680000,
+    "title": "Configuração de caminhos de exportação automática por OS.",
+    "group_name": "2026-02-19T16:35:08.172Z",
+    "keywords": "2026-02-19T16:35:08.172Z"
+  },
+  {
+    "id": "7e2bb28c-995d-4e2e-ba3a-3064c2d9c5df",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 10277000,
+    "title": "Cópia de parâmetros entre derivações (Sinal de Maior/Menor).",
+    "group_name": "2026-02-19T16:35:08.165Z",
+    "keywords": "2026-02-19T16:35:08.165Z"
+  },
+  {
+    "id": "ac6f9b3e-4898-4b94-8b83-2c2adda77289",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 10231000,
+    "title": "Derivação de saídas simultâneas (CTP e Prova Digital/Plotter).",
+    "group_name": "2026-02-19T16:35:08.157Z",
+    "keywords": "2026-02-19T16:35:08.157Z"
+  },
+  {
+    "id": "4f0756a6-1d85-4771-a16b-1fb75ffa9270",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 10070000,
+    "title": "Recurso \"Manter Resultados\" para agilizar o reprocessamento.",
+    "group_name": "2026-02-19T16:35:08.154Z",
+    "keywords": "2026-02-19T16:35:08.154Z"
+  },
+  {
+    "id": "6a3eafed-d483-4406-85ba-2851c37c7a5f",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 6101000,
+    "title": "Configuração de exibição de sobreimpressão (Simulate Overprint) no Acrobat.",
+    "group_name": "2026-02-19T16:35:08.149Z",
+    "keywords": "2026-02-19T16:35:08.149Z"
+  },
+  {
+    "id": "70d1e4c5-978d-4286-b1d9-0cffea3e6408",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 5517000,
+    "title": "Problemas comuns de transparência e modos de mesclagem (Multiply).",
+    "group_name": "2026-02-19T16:35:08.145Z",
+    "keywords": "2026-02-19T16:35:08.145Z"
+  },
+  {
+    "id": "9ee8a753-0abf-4de3-9440-b4d55f7a7fe8",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 5352000,
+    "title": "Uso de sangria da primeira capa para criar a lombada.",
+    "group_name": "2026-02-19T16:35:08.140Z",
+    "keywords": "2026-02-19T16:35:08.140Z"
+  },
+  {
+    "id": "bd3cdf87-578d-4a71-b31b-5efac2bff6ba",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 5279000,
+    "title": "Estratégias para receber capas (abertas vs. lombada separada).",
+    "group_name": "2026-02-19T16:35:08.134Z",
+    "keywords": "2026-02-19T16:35:08.134Z"
+  },
+  {
+    "id": "d317d666-dc7c-46dc-adb5-109ebd5d835f",
+    "video_id": "c2076d72e85f4a9d0817b9e0a0d38a601c408bbe",
+    "time_ms": 4694000,
+    "title": "Uso do micrômetro para alimentar a espessura da folha no cálculo.",
+    "group_name": "2026-02-19T16:35:08.129Z",
+    "keywords": "2026-02-19T16:35:08.129Z"
+  },
+  {
+    "id": "a781b1f7-cd43-427b-b28f-858dd3d26947",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 57000,
+    "title": "Diferença estrutural entre Order e Job e nomenclatura de serviços.",
+    "group_name": "2026-02-19T16:40:00.614Z",
+    "keywords": "2026-02-19T16:40:00.614Z"
+  },
+  {
+    "id": "55a7f057-a718-4fe8-b31d-5ca83bf2255e",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 30000,
+    "title": "Licenças do portal de aprovação e gerenciamento de contas de usuários.",
+    "group_name": "2026-02-19T16:40:00.601Z",
+    "keywords": "2026-02-19T16:40:00.601Z"
+  },
+  {
+    "id": "41ea26eb-9887-4e75-b170-a3fe2d7c0254",
+    "video_id": "9afce3ff75e744a418ab5a095838fe9ead6e0967",
+    "time_ms": 4171000,
+    "title": "Encerramento e solicitação da lista de dúvidas para o retreinamento avançado.",
+    "group_name": "2026-02-19T16:37:51.807Z",
+    "keywords": "2026-02-19T16:37:51.807Z"
+  },
+  {
+    "id": "d7b6ad4a-9b06-4656-8b19-06e978678679",
+    "video_id": "9afce3ff75e744a418ab5a095838fe9ead6e0967",
+    "time_ms": 3930000,
+    "title": "Planejamento para envolver técnicos das impressoras na identificação de portas específicas.",
+    "group_name": "2026-02-19T16:37:51.792Z",
+    "keywords": "2026-02-19T16:37:51.792Z"
+  },
+  {
+    "id": "76fa62dc-ecfb-4a22-9893-af1d642cdce7",
+    "video_id": "9afce3ff75e744a418ab5a095838fe9ead6e0967",
+    "time_ms": 3683000,
+    "title": "Demonstração do aplicativo de conexão para Digital Front-End (DFE) e Fiery.",
+    "group_name": "2026-02-19T16:37:51.777Z",
+    "keywords": "2026-02-19T16:37:51.777Z"
+  },
+  {
+    "id": "1e6178f9-93d7-4b86-833c-4093dfe3b104",
+    "video_id": "9afce3ff75e744a418ab5a095838fe9ead6e0967",
+    "time_ms": 3326000,
+    "title": "Análise técnica de protocolos digitais: JDF e comunicação via HTTP na porta 8010.",
+    "group_name": "2026-02-19T16:37:51.767Z",
+    "keywords": "2026-02-19T16:37:51.767Z"
+  },
+  {
+    "id": "d47a7576-6571-42c7-9f03-cba5c3b99f74",
+    "video_id": "9afce3ff75e744a418ab5a095838fe9ead6e0967",
+    "time_ms": 2922000,
+    "title": "Recomendação para uso de conta de serviço para gestão do portal.",
+    "group_name": "2026-02-19T16:37:51.757Z",
+    "keywords": "2026-02-19T16:37:51.757Z"
+  },
+  {
+    "id": "a561f56f-d175-40c9-a827-b6408e80bcb1",
+    "video_id": "9afce3ff75e744a418ab5a095838fe9ead6e0967",
+    "time_ms": 2712000,
+    "title": "Sucesso na validação do teste de envio de e-mail para aprovação.",
+    "group_name": "2026-02-19T16:37:51.751Z",
+    "keywords": "2026-02-19T16:37:51.751Z"
+  },
+  {
+    "id": "5aba84b5-5d0c-4992-96cd-a1a8dd27149c",
+    "video_id": "9afce3ff75e744a418ab5a095838fe9ead6e0967",
+    "time_ms": 2508000,
+    "title": "Retomada da configuração de e-mail com o endereço SMTP do servidor Mailer.",
+    "group_name": "2026-02-19T16:37:51.742Z",
+    "keywords": "2026-02-19T16:37:51.742Z"
+  },
+  {
+    "id": "54eeda72-df64-4b2a-962e-a5d22ea4c104",
+    "video_id": "9afce3ff75e744a418ab5a095838fe9ead6e0967",
+    "time_ms": 2236000,
+    "title": "Estratégias de automação para aprovação rápida e gestão de alta demanda.",
+    "group_name": "2026-02-19T16:37:51.737Z",
+    "keywords": "2026-02-19T16:37:51.737Z"
+  },
+  {
+    "id": "b94c91b4-6a8e-4b8f-a7c8-62f27a4788bd",
+    "video_id": "9afce3ff75e744a418ab5a095838fe9ead6e0967",
+    "time_ms": 2189000,
+    "title": "Conceitos do Portal: Diferença entre colaboração e portal de aprovação.",
+    "group_name": "2026-02-19T16:37:51.732Z",
+    "keywords": "2026-02-19T16:37:51.732Z"
+  },
+  {
+    "id": "e3a8bbdd-9a8e-448e-9da7-83878314d6ea",
+    "video_id": "9afce3ff75e744a418ab5a095838fe9ead6e0967",
+    "time_ms": 1722000,
+    "title": "Discussão sobre o cronograma de treinamento, instalação remota e cálculo de horas.",
+    "group_name": "2026-02-19T16:37:51.727Z",
+    "keywords": "2026-02-19T16:37:51.727Z"
+  },
+  {
+    "id": "a8fe5505-62d0-4930-bde6-43edfa854aa0",
+    "video_id": "9afce3ff75e744a418ab5a095838fe9ead6e0967",
+    "time_ms": 1594000,
+    "title": "Definição de modelos de trabalho (templates) e padrões de nomenclatura (Ano/OS/Título).",
+    "group_name": "2026-02-19T16:37:51.723Z",
+    "keywords": "2026-02-19T16:37:51.723Z"
+  },
+  {
+    "id": "6c30dbaf-1896-4a4f-8b0d-fed4518b806f",
+    "video_id": "9afce3ff75e744a418ab5a095838fe9ead6e0967",
+    "time_ms": 1441000,
+    "title": "Comparativo de arquitetura: integração de módulos no Apogee vs. Speedflow.",
+    "group_name": "2026-02-19T16:37:51.717Z",
+    "keywords": "2026-02-19T16:37:51.717Z"
+  },
+  {
+    "id": "3cd2d459-64d3-4c9e-ad14-f9e3c91d6400",
+    "video_id": "9afce3ff75e744a418ab5a095838fe9ead6e0967",
+    "time_ms": 1217000,
+    "title": "Alinhamento para a próxima semana de treinamento: automação e esclarecimento de dúvidas.",
+    "group_name": "2026-02-19T16:37:51.712Z",
+    "keywords": "2026-02-19T16:37:51.712Z"
+  },
+  {
+    "id": "b79f08c7-295f-4ccb-a8c1-18e977047d60",
+    "video_id": "9afce3ff75e744a418ab5a095838fe9ead6e0967",
+    "time_ms": 1331000,
+    "title": "Pré-requisitos para automação: domínio da montagem manual e configuração de templates.",
+    "group_name": "2026-02-19T16:37:51.706Z",
+    "keywords": "2026-02-19T16:37:51.706Z"
+  },
+  {
+    "id": "e7a3c014-ec2f-4b63-ac01-ae1dc2906829",
+    "video_id": "9afce3ff75e744a418ab5a095838fe9ead6e0967",
+    "time_ms": 882000,
+    "title": "Tentativa de autenticação usando usuário e senha da rede da Câmara.",
+    "group_name": "2026-02-19T16:37:51.699Z",
+    "keywords": "2026-02-19T16:37:51.699Z"
+  },
+  {
+    "id": "500ebc00-669e-4ce9-8402-988bd5aca3db",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 4678000,
+    "title": "Monitoramento da comunicação com impressoras digitais e ícones de status.",
+    "group_name": "2026-02-19T16:40:00.743Z",
+    "keywords": "2026-02-19T16:40:00.743Z"
+  },
+  {
+    "id": "2876a799-41ac-4e10-b049-7f222c4a8d79",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 4568000,
+    "title": "Message Border: alertas globais de erros do sistema e comunicação de rede.",
+    "group_name": "2026-02-19T16:40:00.738Z",
+    "keywords": "2026-02-19T16:40:00.738Z"
+  },
+  {
+    "id": "1b843268-fc76-47ec-9e90-d03b098973a3",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 4259000,
+    "title": "Resolução de erros do instalador cliente e gestão de compartilhamentos de rede.",
+    "group_name": "2026-02-19T16:40:00.726Z",
+    "keywords": "2026-02-19T16:40:00.726Z"
+  },
+  {
+    "id": "6ab6bee9-137f-4a3f-97b1-c7abed396b64",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 3614000,
+    "title": "Replicação de backups do banco de dados e pastas de serviço (ECO3 files).",
+    "group_name": "2026-02-19T16:40:00.718Z",
+    "keywords": "2026-02-19T16:40:00.718Z"
+  },
+  {
+    "id": "86b8dc07-a257-4033-93ab-e11d9e205d87",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 3370000,
+    "title": "Procedimentos de download e instalação de atualizações automáticas de software.",
+    "group_name": "2026-02-19T16:40:00.712Z",
+    "keywords": "2026-02-19T16:40:00.712Z"
+  },
+  {
+    "id": "79e901b1-cc35-470a-86bb-51a2de34bfd8",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 3311000,
+    "title": "Gerenciamento do banco de dados PostgreSQL e do Update Manager.",
+    "group_name": "2026-02-19T16:40:00.707Z",
+    "keywords": "2026-02-19T16:40:00.707Z"
+  },
+  {
+    "id": "99a0eec4-6a1c-42f4-9c4a-390eeb2ef43d",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 3094000,
+    "title": "Estrutura de pastas do sistema (Echo 3 DVD) e riscos de alteração de nomenclatura.",
+    "group_name": "2026-02-19T16:40:00.701Z",
+    "keywords": "2026-02-19T16:40:00.701Z"
+  },
+  {
+    "id": "13d16ea7-5b51-4ba8-ace6-ffbfe68237fb",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 2928000,
+    "title": "Tratamento de erros de dimensionamento de chapa e limites de mídia de saída.",
+    "group_name": "2026-02-19T16:40:00.695Z",
+    "keywords": "2026-02-19T16:40:00.695Z"
+  },
+  {
+    "id": "1e77be16-418a-4a84-a156-d29b8ffd4086",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 2264000,
+    "title": "Arquitetura Técnica: Datastore, fragmentação de arquivos (prefixo J) e banco de dados.",
+    "group_name": "2026-02-19T16:40:00.689Z",
+    "keywords": "2026-02-19T16:40:00.689Z"
+  },
+  {
+    "id": "154f95dd-69fb-47c6-9dff-b2b53ddc7c12",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 1955000,
+    "title": "Uso de variáveis de sistema e configuração da raiz do Hot Folder (Hot Folder Root).",
+    "group_name": "2026-02-19T16:40:00.683Z",
+    "keywords": "2026-02-19T16:40:00.683Z"
+  },
+  {
+    "id": "dc004f7e-23f9-4cf7-9824-de513943268a",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 1816000,
+    "title": "Relação entre Parâmetros e Templates e comportamento de Hot Folders.",
+    "group_name": "2026-02-19T16:40:00.677Z",
+    "keywords": "2026-02-19T16:40:00.677Z"
+  },
+  {
+    "id": "b3922b86-7815-4178-9b17-519ca02114d1",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 1666000,
+    "title": "Gestão de rejeições: logs de erros, motivos e restauração de estados de trabalho.",
+    "group_name": "2026-02-19T16:40:00.670Z",
+    "keywords": "2026-02-19T16:40:00.670Z"
+  },
+  {
+    "id": "ea7ba224-3923-415e-b771-edc6bc9dee2b",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 1263000,
+    "title": "Gerenciamento de filas de renderização e liberação manual de arquivos TIFF.",
+    "group_name": "2026-02-19T16:40:00.666Z",
+    "keywords": "2026-02-19T16:40:00.666Z"
+  },
+  {
+    "id": "25cf7e7d-45e9-4704-be99-aa1003f2740d",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 1124000,
+    "title": "Interpretação de ícones de status do fluxo (CTP, Export, Portal).",
+    "group_name": "2026-02-19T16:40:00.659Z",
+    "keywords": "2026-02-19T16:40:00.659Z"
+  },
+  {
+    "id": "64e0fb23-44f2-4811-a092-a3a9ef3fa5b7",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 1081000,
+    "title": "Processamento de Preflight Normalize e monitoramento de carga de trabalho.",
+    "group_name": "2026-02-19T16:40:00.652Z",
+    "keywords": "2026-02-19T16:40:00.652Z"
+  },
+  {
+    "id": "8447ab1c-40e6-4cea-b9e2-e5cb4b57ccb6",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 895000,
+    "title": "Conceitos avançados de visibilidade e colaboração no Portal de Aprovação.",
+    "group_name": "2026-02-19T16:40:00.646Z",
+    "keywords": "2026-02-19T16:40:00.646Z"
+  },
+  {
+    "id": "94c9a6d9-eb26-4f6c-aa2f-48b4bea5dd49",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 295000,
+    "title": "Interface de edição: comportamento dinâmico das abas de configuração.",
+    "group_name": "2026-02-19T16:40:00.636Z",
+    "keywords": "2026-02-19T16:40:00.636Z"
+  },
+  {
+    "id": "c9392d58-c2fa-4000-a5b1-c278f8ab9ae8",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 445000,
+    "title": "Gerenciamento de conflitos de nomes duplicados em Jobs e erros de processamento.",
+    "group_name": "2026-02-19T16:42:15.639Z",
+    "keywords": "2026-02-19T16:42:15.639Z"
+  },
+  {
+    "id": "b723ad68-cbbe-4849-a3d4-6a17469eccde",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 413000,
+    "title": "Folding Position: A relação entre a dobra e a imposição final.",
+    "group_name": "2026-02-19T16:42:15.632Z",
+    "keywords": "2026-02-19T16:42:15.632Z"
+  },
+  {
+    "id": "84e523ac-faca-4d18-81c5-fb2c014c4c1a",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 389000,
+    "title": "Seleção da máquina de saída e a importância de completar todos os ciclos.",
+    "group_name": "2026-02-19T16:42:15.626Z",
+    "keywords": "2026-02-19T16:42:15.626Z"
+  },
+  {
+    "id": "38f1aedb-5d82-48c0-b461-36bc7bcbda7d",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 321000,
+    "title": "Configuração da folha de impressão: Tira-retira, reversão e uso de duas pinças.",
+    "group_name": "2026-02-19T16:42:15.621Z",
+    "keywords": "2026-02-19T16:42:15.621Z"
+  },
+  {
+    "id": "7c8d1bc5-3fcf-4564-afee-0454cea3eba6",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 250000,
+    "title": "Regras de encadernação: Brochura vs. Grampo (Side Stitch vs. Perfect Bound).",
+    "group_name": "2026-02-19T16:42:15.614Z",
+    "keywords": "2026-02-19T16:42:15.614Z"
+  },
+  {
+    "id": "68bf21ce-7160-40ef-a5ee-e1da11b86381",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 193000,
+    "title": "Diferenciação teórica entre cadernos e esquemas de dobras em entradas de máquina.",
+    "group_name": "2026-02-19T16:42:15.609Z",
+    "keywords": "2026-02-19T16:42:15.609Z"
+  },
+  {
+    "id": "b5f15e4d-ad3e-4a60-95c4-17c63f32e978",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 112000,
+    "title": "Conceitos de Fold Scheme (esquema de dobra) e tradução técnica.",
+    "group_name": "2026-02-19T16:42:15.603Z",
+    "keywords": "2026-02-19T16:42:15.603Z"
+  },
+  {
+    "id": "cac1c792-4bed-435d-9aef-c682f25eede6",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 81000,
+    "title": "Definição de tipos de produto: Miolo (Body) e Capa.",
+    "group_name": "2026-02-19T16:42:15.595Z",
+    "keywords": "2026-02-19T16:42:15.595Z"
+  },
+  {
+    "id": "49d0cec8-eaa9-4b65-a507-3911e9f205e7",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 50000,
+    "title": "Os cinco ciclos obrigatórios para a conclusão de uma imposição no sistema.",
+    "group_name": "2026-02-19T16:42:15.588Z",
+    "keywords": "2026-02-19T16:42:15.588Z"
+  },
+  {
+    "id": "ccc19e25-fb89-43b7-bfd9-099e7588d8af",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 27000,
+    "title": "Explicação sobre o Page List e a representação visual do banco de páginas.",
+    "group_name": "2026-02-19T16:42:15.557Z",
+    "keywords": "2026-02-19T16:42:15.557Z"
+  },
+  {
+    "id": "b7872987-684f-495d-a3a7-a4cca2d07bd1",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 6154000,
+    "title": "Personalização de fluxos de trabalho para demandas de produção não padronizadas.",
+    "group_name": "2026-02-19T16:40:00.784Z",
+    "keywords": "2026-02-19T16:40:00.784Z"
+  },
+  {
+    "id": "2e1898a8-959e-4c79-972d-9aeec5c0ea80",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 5878000,
+    "title": "Configuração de esquemas de dobra e parâmetros técnicos do Auto-Impose.",
+    "group_name": "2026-02-19T16:40:00.780Z",
+    "keywords": "2026-02-19T16:40:00.780Z"
+  },
+  {
+    "id": "c5803feb-5064-4713-bd0a-3a4b937cf739",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 5586000,
+    "title": "Diferenças entre Imposição Manual e Auto-Impose em fluxos automatizados.",
+    "group_name": "2026-02-19T16:40:00.775Z",
+    "keywords": "2026-02-19T16:40:00.775Z"
+  },
+  {
+    "id": "7079b4f1-449e-4693-baa1-b083470728bd",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 5498000,
+    "title": "Evolução histórica da imposição em Hot Tickets (Versão 7 vs. Versão 12).",
+    "group_name": "2026-02-19T16:40:00.770Z",
+    "keywords": "2026-02-19T16:40:00.770Z"
+  },
+  {
+    "id": "c4158b0a-2cce-4281-a6c5-b770b76c7692",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 5024000,
+    "title": "Prática com Hot Tickets: conversão para tons de cinza, sangrias e fluxos de saída rápidos.",
+    "group_name": "2026-02-19T16:40:00.764Z",
+    "keywords": "2026-02-19T16:40:00.764Z"
+  },
+  {
+    "id": "3a00f2ed-ba51-4d4e-b66c-95ae8510ab8f",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 4955000,
+    "title": "Introdução aos Hot Tickets (Modelos Rápidos) e automação de pré-impressão.",
+    "group_name": "2026-02-19T16:40:00.759Z",
+    "keywords": "2026-02-19T16:40:00.759Z"
+  },
+  {
+    "id": "9c406202-a511-48e1-818b-241c63ca6f8a",
+    "video_id": "edaa82351b2bb5ab9415f6c432b6f53641c5e808",
+    "time_ms": 4864000,
+    "title": "Interpretação de ícones de status específicos ao nível de trabalho (Job).",
+    "group_name": "2026-02-19T16:40:00.751Z",
+    "keywords": "2026-02-19T16:40:00.751Z"
+  },
+  {
+    "id": "a627c09a-0a7d-4275-8ce0-d5facc8ae01b",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 2685000,
+    "title": "Comando Fill: Preenchimento automático de toda a montagem com uma única página.",
+    "group_name": "2026-02-19T16:42:15.762Z",
+    "keywords": "2026-02-19T16:42:15.762Z"
+  },
+  {
+    "id": "0b46b219-b4b8-4178-ba86-5d63fcdf274d",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 2573000,
+    "title": "Carregamento seletivo de páginas PDF (somente pares ou somente ímpares).",
+    "group_name": "2026-02-19T16:42:15.756Z",
+    "keywords": "2026-02-19T16:42:15.756Z"
+  },
+  {
+    "id": "ad8fdffa-2db9-417a-bb56-7e9c920d55c1",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 2434000,
+    "title": "Atalhos de produtividade: Uso da tecla \"R\" para rotacionar e ajustar páginas.",
+    "group_name": "2026-02-19T16:42:15.750Z",
+    "keywords": "2026-02-19T16:42:15.750Z"
+  },
+  {
+    "id": "199849a6-ecbc-410c-95ff-b5033fab2885",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 2180000,
+    "title": "Paginação editorial: Diferença entre os índices de Room List e Label.",
+    "group_name": "2026-02-19T16:42:15.743Z",
+    "keywords": "2026-02-19T16:42:15.743Z"
+  },
+  {
+    "id": "04819afa-fece-444b-9fae-e734172a611f",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 1895000,
+    "title": "Gestão de páginas rejeitadas e inclusão manual de páginas brancas.",
+    "group_name": "2026-02-19T16:42:15.735Z",
+    "keywords": "2026-02-19T16:42:15.735Z"
+  },
+  {
+    "id": "9f0583ac-540d-44a3-99e4-d9d043e1268b",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 1816000,
+    "title": "Substituição de páginas individuais na montagem utilizando a tecla Shift.",
+    "group_name": "2026-02-19T16:42:15.728Z",
+    "keywords": "2026-02-19T16:42:15.728Z"
+  },
+  {
+    "id": "7bcc2983-537f-4c9f-bcfe-78135aa547fe",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 1705000,
+    "title": "Significado visual das cores no sistema: Cores de produtos vs. estados de rejeição.",
+    "group_name": "2026-02-19T16:42:15.720Z",
+    "keywords": "2026-02-19T16:42:15.720Z"
+  },
+  {
+    "id": "6021a894-509f-4661-9e23-7fed4d31248b",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 1604000,
+    "title": "Recursos de ajuda: Utilização do User Guide e acesso à Apogee Network.",
+    "group_name": "2026-02-19T16:42:15.711Z",
+    "keywords": "2026-02-19T16:42:15.711Z"
+  },
+  {
+    "id": "0c63ad70-4e60-4612-8a39-f8efcff2cd01",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 1594000,
+    "title": "Procedimento para realização de backup manual do banco de dados.",
+    "group_name": "2026-02-19T16:42:15.701Z",
+    "keywords": "2026-02-19T16:42:15.701Z"
+  },
+  {
+    "id": "f201acd3-43b7-4551-9d37-ee620ebceccd",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 1500000,
+    "title": "Alertas de sistema para reindexação do banco de dados e erros no Job Store.",
+    "group_name": "2026-02-19T16:42:15.695Z",
+    "keywords": "2026-02-19T16:42:15.695Z"
+  },
+  {
+    "id": "704f088b-da96-45aa-a8bb-f0339383338d",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 1331000,
+    "title": "Replicação e sincronização do banco de dados (significado do ícone verde de atividade).",
+    "group_name": "2026-02-19T16:42:15.689Z",
+    "keywords": "2026-02-19T16:42:15.689Z"
+  },
+  {
+    "id": "27ea2e2f-5144-48d6-9108-0c23cbac856f",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 1253000,
+    "title": "Arquitetura do banco de dados: Fragmentação de arquivos PDF e indexação de tabelas.",
+    "group_name": "2026-02-19T16:42:15.680Z",
+    "keywords": "2026-02-19T16:42:15.680Z"
+  },
+  {
+    "id": "3cdf1432-5884-4ed6-8409-6d628ab4af55",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 1165000,
+    "title": "Processo de deleção de trabalhos e o tempo de permanência de \"trabalhos fantasmas\".",
+    "group_name": "2026-02-19T16:42:15.675Z",
+    "keywords": "2026-02-19T16:42:15.675Z"
+  },
+  {
+    "id": "05e1c26b-5872-44a5-b026-8e9fb5a73c37",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 1125000,
+    "title": "Job Housekeeping: Manutenção automática e limpeza do banco de dados à meia-noite.",
+    "group_name": "2026-02-19T16:42:15.667Z",
+    "keywords": "2026-02-19T16:42:15.667Z"
+  },
+  {
+    "id": "6cdbd3e9-a4b9-4a31-8ce3-bb002a537452",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 900000,
+    "title": "Técnica para edição simultânea de múltiplos trabalhos em janelas separadas.",
+    "group_name": "2026-02-19T16:42:15.661Z",
+    "keywords": "2026-02-19T16:42:15.661Z"
+  },
+  {
+    "id": "f02972e7-af67-410a-8688-430829274d30",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 675000,
+    "title": "Diagnóstico de situações em que o botão de submeter não habilita após edições.",
+    "group_name": "2026-02-19T16:42:15.654Z",
+    "keywords": "2026-02-19T16:42:15.654Z"
+  },
+  {
+    "id": "5c422431-5019-4154-9f7e-d42fc1bcea5a",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 636000,
+    "title": "Boas práticas para zerar variáveis em modelos (templates) para evitar erros.",
+    "group_name": "2026-02-19T16:42:15.645Z",
+    "keywords": "2026-02-19T16:42:15.645Z"
+  },
+  {
+    "id": "287dfd69-3a14-4681-a891-43efb410ec6f",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 381000,
+    "title": "Uso da tecla \"Alt\" para repetição e compensação de corte duplo.",
+    "group_name": "2026-02-19T16:44:01.622Z",
+    "keywords": "2026-02-19T16:44:01.622Z"
+  },
+  {
+    "id": "1241068c-53d9-4507-b1c2-6c3466d61670",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 131000,
+    "title": "Diferenciação de produtos e impacto na abertura de cortes.",
+    "group_name": "2026-02-19T16:44:01.617Z",
+    "keywords": "2026-02-19T16:44:01.617Z"
+  },
+  {
+    "id": "7ab4e367-5225-45ba-9eaf-dd591e77abf3",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 16000,
+    "title": "Dúvidas sobre operação de imposição e montagem manual.",
+    "group_name": "2026-02-19T16:44:01.607Z",
+    "keywords": "2026-02-19T16:44:01.607Z"
+  },
+  {
+    "id": "071c7249-0da9-4dc6-90ed-8f29f61e4a8a",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 8531000,
+    "title": "Fluxo de exportação de \"PDF de Chapa\": Alternativa para birôs externos com atributos de CTP.",
+    "group_name": "2026-02-19T16:42:15.853Z",
+    "keywords": "2026-02-19T16:42:15.853Z"
+  },
+  {
+    "id": "b5ac296a-9c00-49a2-9827-3265ab4f9e79",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 7271000,
+    "title": "Gravador de Marcas: Regras para marcas automáticas baseadas no tipo de impressora.",
+    "group_name": "2026-02-19T16:42:15.846Z",
+    "keywords": "2026-02-19T16:42:15.846Z"
+  },
+  {
+    "id": "605c241e-50de-4f39-a293-aae9c205011b",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 6793000,
+    "title": "Impacto de marcas que extrapolam o papel no dimensionamento final do PDF.",
+    "group_name": "2026-02-19T16:42:15.839Z",
+    "keywords": "2026-02-19T16:42:15.839Z"
+  },
+  {
+    "id": "169a78f3-50c2-45f2-9230-541292be4c9a",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 5637000,
+    "title": "Adição de acessórios ao PDF: Bordas, marcas de página e escalas via renderização.",
+    "group_name": "2026-02-19T16:42:15.829Z",
+    "keywords": "2026-02-19T16:42:15.829Z"
+  },
+  {
+    "id": "4f6c6240-ee3a-4c22-bf7c-324d62fa9851",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 5440000,
+    "title": "A função do nó de Renderização em fluxos de exportação para coletar atributos.",
+    "group_name": "2026-02-19T16:42:15.826Z",
+    "keywords": "2026-02-19T16:42:15.826Z"
+  },
+  {
+    "id": "be12c810-d72b-4294-8432-2cfdc3923251",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 6660000,
+    "title": "Personalização de marcas variáveis: Inclusão de OS, Nome do Job e Descrição.",
+    "group_name": "2026-02-19T16:42:15.820Z",
+    "keywords": "2026-02-19T16:42:15.820Z"
+  },
+  {
+    "id": "fb346bd9-e449-4a89-89b9-6854ac4e7d34",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 4546000,
+    "title": "Diferença entre saídas TIF e PDF e o uso do Export Root para digital.",
+    "group_name": "2026-02-19T16:42:15.815Z",
+    "keywords": "2026-02-19T16:42:15.815Z"
+  },
+  {
+    "id": "75fd0892-ba3e-4624-8b3e-caa87a595c3c",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 4360000,
+    "title": "Configuração e cadastro de novos formatos de papel no Visão do Sistema.",
+    "group_name": "2026-02-19T16:42:15.811Z",
+    "keywords": "2026-02-19T16:42:15.811Z"
+  },
+  {
+    "id": "333286c9-254e-407c-919a-de0c5472e780",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 4128000,
+    "title": "Monitoramento de memória do servidor e reinicialização de processos (APs) travados.",
+    "group_name": "2026-02-19T16:42:15.804Z",
+    "keywords": "2026-02-19T16:42:15.804Z"
+  },
+  {
+    "id": "4fb851dc-4dfb-4c44-a070-eb0a905f6518",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 3881000,
+    "title": "Identificação de gargalos e travamentos no estágio de verificação de arquivos (Preflight).",
+    "group_name": "2026-02-19T16:42:15.797Z",
+    "keywords": "2026-02-19T16:42:15.797Z"
+  },
+  {
+    "id": "1aa13794-67ae-45ad-8b3e-ec155f9c7cef",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 3774000,
+    "title": "Gerenciamento de prioridades de processamento e impacto na fila de trabalhos.",
+    "group_name": "2026-02-19T16:42:15.791Z",
+    "keywords": "2026-02-19T16:42:15.791Z"
+  },
+  {
+    "id": "68762e5b-8126-43da-89db-c43633ae9ee8",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 3635000,
+    "title": "Impacto de arquivos mal estruturados (Word, Powerclip) no desempenho do Preflight.",
+    "group_name": "2026-02-19T16:42:15.783Z",
+    "keywords": "2026-02-19T16:42:15.783Z"
+  },
+  {
+    "id": "784356c9-c663-4249-874c-aea9155cc40c",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 3272000,
+    "title": "Verificação técnica de caixas de PDF (Trim, Media, Art) via Acrobat.",
+    "group_name": "2026-02-19T16:42:15.777Z",
+    "keywords": "2026-02-19T16:42:15.777Z"
+  },
+  {
+    "id": "27968466-5b2d-4e3f-82e4-80b64a8ec702",
+    "video_id": "ed95700a659941e0368d1d7e36936d69311df039",
+    "time_ms": 2806000,
+    "title": "Ajuste e centralização do formato original do PDF ao formato final de imposição.",
+    "group_name": "2026-02-19T16:42:15.770Z",
+    "keywords": "2026-02-19T16:42:15.770Z"
+  },
+  {
+    "id": "1b551961-6e53-4540-bfb4-55ba4e95f752",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 5005000,
+    "title": "Gestão editorial: Adicionando capas a um miolo e o uso de \"partes\".",
+    "group_name": "2026-02-19T16:44:01.702Z",
+    "keywords": "2026-02-19T16:44:01.702Z"
+  },
+  {
+    "id": "ab57d34b-9830-4856-b4df-24869404ac7b",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 4095000,
+    "title": "Demonstração de modelos de montagem física e áreas de freio na chapa.",
+    "group_name": "2026-02-19T16:44:01.697Z",
+    "keywords": "2026-02-19T16:44:01.697Z"
+  },
+  {
+    "id": "4e999e33-1303-4297-87c7-cb72b378cd86",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 3965000,
+    "title": "Repetição de aberturas de lombada em todos os cadernos selecionados.",
+    "group_name": "2026-02-19T16:44:01.691Z",
+    "keywords": "2026-02-19T16:44:01.691Z"
+  },
+  {
+    "id": "3a10b78c-7167-4d9f-931f-b79c86c75b9e",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 3684000,
+    "title": "Explicação técnica sobre o freio de impressão (freio da rodana) e sua configuração.",
+    "group_name": "2026-02-19T16:44:01.689Z",
+    "keywords": "2026-02-19T16:44:01.689Z"
+  },
+  {
+    "id": "b182235d-c974-445c-909a-14c9f35d8862",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 3073000,
+    "title": "Definição de cadernos e sequência de imposição para lombada quadrada.",
+    "group_name": "2026-02-19T16:44:01.685Z",
+    "keywords": "2026-02-19T16:44:01.685Z"
+  },
+  {
+    "id": "4672e35c-3746-46d9-97bf-838000da745c",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 2880000,
+    "title": "Configurações de abertura (grampo canoa vs. brochura).",
+    "group_name": "2026-02-19T16:44:01.681Z",
+    "keywords": "2026-02-19T16:44:01.681Z"
+  },
+  {
+    "id": "f4680d21-0ba2-4bea-9a3b-42541742df15",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 2511000,
+    "title": "Prática: Criando novo modelo e adicionando peças padrão a um produto.",
+    "group_name": "2026-02-19T16:44:01.677Z",
+    "keywords": "2026-02-19T16:44:01.677Z"
+  },
+  {
+    "id": "bf6b65f6-8425-4a0c-8301-56a5093a70a8",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 2311000,
+    "title": "Navegação entre folhas e visualização de verso na montagem.",
+    "group_name": "2026-02-19T16:44:01.675Z",
+    "keywords": "2026-02-19T16:44:01.675Z"
+  },
+  {
+    "id": "848fd060-9849-4c7b-b518-ba355b051fef",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 2114000,
+    "title": "Lógica de encaixe por quantidade no Auto-Impose.",
+    "group_name": "2026-02-19T16:44:01.672Z",
+    "keywords": "2026-02-19T16:44:01.672Z"
+  },
+  {
+    "id": "bf970680-cf21-4633-921e-9ea46f455708",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 1934000,
+    "title": "Discussão sobre o uso do Auto-Impose para materiais planos (Flatwork).",
+    "group_name": "2026-02-19T16:44:01.669Z",
+    "keywords": "2026-02-19T16:44:01.669Z"
+  },
+  {
+    "id": "afae2549-5c31-4ac5-93f4-e441cf29b410",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 1655000,
+    "title": "Processo de atualização de conteúdo de produção após edições.",
+    "group_name": "2026-02-19T16:44:01.665Z",
+    "keywords": "2026-02-19T16:44:01.665Z"
+  },
+  {
+    "id": "68a13b2a-d569-42d8-84a3-0092ba4efff7",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 1424000,
+    "title": "Transição de produto lado simples para lado duplo (frente e verso).",
+    "group_name": "2026-02-19T16:44:01.658Z",
+    "keywords": "2026-02-19T16:44:01.658Z"
+  },
+  {
+    "id": "c569ca7a-9b00-4083-a655-1291aad31a24",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 1332000,
+    "title": "Repetição de imposição em partes compatíveis.",
+    "group_name": "2026-02-19T16:44:01.655Z",
+    "keywords": "2026-02-19T16:44:01.655Z"
+  },
+  {
+    "id": "eecff83b-6407-40fb-9b03-c5356c7d64ac",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 1164000,
+    "title": "Criação e duplicação de peças e lâminas em um produto único.",
+    "group_name": "2026-02-19T16:44:01.651Z",
+    "keywords": "2026-02-19T16:44:01.651Z"
+  },
+  {
+    "id": "0d128685-bced-4db8-863f-366ee9c3a002",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 797000,
+    "title": "Espaçamento entre elementos vertical e horizontal.",
+    "group_name": "2026-02-19T16:44:01.646Z",
+    "keywords": "2026-02-19T16:44:01.646Z"
+  },
+  {
+    "id": "ffcb1ead-9ac9-414e-a12b-8725c641044b",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 701000,
+    "title": "Configurações de pinça padrão (Generic Press) e deslocamento de pinça.",
+    "group_name": "2026-02-19T16:44:01.641Z",
+    "keywords": "2026-02-19T16:44:01.641Z"
+  },
+  {
+    "id": "9a684733-7458-4338-9dde-1669b525d9c5",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 581000,
+    "title": "Criação de perfis de regras de layout (ex: Corte Seco).",
+    "group_name": "2026-02-19T16:44:01.633Z",
+    "keywords": "2026-02-19T16:44:01.633Z"
+  },
+  {
+    "id": "82fa0f72-1d78-48b3-9884-c99a1b2a244d",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 451000,
+    "title": "Ajustes de cortes de página e centralização no Inspector.",
+    "group_name": "2026-02-19T16:44:01.626Z",
+    "keywords": "2026-02-19T16:44:01.626Z"
+  },
+  {
+    "id": "4d83d9f0-8709-47a2-8c45-e169d486fc49",
+    "video_id": "1f953cec7ad8f8360153f83d20ac3c1d2c43f17c",
+    "time_ms": 2776000,
+    "title": "Como transformar um trabalho finalizado em um modelo de imposição (Job Template).",
+    "group_name": "2026-02-19T16:45:28.365Z",
+    "keywords": "2026-02-19T16:45:28.365Z"
+  },
+  {
+    "id": "bcb46987-3c01-449c-a918-e127773ee712",
+    "video_id": "1f953cec7ad8f8360153f83d20ac3c1d2c43f17c",
+    "time_ms": 1785000,
+    "title": "Gestão de Templates: organização, duplicação e nomenclatura de tickets.",
+    "group_name": "2026-02-19T16:45:28.361Z",
+    "keywords": "2026-02-19T16:45:28.361Z"
+  },
+  {
+    "id": "cf89c0f2-440b-4603-8cc9-6a13d7c5f68b",
+    "video_id": "1f953cec7ad8f8360153f83d20ac3c1d2c43f17c",
+    "time_ms": 1424000,
+    "title": "Automotização de layouts Vade Mecum através do Auto-Impose.",
+    "group_name": "2026-02-19T16:45:28.355Z",
+    "keywords": "2026-02-19T16:45:28.355Z"
+  },
+  {
+    "id": "ff5d90d2-f6a1-43d2-8c89-6191a03327a6",
+    "video_id": "1f953cec7ad8f8360153f83d20ac3c1d2c43f17c",
+    "time_ms": 922000,
+    "title": "Uso de Esquemas de Numeração (NAP) e Seções para layouts complexos.",
+    "group_name": "2026-02-19T16:45:28.344Z",
+    "keywords": "2026-02-19T16:45:28.344Z"
+  },
+  {
+    "id": "c2dccf9e-dde0-4f7f-b85b-3004ba0d44ce",
+    "video_id": "1f953cec7ad8f8360153f83d20ac3c1d2c43f17c",
+    "time_ms": 486000,
+    "title": "Desafio técnico: Imposição de \"Vade Mecum\" (páginas invertidas e intercaladas).",
+    "group_name": "2026-02-19T16:45:28.338Z",
+    "keywords": "2026-02-19T16:45:28.338Z"
+  },
+  {
+    "id": "199add80-2620-435a-a782-5a2dbfad4fad",
+    "video_id": "1f953cec7ad8f8360153f83d20ac3c1d2c43f17c",
+    "time_ms": 278000,
+    "title": "Como alterar a quantidade de páginas ou partes em produtos já criados.",
+    "group_name": "2026-02-19T16:45:28.332Z",
+    "keywords": "2026-02-19T16:45:28.332Z"
+  },
+  {
+    "id": "85e30681-6ace-4fdc-8ed9-3cb975b12dfa",
+    "video_id": "1f953cec7ad8f8360153f83d20ac3c1d2c43f17c",
+    "time_ms": 0,
+    "title": "Problemas de interface: opções desabilitadas e permissões de perfil de usuário.",
+    "group_name": "2026-02-19T16:45:28.326Z",
+    "keywords": "2026-02-19T16:45:28.326Z"
+  },
+  {
+    "id": "bf26d350-b0d2-4f2f-b88f-4f4f1814e331",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 12763000,
+    "title": "Comparativo visual entre arquivos originais e resultados rasterizados",
+    "group_name": "2026-02-19T16:44:01.750Z",
+    "keywords": "2026-02-19T16:44:01.750Z"
+  },
+  {
+    "id": "cc8dbd11-720b-4f42-9ae9-ad54b7e47701",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 12012000,
+    "title": "Extração de páginas específicas via Acrobat para correção pontual.",
+    "group_name": "2026-02-19T16:44:01.746Z",
+    "keywords": "2026-02-19T16:44:01.746Z"
+  },
+  {
+    "id": "fdc67b3e-57f0-4047-9a31-ff6d3321adce",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 11919000,
+    "title": "Discussão sobre o tempo de processamento ao converter arquivos em curvas.",
+    "group_name": "2026-02-19T16:44:01.743Z",
+    "keywords": "2026-02-19T16:44:01.743Z"
+  },
+  {
+    "id": "b86bdeb0-5eea-4e18-84c5-aea24db08101",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 11504000,
+    "title": "Identificação e interação com o \"bonequinho azul\" (notificações não fatais).",
+    "group_name": "2026-02-19T16:44:01.739Z",
+    "keywords": "2026-02-19T16:44:01.739Z"
+  },
+  {
+    "id": "880b197e-e85f-4ebf-84c5-eec41b6f4baf",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 11405000,
+    "title": "Diferença entre Normalize (Distiller) e Preflight no fluxo de trabalho.",
+    "group_name": "2026-02-19T16:44:01.736Z",
+    "keywords": "2026-02-19T16:44:01.736Z"
+  },
+  {
+    "id": "02c3abff-948a-4e71-b00e-953e8eecaf48",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 11341000,
+    "title": "Uso prático de Hot Tickets para converter PDF em curvas e cinza.",
+    "group_name": "2026-02-19T16:44:01.732Z",
+    "keywords": "2026-02-19T16:44:01.732Z"
+  },
+  {
+    "id": "24d7730e-c91f-4614-9878-a8340f1e8bd2",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 11064000,
+    "title": "Estratégias de conversão para PB (Preto e Branco) no Render vs. Preflight.",
+    "group_name": "2026-02-19T16:44:01.727Z",
+    "keywords": "2026-02-19T16:44:01.727Z"
+  },
+  {
+    "id": "bcb22139-ef1e-4fa8-95d0-f8f0fd379a35",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 10827000,
+    "title": "Gerenciamento de cores: Conversão de RGB para Preto e perfis ISO.",
+    "group_name": "2026-02-19T16:44:01.724Z",
+    "keywords": "2026-02-19T16:44:01.724Z"
+  },
+  {
+    "id": "d3348d9c-0901-40ca-b6bf-2bdf84489e3b",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 5738000,
+    "title": "Gerenciador de dobras e priorização de esquemas de dobra.",
+    "group_name": "2026-02-19T16:44:01.719Z",
+    "keywords": "2026-02-19T16:44:01.719Z"
+  },
+  {
+    "id": "de10f737-85eb-4200-973c-b975b7d25b70",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 5353000,
+    "title": "Configuração de produtos compensados por gramatura.",
+    "group_name": "2026-02-19T16:44:01.714Z",
+    "keywords": "2026-02-19T16:44:01.714Z"
+  },
+  {
+    "id": "7f3558c0-de75-4e2f-acb4-31d4960f28c7",
+    "video_id": "d18a13283cf4d3b24368f01b8402a31b72e82b73",
+    "time_ms": 5129000,
+    "title": "Impacto da gramatura do papel na compensação de encolhimento (Creep).",
+    "group_name": "2026-02-19T16:44:01.708Z",
+    "keywords": "2026-02-19T16:44:01.708Z"
+  },
+  {
+    "id": "f96e9076-a27e-46ba-b8b2-4b31de50fd1f",
+    "video_id": "7acab91367fe83a66d6c806f4efb2c02234fa735",
+    "time_ms": 2503000,
+    "title": "Discussão sobre notificações de cores especiais (Pantone) e tomada de decisão operacional.",
+    "group_name": "2026-02-19T16:47:18.123Z",
+    "keywords": "2026-02-19T16:47:18.123Z"
+  },
+  {
+    "id": "5bf4230a-df15-4bff-862f-4075863b4b61",
+    "video_id": "7acab91367fe83a66d6c806f4efb2c02234fa735",
+    "time_ms": 2204000,
+    "title": "Módulo de Preflight: uso de padrões Standard e perfis de correção automática.",
+    "group_name": "2026-02-19T16:47:18.117Z",
+    "keywords": "2026-02-19T16:47:18.117Z"
+  },
+  {
+    "id": "6ea0d6bc-26a1-4533-9d3f-3e3e0e3a3736",
+    "video_id": "7acab91367fe83a66d6c806f4efb2c02234fa735",
+    "time_ms": 1724000,
+    "title": "Nomenclatura de Parameter Sets (prefixo SFC) e limpeza de parâmetros de fábrica.",
+    "group_name": "2026-02-19T16:47:18.112Z",
+    "keywords": "2026-02-19T16:47:18.112Z"
+  },
+  {
+    "id": "18296af5-9729-492b-8d94-59aff7faf5f3",
+    "video_id": "7acab91367fe83a66d6c806f4efb2c02234fa735",
+    "time_ms": 1474000,
+    "title": "Configuração do nó Normalize: diferenças entre perfis com e sem Render (APP).",
+    "group_name": "2026-02-19T16:47:18.107Z",
+    "keywords": "2026-02-19T16:47:18.107Z"
+  },
+  {
+    "id": "468217f5-e038-48ef-83de-2f7cf91b0a99",
+    "video_id": "7acab91367fe83a66d6c806f4efb2c02234fa735",
+    "time_ms": 1381000,
+    "title": "Configuração do nó de Entrada (Input) e seleção de padrões de Hot Folder.",
+    "group_name": "2026-02-19T16:47:18.102Z",
+    "keywords": "2026-02-19T16:47:18.102Z"
+  },
+  {
+    "id": "f7986d27-ab44-4f4c-840a-0fb1c383896d",
+    "video_id": "7acab91367fe83a66d6c806f4efb2c02234fa735",
+    "time_ms": 1312000,
+    "title": "Criação de um \"Blank Job\" para demonstração da montagem de fluxo do zero.",
+    "group_name": "2026-02-19T16:47:18.098Z",
+    "keywords": "2026-02-19T16:47:18.098Z"
+  },
+  {
+    "id": "c8aab469-8744-4494-ac36-2cf04c246dd0",
+    "video_id": "7acab91367fe83a66d6c806f4efb2c02234fa735",
+    "time_ms": 1032000,
+    "title": "Prática de duplicação e modificação de templates a partir de modelos existentes.",
+    "group_name": "2026-02-19T16:47:18.094Z",
+    "keywords": "2026-02-19T16:47:18.094Z"
+  },
+  {
+    "id": "13e49604-f2cf-4d19-b7cb-f78dd05d3cfa",
+    "video_id": "7acab91367fe83a66d6c806f4efb2c02234fa735",
+    "time_ms": 891000,
+    "title": "Gerenciamento de Templates padrão (em negrito) e facilitação para o operador.",
+    "group_name": "2026-02-19T16:47:18.090Z",
+    "keywords": "2026-02-19T16:47:18.090Z"
+  },
+  {
+    "id": "d73d3f75-b621-40ce-8bc3-ad0ed9c3aff5",
+    "video_id": "7acab91367fe83a66d6c806f4efb2c02234fa735",
+    "time_ms": 673000,
+    "title": "Organização de modelos: criação de categorias de templates para Offset e Digital.",
+    "group_name": "2026-02-19T16:47:18.085Z",
+    "keywords": "2026-02-19T16:47:18.085Z"
+  },
+  {
+    "id": "972772b9-19b1-4c0f-b791-71a2ffc21705",
+    "video_id": "7acab91367fe83a66d6c806f4efb2c02234fa735",
+    "time_ms": 503000,
+    "title": "Explicação sobre reprocessamento de lâminas e geração automática de CIP3 (Ink Drive).",
+    "group_name": "2026-02-19T16:47:18.077Z",
+    "keywords": "2026-02-19T16:47:18.077Z"
+  },
+  {
+    "id": "0e283a18-7cbf-4ea9-9ea0-0b54123d1e34",
+    "video_id": "7acab91367fe83a66d6c806f4efb2c02234fa735",
+    "time_ms": 263000,
+    "title": "Procedimentos para reenvio e regeneração de arquivos no fluxo de trabalho.",
+    "group_name": "2026-02-19T16:47:18.068Z",
+    "keywords": "2026-02-19T16:47:18.068Z"
+  },
+  {
+    "id": "55568efc-baea-4c03-8c40-9edfba01a0cd",
+    "video_id": "7acab91367fe83a66d6c806f4efb2c02234fa735",
+    "time_ms": 90000,
+    "title": "Discussão sobre localização de pastas de arquivos e reprocessamento de TIFFs.",
+    "group_name": "2026-02-19T16:47:18.060Z",
+    "keywords": "2026-02-19T16:47:18.060Z"
+  },
+  {
+    "id": "5982710d-81d2-4287-b5be-ebdc8b7f89b8",
+    "video_id": "1f953cec7ad8f8360153f83d20ac3c1d2c43f17c",
+    "time_ms": 5328000,
+    "title": "Demonstração prática: Plugins do Acrobat para Check-out e edição direta de PDFs.",
+    "group_name": "2026-02-19T16:45:28.394Z",
+    "keywords": "2026-02-19T16:45:28.394Z"
+  },
+  {
+    "id": "7752b0be-35dd-4cc3-8921-fe641c585ffb",
+    "video_id": "1f953cec7ad8f8360153f83d20ac3c1d2c43f17c",
+    "time_ms": 4634000,
+    "title": "Limitações do sistema: identificação de fontes rasterizadas vs. vetoriais.",
+    "group_name": "2026-02-19T16:45:28.387Z",
+    "keywords": "2026-02-19T16:45:28.387Z"
+  },
+  {
+    "id": "c198ae0e-1b9d-4b88-aade-d5ddf9cde6f7",
+    "video_id": "1f953cec7ad8f8360153f83d20ac3c1d2c43f17c",
+    "time_ms": 3806000,
+    "title": "Automação de Preflight: substituindo a análise visual de formatos, overprint e resolução.",
+    "group_name": "2026-02-19T16:45:28.380Z",
+    "keywords": "2026-02-19T16:45:28.380Z"
+  },
+  {
+    "id": "21aeeecd-2d1f-4ae5-9d87-3aa140da031e",
+    "video_id": "1f953cec7ad8f8360153f83d20ac3c1d2c43f17c",
+    "time_ms": 3647000,
+    "title": "Erros comuns: impossibilidade de carregar documentos em modo de edição.",
+    "group_name": "2026-02-19T16:45:28.376Z",
+    "keywords": "2026-02-19T16:45:28.376Z"
+  },
+  {
+    "id": "42e3db16-e425-40ed-b1d4-f2881a6f766d",
+    "video_id": "1f953cec7ad8f8360153f83d20ac3c1d2c43f17c",
+    "time_ms": 1997000,
+    "title": "Gerenciamento de cores: manter cores especiais vs. converter no RIP.",
+    "group_name": "2026-02-19T16:45:28.371Z",
+    "keywords": "2026-02-19T16:45:28.371Z"
+  },
+  {
+    "id": "c88ef595-9a2a-462f-858c-8f732434aee7",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 0,
+    "title": "Introdução ao projeto de troca do workflow Speedflow pelo Apogee.",
+    "group_name": "2026-02-19T22:10:29.136Z",
+    "keywords": "2026-02-20T14:11:48.806Z"
+  },
+  {
+    "id": "e2e6918e-6eae-4a82-97d1-f504bc8fe10c",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 410000,
+    "title": "Estrutura organizacional: Conceitos de Order (Pedido) e Job (Trabalho).",
+    "group_name": "2026-02-19T22:10:29.180Z",
+    "keywords": "2026-02-19T22:10:29.180Z"
+  },
+  {
+    "id": "2af946dc-8671-41bf-8889-2cf72c303d87",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 255000,
+    "title": "Login no sistema e diferenciação entre usuários administradores e operadores.",
+    "group_name": "2026-02-19T22:10:29.169Z",
+    "keywords": "2026-02-19T22:10:29.169Z"
+  },
+  {
+    "id": "e3841387-24cc-438c-b6ff-635b0926009c",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 81000,
+    "title": "Explicação sobre a arquitetura Cliente-Servidor e o Apogee Client.",
+    "group_name": "2026-02-19T22:10:29.156Z",
+    "keywords": "2026-02-19T22:10:29.156Z"
+  },
+  {
+    "id": "154c5c2b-31e0-49dd-b541-a18fd307e264",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 32000,
+    "title": "Apresentação do cronograma de treinamento e módulos do sistema.",
+    "group_name": "2026-02-19T22:10:29.150Z",
+    "keywords": "2026-02-19T22:10:29.150Z"
+  },
+  {
+    "id": "2d6a2f4f-88f4-4c6b-a653-dffae1f69938",
+    "video_id": "7acab91367fe83a66d6c806f4efb2c02234fa735",
+    "time_ms": 5425000,
+    "title": "Importância de nomes únicos para evitar conflitos de automação no banco de dados.",
+    "group_name": "2026-02-19T16:47:18.181Z",
+    "keywords": "2026-02-19T16:47:18.181Z"
+  },
+  {
+    "id": "62ff7d1d-1a11-45c6-b773-8ee2a969aae8",
+    "video_id": "7acab91367fe83a66d6c806f4efb2c02234fa735",
+    "time_ms": 5096000,
+    "title": "Automação via Keywords: como o sistema associa o nome da máquina aos parâmetros de saída.",
+    "group_name": "2026-02-19T16:47:18.176Z",
+    "keywords": "2026-02-19T16:47:18.176Z"
+  },
+  {
+    "id": "58c56f82-2c3d-4dfd-b57f-12f2b13080dd",
+    "video_id": "7acab91367fe83a66d6c806f4efb2c02234fa735",
+    "time_ms": 4664000,
+    "title": "Correção técnica de orientação de chapa (90º) e largura de mídia.",
+    "group_name": "2026-02-19T16:47:18.170Z",
+    "keywords": "2026-02-19T16:47:18.170Z"
+  },
+  {
+    "id": "2c87e510-7c64-4cc4-8d36-385df6fecd18",
+    "video_id": "7acab91367fe83a66d6c806f4efb2c02234fa735",
+    "time_ms": 4360000,
+    "title": "Calibração e gerenciamento de cores baseado na norma ISO 12647.",
+    "group_name": "2026-02-19T16:47:18.167Z",
+    "keywords": "2026-02-19T16:47:18.167Z"
+  },
+  {
+    "id": "f9f9e183-d01e-4963-b94d-7615764b6f35",
+    "video_id": "7acab91367fe83a66d6c806f4efb2c02234fa735",
+    "time_ms": 3965000,
+    "title": "Configuração da Saída (Output): caminhos de rede para o TIFF e limites de mídia de chapa.",
+    "group_name": "2026-02-19T16:47:18.163Z",
+    "keywords": "2026-02-19T16:47:18.163Z"
+  },
+  {
+    "id": "ee65205e-5093-4fbe-8554-0d6125b761e5",
+    "video_id": "7acab91367fe83a66d6c806f4efb2c02234fa735",
+    "time_ms": 3883000,
+    "title": "Ajustes de retícula: liniaturas, ângulos e tipos de ponto (elíptico).",
+    "group_name": "2026-02-19T16:47:18.157Z",
+    "keywords": "2026-02-19T16:47:18.157Z"
+  },
+  {
+    "id": "6b0090e7-7004-4586-8851-be26e4e7395f",
+    "video_id": "7acab91367fe83a66d6c806f4efb2c02234fa735",
+    "time_ms": 3497000,
+    "title": "Gerenciamento de Cores no RIP: preservação de pretos 100% e simulação de perfis (Fogra).",
+    "group_name": "2026-02-19T16:47:18.150Z",
+    "keywords": "2026-02-19T16:47:18.150Z"
+  },
+  {
+    "id": "3f38dab7-3113-42a7-a439-5c28f8c4c781",
+    "video_id": "7acab91367fe83a66d6c806f4efb2c02234fa735",
+    "time_ms": 3356000,
+    "title": "Configuração do nó Render: parâmetros de Trapping e separação de cores.",
+    "group_name": "2026-02-19T16:47:18.144Z",
+    "keywords": "2026-02-19T16:47:18.144Z"
+  },
+  {
+    "id": "5ca0b458-faf4-41f0-9ec3-121ce121d149",
+    "video_id": "7acab91367fe83a66d6c806f4efb2c02234fa735",
+    "time_ms": 3098000,
+    "title": "Explicação sobre o recurso de \"Indefinido\" na imposição para permitir salvar o Job sem montagem final.",
+    "group_name": "2026-02-19T16:47:18.141Z",
+    "keywords": "2026-02-19T16:47:18.141Z"
+  },
+  {
+    "id": "4918567c-c4cc-45cc-96d9-b91e705948bd",
+    "video_id": "7acab91367fe83a66d6c806f4efb2c02234fa735",
+    "time_ms": 2973000,
+    "title": "Parâmetros de ajuste de página: centralização do PDF na montagem.",
+    "group_name": "2026-02-19T16:47:18.135Z",
+    "keywords": "2026-02-19T16:47:18.135Z"
+  },
+  {
+    "id": "47e95df0-5ef6-4567-9e88-e7905be62084",
+    "video_id": "7acab91367fe83a66d6c806f4efb2c02234fa735",
+    "time_ms": 2888000,
+    "title": "Configuração do nó de Imposição (Impose) e Run List (banco de páginas).",
+    "group_name": "2026-02-19T16:47:18.131Z",
+    "keywords": "2026-02-19T16:47:18.131Z"
+  },
+  {
+    "id": "e4069311-9fd4-49e3-94fe-3270f12380bc",
+    "video_id": "7acab91367fe83a66d6c806f4efb2c02234fa735",
+    "time_ms": 2557000,
+    "title": "Gerenciamento de Cores: criação de parâmetros para manter ou converter Spots para CMYK.",
+    "group_name": "2026-02-19T16:47:18.128Z",
+    "keywords": "2026-02-19T16:47:18.128Z"
+  },
+  {
+    "id": "a99e65ef-3cc4-4ada-a578-4aa9b3440118",
+    "video_id": "bb9fce58544d2161ed27ba6746b1dbca29818895",
+    "time_ms": 10000,
+    "title": "Introdução e apresentação do instrutor Eduardo Basílio.",
+    "group_name": "2026-02-20T14:13:31.366Z",
+    "keywords": "2026-02-20T14:13:31.366Z"
+  },
+  {
+    "id": "88628427-9c09-4ac4-ac8c-73e4217bfe21",
+    "video_id": "bb9fce58544d2161ed27ba6746b1dbca29818895",
+    "time_ms": 81000,
+    "title": "Explicação sobre a arquitetura do sistema e o funcionamento do Apogee Client.",
+    "group_name": "2026-02-20T14:13:31.361Z",
+    "keywords": "2026-02-20T14:13:31.361Z"
+  },
+  {
+    "id": "70997fc0-6f91-42dc-9262-2505d42f997c",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 3000,
+    "title": "Test Empty String",
+    "group_name": "2026-02-19T23:42:30.136Z",
+    "keywords": "2026-02-19T23:42:30.136Z"
+  },
+  {
+    "id": "2572a70c-0b1a-4f38-b3ac-8868ef51858d",
+    "video_id": "a6382891f571df0f351b893f4f60f7e6a2a80f93",
+    "time_ms": 2000,
+    "title": "Test Undefined",
+    "group_name": "2026-02-19T23:40:36.332Z",
+    "keywords": "2026-02-19T23:40:36.332Z"
+  },
+  {
+    "id": "9d58ca31-2447-4e86-ac1e-0d6da6ae9639",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 10564000,
+    "title": "Discussão técnica sobre o motor de destilação (Normalize) vs. Distiller clássico.",
+    "group_name": "2026-02-19T22:10:29.273Z",
+    "keywords": "2026-02-19T22:10:29.273Z"
+  },
+  {
+    "id": "d92ec7d6-baf5-49d9-af39-bd44bb39dc95",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 9340000,
+    "title": "Manutenção Básica: Limpeza de trabalhos antigos e arquivamento.",
+    "group_name": "2026-02-19T22:10:29.268Z",
+    "keywords": "2026-02-19T22:10:29.268Z"
+  },
+  {
+    "id": "2f00b864-8ad8-4ae5-bf9c-1ca72c9e7a77",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 7815000,
+    "title": "Diferença entre prova digital de layout e prova de contrato.",
+    "group_name": "2026-02-19T22:10:29.265Z",
+    "keywords": "2026-02-19T22:10:29.265Z"
+  },
+  {
+    "id": "b552ed93-5805-4927-844f-f0fcc299d4e3",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 6325000,
+    "title": "Gerenciamento de Saída: Configuração de dispositivos CTP e filas de gravação.",
+    "group_name": "2026-02-19T22:10:29.260Z",
+    "keywords": "2026-02-19T22:10:29.260Z"
+  },
+  {
+    "id": "392e0b65-f2be-4add-8f9e-48b437e49857",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 5410000,
+    "title": "Introdução à Imposição: Visão geral das abas de Páginas e Produtos.",
+    "group_name": "2026-02-19T22:10:29.256Z",
+    "keywords": "2026-02-19T22:10:29.256Z"
+  },
+  {
+    "id": "5480519a-e17e-4ba2-97f0-59a7d6a007ca",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 4540000,
+    "title": "Visualização de Resultados: Uso do visualizador raster para conferir separação de cores.",
+    "group_name": "2026-02-19T22:10:29.252Z",
+    "keywords": "2026-02-19T22:10:29.252Z"
+  },
+  {
+    "id": "09673bea-316d-4aeb-a1ef-59f66ae25ad3",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 3922000,
+    "title": "Gerenciamento de Fontes: Importação e substituição de fontes no servidor.",
+    "group_name": "2026-02-19T22:10:29.246Z",
+    "keywords": "2026-02-19T22:10:29.246Z"
+  },
+  {
+    "id": "2a267627-9fb5-4bb3-a4b9-5958518ce0c8",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 3030000,
+    "title": "Normalização (Normalize): Conversão de PDFs e verificação de integridade.",
+    "group_name": "2026-02-19T22:10:29.241Z",
+    "keywords": "2026-02-19T22:10:29.241Z"
+  },
+  {
+    "id": "8e3855ea-bc96-4390-91d0-98d886a7c4d5",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 2535000,
+    "title": "Monitoramento de Status: Identificando arquivos em espera, erro ou processamento.",
+    "group_name": "2026-02-19T22:10:29.236Z",
+    "keywords": "2026-02-19T22:10:29.236Z"
+  },
+  {
+    "id": "d7df2ae1-f2b0-4785-b648-ae4826f897d5",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 2150000,
+    "title": "Módulo de Entrada: Configuração de Hot Folders e submissão manual de PDFs.",
+    "group_name": "2026-02-19T22:10:29.230Z",
+    "keywords": "2026-02-19T22:10:29.230Z"
+  },
+  {
+    "id": "b5350b48-3187-43ec-9b63-cd4926181705",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 1692000,
+    "title": "Fluxo de Trabalho (Plano): Entrada de arquivos, Normalização e Renderização.",
+    "group_name": "2026-02-19T22:10:29.226Z",
+    "keywords": "2026-02-19T22:10:29.226Z"
+  },
+  {
+    "id": "c5ef3ec9-f7e8-4af8-a4c6-c1cf853d27ea",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 1425000,
+    "title": "O conceito de \"Tickets\": Como as configurações de processamento são salvas.",
+    "group_name": "2026-02-19T22:10:29.218Z",
+    "keywords": "2026-02-19T22:10:29.218Z"
+  },
+  {
+    "id": "173d1de3-0001-49d3-939c-c8f2cec14249",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 1114000,
+    "title": "Criação do primeiro trabalho: Definindo OS, Cliente e Nome do Job.",
+    "group_name": "2026-02-19T22:10:29.214Z",
+    "keywords": "2026-02-19T22:10:29.214Z"
+  },
+  {
+    "id": "6145e3c2-7d9b-4fc3-a10a-25e246867843",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 920000,
+    "title": "Configuração de Preferências de Usuário e idioma da interface.",
+    "group_name": "2026-02-19T22:10:29.206Z",
+    "keywords": "2026-02-19T22:10:29.206Z"
+  },
+  {
+    "id": "71b4be01-0dcd-4cd6-9f87-1f5b0a65ac2a",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 645000,
+    "title": "Interface Principal: Navegação pelas janelas de Jobs, Planos e Resultados.",
+    "group_name": "2026-02-19T22:10:29.186Z",
+    "keywords": "2026-02-19T22:10:29.186Z"
+  },
+  {
+    "id": "66a45993-b7d8-4d16-947a-97200ac5c92d",
+    "video_id": "251c1ffc8830902cc7f27e3b417f1874c65895af",
+    "time_ms": 930000,
+    "title": "Configuração de usuários e permissões de acesso para clientes externos.",
+    "group_name": "2026-02-20T14:15:20.806Z",
+    "keywords": "2026-02-20T14:15:20.806Z"
+  },
+  {
+    "id": "c39c9e54-9837-445e-8749-b4567ba43577",
+    "video_id": "251c1ffc8830902cc7f27e3b417f1874c65895af",
+    "time_ms": 552000,
+    "title": "Ferramentas de inspeção no portal: Densidade de tinta, separação de cores e transparências.",
+    "group_name": "2026-02-20T14:15:20.804Z",
+    "keywords": "2026-02-20T14:15:20.804Z"
+  },
+  {
+    "id": "3720bcf9-26b3-4271-b7d3-b321e20a105d",
+    "video_id": "251c1ffc8830902cc7f27e3b417f1874c65895af",
+    "time_ms": 32000,
+    "title": "Conceito e funcionamento do Portal de Aprovação Remota (Web Server HTTPS).",
+    "group_name": "2026-02-20T14:15:20.801Z",
+    "keywords": "2026-02-20T14:15:20.801Z"
+  },
+  {
+    "id": "1b819b4e-3865-4eab-9fbf-5a5a4b658261",
+    "video_id": "251c1ffc8830902cc7f27e3b417f1874c65895af",
+    "time_ms": 180000,
+    "title": "Fluxo de aprovação: Notificações por e-mail e interação do cliente com o sistema.",
+    "group_name": "2026-02-20T14:15:20.799Z",
+    "keywords": "2026-02-20T14:15:20.799Z"
+  },
+  {
+    "id": "ef41aaab-8169-4d3e-8e85-ce753b9e4c03",
+    "video_id": "251c1ffc8830902cc7f27e3b417f1874c65895af",
+    "time_ms": 345000,
+    "title": "Interface do usuário no Portal: Visualização de páginas, miniaturas e status de aprovação.",
+    "group_name": "2026-02-20T14:15:20.796Z",
+    "keywords": "2026-02-20T14:15:20.796Z"
+  },
+  {
+    "id": "9794a4fc-996f-4512-8dc0-18cc27202a22",
+    "video_id": "251c1ffc8830902cc7f27e3b417f1874c65895af",
+    "time_ms": 20000,
+    "title": "Início da segunda etapa da POC e apresentação do estagiário Umberto.",
+    "group_name": "2026-02-20T14:15:20.789Z",
+    "keywords": "2026-02-20T14:15:20.789Z"
+  },
+  {
+    "id": "10e2c34e-c7b9-47fe-90a6-a72d986ec6a3",
+    "video_id": "bb9fce58544d2161ed27ba6746b1dbca29818895",
+    "time_ms": 10599000,
+    "title": "Encerramento da primeira parte e planejamento para exploração detalhada de imposição.",
+    "group_name": "2026-02-20T14:13:31.406Z",
+    "keywords": "2026-02-20T14:13:31.406Z"
+  },
+  {
+    "id": "a7f871e5-2d68-4542-a502-3e507b9d84f7",
+    "video_id": "bb9fce58544d2161ed27ba6746b1dbca29818895",
+    "time_ms": 6325000,
+    "title": "Gerenciamento de dispositivos de saída e filas de gravação para CTP.",
+    "group_name": "2026-02-20T14:13:31.404Z",
+    "keywords": "2026-02-20T14:13:31.404Z"
+  },
+  {
+    "id": "1ea53288-ea84-4481-b09a-6ce35c40300a",
+    "video_id": "bb9fce58544d2161ed27ba6746b1dbca29818895",
+    "time_ms": 7815000,
+    "title": "Discussão sobre provas digitais de contrato e validação de cores.",
+    "group_name": "2026-02-20T14:13:31.400Z",
+    "keywords": "2026-02-20T14:13:31.400Z"
+  },
+  {
+    "id": "39f2204d-3b32-43ed-a4b1-6a06af5004ee",
+    "video_id": "bb9fce58544d2161ed27ba6746b1dbca29818895",
+    "time_ms": 5410000,
+    "title": "Introdução às ferramentas de imposição e montagem de cadernos.",
+    "group_name": "2026-02-20T14:13:31.398Z",
+    "keywords": "2026-02-20T14:13:31.398Z"
+  },
+  {
+    "id": "8800cfb2-29a2-4cd2-b890-13b5c292b578",
+    "video_id": "bb9fce58544d2161ed27ba6746b1dbca29818895",
+    "time_ms": 4540000,
+    "title": "Visualização técnica de resultados e separação de cores em modo raster.",
+    "group_name": "2026-02-20T14:13:31.395Z",
+    "keywords": "2026-02-20T14:13:31.395Z"
+  },
+  {
+    "id": "8c614cab-5648-4f8b-9d78-a6f70c84dfd8",
+    "video_id": "bb9fce58544d2161ed27ba6746b1dbca29818895",
+    "time_ms": 3922000,
+    "title": "Gestão técnica de fontes e tratamento de inconsistências no servidor.",
+    "group_name": "2026-02-20T14:13:31.392Z",
+    "keywords": "2026-02-20T14:13:31.392Z"
+  },
+  {
+    "id": "990a1e92-a8ab-4802-a34b-c8c5d31f190a",
+    "video_id": "bb9fce58544d2161ed27ba6746b1dbca29818895",
+    "time_ms": 3030000,
+    "title": "Módulo Normalize: Processamento e integridade de arquivos PDF.",
+    "group_name": "2026-02-20T14:13:31.387Z",
+    "keywords": "2026-02-20T14:13:31.387Z"
+  },
+  {
+    "id": "a6d8e62e-3214-47a6-9367-d0652cd52ea0",
+    "video_id": "bb9fce58544d2161ed27ba6746b1dbca29818895",
+    "time_ms": 2150000,
+    "title": "Configuração de canais de entrada e funcionamento de Hot Folders.",
+    "group_name": "2026-02-20T14:13:31.384Z",
+    "keywords": "2026-02-20T14:13:31.384Z"
+  },
+  {
+    "id": "c0946db8-2d24-4af9-a0f0-2dbbd1bb2771",
+    "video_id": "bb9fce58544d2161ed27ba6746b1dbca29818895",
+    "time_ms": 645000,
+    "title": "Navegação na interface principal e janelas de monitoramento de fluxo.",
+    "group_name": "2026-02-20T14:13:31.381Z",
+    "keywords": "2026-02-20T14:13:31.381Z"
+  },
+  {
+    "id": "934c4914-e834-4eed-a594-82bec991985e",
+    "video_id": "bb9fce58544d2161ed27ba6746b1dbca29818895",
+    "time_ms": 410000,
+    "title": "Estrutura de organização: Diferença entre Order (Pedido) e Job (Trabalho).",
+    "group_name": "2026-02-20T14:13:31.378Z",
+    "keywords": "2026-02-20T14:13:31.378Z"
+  },
+  {
+    "id": "16415e34-12e2-4bb7-bea5-22a7dfa331a1",
+    "video_id": "bb9fce58544d2161ed27ba6746b1dbca29818895",
+    "time_ms": 1692000,
+    "title": "Demonstração do Plano de Fluxo de Trabalho (entrada, normalização e renderização).",
+    "group_name": "2026-02-20T14:13:31.375Z",
+    "keywords": "2026-02-20T14:13:31.375Z"
+  },
+  {
+    "id": "b273fe7f-31d6-4028-a8a2-16ddb2592552",
+    "video_id": "bb9fce58544d2161ed27ba6746b1dbca29818895",
+    "time_ms": 30000,
+    "title": "Visão geral da Prova de Conceito (POC) do Apogee Prepress versão 14.",
+    "group_name": "2026-02-20T14:13:31.371Z",
+    "keywords": "2026-02-20T14:13:31.371Z"
+  },
+  {
+    "id": "a545d65a-bfb3-41c5-85b6-7735788ef3b4",
+    "video_id": "2572f5ac41752741a280c8200a025e2479dc3925",
+    "time_ms": 689000,
+    "title": "Gestão de licenciamento em ambiente virtual (vMotion).",
+    "group_name": "2026-02-20T14:16:41.422Z",
+    "keywords": "2026-02-20T14:16:41.422Z"
+  },
+  {
+    "id": "30a3982e-7654-4b9b-9d83-744a52cde2a5",
+    "video_id": "2572f5ac41752741a280c8200a025e2479dc3925",
+    "time_ms": 593000,
+    "title": "Arquitetura Cliente-Servidor e uso do protocolo Apache.",
+    "group_name": "2026-02-20T14:16:41.419Z",
+    "keywords": "2026-02-20T14:16:41.419Z"
+  },
+  {
+    "id": "e581427c-ffeb-4287-a9b0-ff55acc5bacd",
+    "video_id": "2572f5ac41752741a280c8200a025e2479dc3925",
+    "time_ms": 460000,
+    "title": "Debate sobre o licenciamento: Dongle USB vs. Soft Key.",
+    "group_name": "2026-02-20T14:16:41.415Z",
+    "keywords": "2026-02-20T14:16:41.415Z"
+  },
+  {
+    "id": "78e3a928-8ab0-4841-9bf2-de8ea88f160e",
+    "video_id": "2572f5ac41752741a280c8200a025e2479dc3925",
+    "time_ms": 418000,
+    "title": "Portal Web para deputados subirem arquivos para impressão.",
+    "group_name": "2026-02-20T14:16:41.412Z",
+    "keywords": "2026-02-20T14:16:41.412Z"
+  },
+  {
+    "id": "014002eb-2005-4088-82a7-aaa206e8c8e4",
+    "video_id": "2572f5ac41752741a280c8200a025e2479dc3925",
+    "time_ms": 326000,
+    "title": "Discussão sobre virtualização do sistema vs. instalação física.",
+    "group_name": "2026-02-20T14:16:41.410Z",
+    "keywords": "2026-02-20T14:16:41.410Z"
+  },
+  {
+    "id": "11671480-ec96-4507-92d7-f11c1b080308",
+    "video_id": "2572f5ac41752741a280c8200a025e2479dc3925",
+    "time_ms": 286000,
+    "title": "Versões do Apogee: Diferenças entre a versão 12 e a 14.",
+    "group_name": "2026-02-20T14:16:41.405Z",
+    "keywords": "2026-02-20T14:16:41.405Z"
+  },
+  {
+    "id": "c5377b1a-b36b-4660-aef9-01ce30d137e4",
+    "video_id": "2572f5ac41752741a280c8200a025e2479dc3925",
+    "time_ms": 221000,
+    "title": "Envio do \"Pre-site\" (levantamento de requisitos técnicos).",
+    "group_name": "2026-02-20T14:16:41.401Z",
+    "keywords": "2026-02-20T14:16:41.401Z"
+  },
+  {
+    "id": "8c67625a-1ba4-4849-b3e3-3bcde0e5e460",
+    "video_id": "2572f5ac41752741a280c8200a025e2479dc3925",
+    "time_ms": 117000,
+    "title": "Alinhamento entre a gráfica e o setor de informática (Franklin).",
+    "group_name": "2026-02-20T14:16:41.398Z",
+    "keywords": "2026-02-20T14:16:41.398Z"
+  },
+  {
+    "id": "c4fecaaa-bbab-4aa8-923a-c6f1ee76f7bc",
+    "video_id": "2572f5ac41752741a280c8200a025e2479dc3925",
+    "time_ms": 148000,
+    "title": "Substituição de máquinas antigas e riscos de segurança cibernética.",
+    "group_name": "2026-02-20T14:16:41.395Z",
+    "keywords": "2026-02-20T14:16:41.395Z"
+  },
+  {
+    "id": "a995c616-6983-47d7-9406-681fb7d7d7f7",
+    "video_id": "2572f5ac41752741a280c8200a025e2479dc3925",
+    "time_ms": 35000,
+    "title": "Anexos do edital sobre exigências de segurança e instalação.",
+    "group_name": "2026-02-20T14:16:41.390Z",
+    "keywords": "2026-02-20T14:16:41.390Z"
+  },
+  {
+    "id": "a508f365-7303-45db-b7c1-f33552a13537",
+    "video_id": "2572f5ac41752741a280c8200a025e2479dc3925",
+    "time_ms": 0,
+    "title": "Participação da TI na confecção do edital e infraestrutura.",
+    "group_name": "2026-02-20T14:16:41.386Z",
+    "keywords": "2026-02-20T14:16:41.386Z"
+  },
+  {
+    "id": "d68937ed-cd08-4603-984d-917d16a6d6ac",
+    "video_id": "251c1ffc8830902cc7f27e3b417f1874c65895af",
+    "time_ms": 5760000,
+    "title": "Encerramento da apresentação e disponibilização dos links de gravação da POC.",
+    "group_name": "2026-02-20T14:15:20.826Z",
+    "keywords": "2026-02-20T14:15:20.826Z"
+  },
+  {
+    "id": "c255f5f3-73ac-4c51-ab47-09478e569ca4",
+    "video_id": "251c1ffc8830902cc7f27e3b417f1874c65895af",
+    "time_ms": 5405000,
+    "title": "Procedimentos de saída para gravação de chapas (CTP) e gerenciamento de filas.",
+    "group_name": "2026-02-20T14:15:20.824Z",
+    "keywords": "2026-02-20T14:15:20.824Z"
+  },
+  {
+    "id": "95c8e6bd-9fa7-4f88-afa8-fabc3e2fe965",
+    "video_id": "251c1ffc8830902cc7f27e3b417f1874c65895af",
+    "time_ms": 5140000,
+    "title": "Configuração de marcas de impressão, barras de cor e informações dinâmicas.",
+    "group_name": "2026-02-20T14:15:20.821Z",
+    "keywords": "2026-02-20T14:15:20.821Z"
+  },
+  {
+    "id": "32e338fd-cdf7-4231-beac-395609a3ad2b",
+    "video_id": "251c1ffc8830902cc7f27e3b417f1874c65895af",
+    "time_ms": 4530000,
+    "title": "Automação de imposição: Montagem automática baseada em regras de metadados.",
+    "group_name": "2026-02-20T14:15:20.818Z",
+    "keywords": "2026-02-20T14:15:20.818Z"
+  },
+  {
+    "id": "0e0b6853-2fa0-4f20-b3c8-fcc96257a3cc",
+    "video_id": "251c1ffc8830902cc7f27e3b417f1874c65895af",
+    "time_ms": 3735000,
+    "title": "Uso de esquemas de dobra e compensação de encolhimento (Creep) em editorial.",
+    "group_name": "2026-02-20T14:15:20.816Z",
+    "keywords": "2026-02-20T14:15:20.816Z"
+  },
+  {
+    "id": "fc9739d2-e621-479b-a074-6b9b9fbeb9ec",
+    "video_id": "251c1ffc8830902cc7f27e3b417f1874c65895af",
+    "time_ms": 2902000,
+    "title": "Introdução avançada ao módulo de Imposição e criação de modelos de montagem.",
+    "group_name": "2026-02-20T14:15:20.814Z",
+    "keywords": "2026-02-20T14:15:20.814Z"
+  },
+  {
+    "id": "bfbf5499-0293-4537-b43c-b873c5d5cf70",
+    "video_id": "251c1ffc8830902cc7f27e3b417f1874c65895af",
+    "time_ms": 2110000,
+    "title": "Integração entre o Portal de Aprovação e o fluxo de produção interna (Jobs).",
+    "group_name": "2026-02-20T14:15:20.812Z",
+    "keywords": "2026-02-20T14:15:20.812Z"
+  },
+  {
+    "id": "dd97e9b0-e5eb-4f87-9c43-c92001f2619c",
+    "video_id": "251c1ffc8830902cc7f27e3b417f1874c65895af",
+    "time_ms": 1365000,
+    "title": "Demonstração de aprovação de página individual vs. aprovação de imposição completa.",
+    "group_name": "2026-02-20T14:15:20.809Z",
+    "keywords": "2026-02-20T14:15:20.809Z"
+  },
+  {
+    "id": "7eb274bc-4ef1-43d2-8e24-ebb660841a5b",
+    "video_id": "770f288c2ef7ff56412e65f73c884315ffef0de4",
+    "time_ms": 696000,
+    "title": "Discussão sobre a falta de suporte técnico atual para os softwares da Komori no Brasil.",
+    "group_name": "2026-02-20T14:18:10.801Z",
+    "keywords": "2026-02-20T14:18:10.801Z"
+  },
+  {
+    "id": "5e0185d2-05a9-4ec0-8459-bad0828a2271",
+    "video_id": "770f288c2ef7ff56412e65f73c884315ffef0de4",
+    "time_ms": 584000,
+    "title": "Objetivo da integração: compatibilidade do PCC com arquivos PPF gerados pelo Apogee.",
+    "group_name": "2026-02-20T14:18:10.797Z",
+    "keywords": "2026-02-20T14:18:10.797Z"
+  },
+  {
+    "id": "2ae33fab-192b-4ca0-beff-7cb6cf8e61cd",
+    "video_id": "770f288c2ef7ff56412e65f73c884315ffef0de4",
+    "time_ms": 457000,
+    "title": "Conceitos de arquivos PostScript, informações de preview e construção de dados no PCC.",
+    "group_name": "2026-02-20T14:18:10.789Z",
+    "keywords": "2026-02-20T14:18:10.789Z"
+  },
+  {
+    "id": "aefcdc95-6093-4bd6-8e90-3223f780c90e",
+    "video_id": "770f288c2ef7ff56412e65f73c884315ffef0de4",
+    "time_ms": 384000,
+    "title": "Processo de varredura de pastas e processamento de Tiff composto pelo PCC.",
+    "group_name": "2026-02-20T14:18:10.784Z",
+    "keywords": "2026-02-20T14:18:10.784Z"
+  },
+  {
+    "id": "ed7c516d-f497-4126-a36b-b12b0a082291",
+    "video_id": "770f288c2ef7ff56412e65f73c884315ffef0de4",
+    "time_ms": 273000,
+    "title": "Fluxo de entrada de PDFs no Harlequin e acionamento automático de Page Setups.",
+    "group_name": "2026-02-20T14:18:10.776Z",
+    "keywords": "2026-02-20T14:18:10.776Z"
+  },
+  {
+    "id": "cc022c58-89c6-4a60-aa72-cee695125523",
+    "video_id": "770f288c2ef7ff56412e65f73c884315ffef0de4",
+    "time_ms": 135000,
+    "title": "Análise técnica: Tiff de gravação vs. Tiff composto para entrada no PCC.",
+    "group_name": "2026-02-20T14:18:10.771Z",
+    "keywords": "2026-02-20T14:18:10.771Z"
+  },
+  {
+    "id": "d9703b5a-40cb-454b-b338-783aa03062d8",
+    "video_id": "770f288c2ef7ff56412e65f73c884315ffef0de4",
+    "time_ms": 81000,
+    "title": "Padronização de extensões: o uso do formato PPF e convenções CIP3/CIP4.",
+    "group_name": "2026-02-20T14:18:10.767Z",
+    "keywords": "2026-02-20T14:18:10.767Z"
+  },
+  {
+    "id": "b08e6a7f-ffff-45f8-ac6f-c31bac4326d9",
+    "video_id": "770f288c2ef7ff56412e65f73c884315ffef0de4",
+    "time_ms": 20000,
+    "title": "Funcionamento do software PCC e geração de arquivos PQ4 e JPEG de visualização.",
+    "group_name": "2026-02-20T14:18:10.763Z",
+    "keywords": "2026-02-20T14:18:10.763Z"
+  },
+  {
+    "id": "1ad70d91-db9c-43fe-8dd8-d86026e3fd97",
+    "video_id": "770f288c2ef7ff56412e65f73c884315ffef0de4",
+    "time_ms": 51000,
+    "title": "Interface Komori KMS e o fluxo atual de dados para a impressora.",
+    "group_name": "2026-02-20T14:18:10.758Z",
+    "keywords": "2026-02-20T14:18:10.758Z"
+  },
+  {
+    "id": "be4ca044-ec29-45d6-8966-7e5bc64295de",
+    "video_id": "770f288c2ef7ff56412e65f73c884315ffef0de4",
+    "time_ms": 0,
+    "title": "Visão geral do processamento para geração de dados CIP.",
+    "group_name": "2026-02-20T14:18:10.754Z",
+    "keywords": "2026-02-20T14:18:10.754Z"
+  },
+  {
+    "id": "bf95a9de-869a-4823-8238-32b60e21b381",
+    "video_id": "2572f5ac41752741a280c8200a025e2479dc3925",
+    "time_ms": 2653000,
+    "title": "Mapeamento de portas de rede e fluxograma para análise da segurança.",
+    "group_name": "2026-02-20T14:16:41.450Z",
+    "keywords": "2026-02-20T14:16:41.450Z"
+  },
+  {
+    "id": "7a973280-3849-44dc-b25e-5bb51a393a5c",
+    "video_id": "2572f5ac41752741a280c8200a025e2479dc3925",
+    "time_ms": 2503000,
+    "title": "Definição de pontos de contato e lista de e-mails para comunicação oficial.",
+    "group_name": "2026-02-20T14:16:41.447Z",
+    "keywords": "2026-02-20T14:16:41.447Z"
+  },
+  {
+    "id": "15ebebdb-46e9-43a0-871e-5b34f6b5dd06",
+    "video_id": "2572f5ac41752741a280c8200a025e2479dc3925",
+    "time_ms": 2129000,
+    "title": "Diferenciação entre Web Approval (Aprovação) e Web Server genérico.",
+    "group_name": "2026-02-20T14:16:41.444Z",
+    "keywords": "2026-02-20T14:16:41.444Z"
+  },
+  {
+    "id": "be98b935-6182-4b11-9ecf-72b768b544e7",
+    "video_id": "2572f5ac41752741a280c8200a025e2479dc3925",
+    "time_ms": 2006000,
+    "title": "Procedimentos para autorização de acesso remoto para suporte.",
+    "group_name": "2026-02-20T14:16:41.442Z",
+    "keywords": "2026-02-20T14:16:41.442Z"
+  },
+  {
+    "id": "3011ed7f-5860-46c3-8454-70f4f323fc90",
+    "video_id": "2572f5ac41752741a280c8200a025e2479dc3925",
+    "time_ms": 1725000,
+    "title": "Confirmação da migração para licenciamento via Software Key.",
+    "group_name": "2026-02-20T14:16:41.439Z",
+    "keywords": "2026-02-20T14:16:41.439Z"
+  },
+  {
+    "id": "a86cc071-e527-455d-b124-1a5a235d5941",
+    "video_id": "2572f5ac41752741a280c8200a025e2479dc3925",
+    "time_ms": 1243000,
+    "title": "Capacidade de disco e VCore solicitados para a máquina virtual.",
+    "group_name": "2026-02-20T14:16:41.435Z",
+    "keywords": "2026-02-20T14:16:41.435Z"
+  },
+  {
+    "id": "09fa7bf0-705a-4e00-bf77-d1d607aed5b4",
+    "video_id": "2572f5ac41752741a280c8200a025e2479dc3925",
+    "time_ms": 1198000,
+    "title": "Requisitos de SO: Uso de Windows Server 2019 ou 2022.",
+    "group_name": "2026-02-20T14:16:41.431Z",
+    "keywords": "2026-02-20T14:16:41.431Z"
+  },
+  {
+    "id": "a35d7ff1-dfec-459e-aeb1-d07197784d9b",
+    "video_id": "2572f5ac41752741a280c8200a025e2479dc3925",
+    "time_ms": 891000,
+    "title": "Restrição do edital: Proibição de conexão física de tokens em servidores.",
+    "group_name": "2026-02-20T14:16:41.429Z",
+    "keywords": "2026-02-20T14:16:41.429Z"
+  },
+  {
+    "id": "1ff3c999-1945-4aa1-9175-525af9583728",
+    "video_id": "2572f5ac41752741a280c8200a025e2479dc3925",
+    "time_ms": 780000,
+    "title": "Exigências de Alta Disponibilidade (solução 24 horas).",
+    "group_name": "2026-02-20T14:16:41.424Z",
+    "keywords": "2026-02-20T14:16:41.424Z"
+  },
+  {
+    "id": "f8c70089-0b3e-4f96-b8d5-0c98d6162b36",
+    "video_id": "c44dbbc3b134d399d65858c739db760ce2affb6a",
+    "time_ms": 5100000,
+    "title": "Conclusão do processo de instalação e reinicialização do servidor",
+    "group_name": "2026-02-20T14:20:10.283Z",
+    "keywords": "2026-02-20T14:20:10.283Z"
+  },
+  {
+    "id": "3cadf45a-0293-4a4d-9112-bca0336442ab",
+    "video_id": "c44dbbc3b134d399d65858c739db760ce2affb6a",
+    "time_ms": 3310000,
+    "title": "Configurações de conta de serviço e privilégios de administrador do sistema",
+    "group_name": "2026-02-20T14:20:10.279Z",
+    "keywords": "2026-02-20T14:20:10.279Z"
+  },
+  {
+    "id": "c39e0182-0d97-44b9-959e-783e5f9c5d1e",
+    "video_id": "c44dbbc3b134d399d65858c739db760ce2affb6a",
+    "time_ms": 1530000,
+    "title": "Instalação do motor de base de dados PostgreSQL e módulos de processamento",
+    "group_name": "2026-02-20T14:20:10.277Z",
+    "keywords": "2026-02-20T14:20:10.277Z"
+  },
+  {
+    "id": "b55b7d13-4ad1-4b64-bb62-7d25a8f00bba",
+    "video_id": "c44dbbc3b134d399d65858c739db760ce2affb6a",
+    "time_ms": 945000,
+    "title": "Definição de caminhos de armazenamento para o Datastore e ficheiros de sistema",
+    "group_name": "2026-02-20T14:20:10.271Z",
+    "keywords": "2026-02-20T14:20:10.271Z"
+  },
+  {
+    "id": "b1b3413f-d8c4-4de8-8629-b96a99c5640a",
+    "video_id": "c44dbbc3b134d399d65858c739db760ce2affb6a",
+    "time_ms": 620000,
+    "title": "Execução do assistente de instalação principal do Apogee Prepress",
+    "group_name": "2026-02-20T14:20:10.269Z",
+    "keywords": "2026-02-20T14:20:10.269Z"
+  },
+  {
+    "id": "cc6928f2-c875-41d2-ae86-cf594d117352",
+    "video_id": "c44dbbc3b134d399d65858c739db760ce2affb6a",
+    "time_ms": 340000,
+    "title": "Configuração e ajuste de recursos da máquina virtual (VCore e RAM)",
+    "group_name": "2026-02-20T14:20:10.266Z",
+    "keywords": "2026-02-20T14:20:10.266Z"
+  },
+  {
+    "id": "ba67f90f-cf74-4f81-bdd0-946c71250fb1",
+    "video_id": "c44dbbc3b134d399d65858c739db760ce2affb6a",
+    "time_ms": 180000,
+    "title": "Análise de requisitos do sistema operativo Windows Server e hardware mínimo",
+    "group_name": "2026-02-20T14:20:10.262Z",
+    "keywords": "2026-02-20T14:20:10.262Z"
+  },
+  {
+    "id": "51cd212e-4480-4674-8997-0806bc18d39c",
+    "video_id": "c44dbbc3b134d399d65858c739db760ce2affb6a",
+    "time_ms": 70000,
+    "title": "Verificação e organização das partições de disco para Raster e Datastore",
+    "group_name": "2026-02-20T14:20:10.260Z",
+    "keywords": "2026-02-20T14:20:10.260Z"
+  },
+  {
+    "id": "ee692038-2b71-428b-ad46-b5a290b80f9c",
+    "video_id": "c44dbbc3b134d399d65858c739db760ce2affb6a",
+    "time_ms": 30000,
+    "title": "Início da instalação e verificação da integridade do DVD de instalação",
+    "group_name": "2026-02-20T14:20:10.256Z",
+    "keywords": "2026-02-20T14:20:10.256Z"
+  },
+  {
+    "id": "610df66a-81e4-4a98-a6c4-3fc4fca13dee",
+    "video_id": "770f288c2ef7ff56412e65f73c884315ffef0de4",
+    "time_ms": 1817000,
+    "title": "Alinhamento final sobre disponibilização de links e gravações de reuniões anteriores.",
+    "group_name": "2026-02-20T14:18:10.850Z",
+    "keywords": "2026-02-20T14:18:10.850Z"
+  },
+  {
+    "id": "446efd13-dc76-4dcd-be0d-4d66f852235e",
+    "video_id": "770f288c2ef7ff56412e65f73c884315ffef0de4",
+    "time_ms": 1724000,
+    "title": "Prazos de instalação, status de assinatura de documentos jurídicos e agendamento da TI.",
+    "group_name": "2026-02-20T14:18:10.845Z",
+    "keywords": "2026-02-20T14:18:10.845Z"
+  },
+  {
+    "id": "251ae493-a261-42cb-9d7f-dd189d0199ce",
+    "video_id": "770f288c2ef7ff56412e65f73c884315ffef0de4",
+    "time_ms": 1622000,
+    "title": "Acordo para envio de arquivos de teste (Tiff, PDF e PPF) para validação no sistema PCC.",
+    "group_name": "2026-02-20T14:18:10.842Z",
+    "keywords": "2026-02-20T14:18:10.842Z"
+  },
+  {
+    "id": "41eaa678-b4c8-4f1d-a153-729462189a49",
+    "video_id": "770f288c2ef7ff56412e65f73c884315ffef0de4",
+    "time_ms": 1440000,
+    "title": "Problemas potenciais com cabeçalhos de arquivos e tags em TIFFs de terceiros.",
+    "group_name": "2026-02-20T14:18:10.839Z",
+    "keywords": "2026-02-20T14:18:10.839Z"
+  },
+  {
+    "id": "912b1cc0-3342-440f-85f0-a4bfcb733a20",
+    "video_id": "770f288c2ef7ff56412e65f73c884315ffef0de4",
+    "time_ms": 1328000,
+    "title": "Infraestrutura: Riscos de incompatibilidade do protocolo SMB entre Windows 2003 e versões 2022/2025.",
+    "group_name": "2026-02-20T14:18:10.831Z",
+    "keywords": "2026-02-20T14:18:10.831Z"
+  },
+  {
+    "id": "0722a711-b3ab-4d57-8960-68946c99a316",
+    "video_id": "770f288c2ef7ff56412e65f73c884315ffef0de4",
+    "time_ms": 1152000,
+    "title": "Análise de tamanho de arquivos e resoluções necessárias para pré-ajuste de tinteiro.",
+    "group_name": "2026-02-20T14:18:10.826Z",
+    "keywords": "2026-02-20T14:18:10.826Z"
+  },
+  {
+    "id": "d83a87e1-363f-4ace-9763-dace44ed8c61",
+    "video_id": "770f288c2ef7ff56412e65f73c884315ffef0de4",
+    "time_ms": 997000,
+    "title": "Configuração planejada do Apogee para mimetizar a saída rasterizada do Harlequin.",
+    "group_name": "2026-02-20T14:18:10.822Z",
+    "keywords": "2026-02-20T14:18:10.822Z"
+  },
+  {
+    "id": "cb865acd-cf34-42e4-8421-36736c024595",
+    "video_id": "770f288c2ef7ff56412e65f73c884315ffef0de4",
+    "time_ms": 908000,
+    "title": "Alternativa de fluxo: uso de Tiff composto de 8 bits (Composite Pixel) em vez de PPF.",
+    "group_name": "2026-02-20T14:18:10.817Z",
+    "keywords": "2026-02-20T14:18:10.817Z"
+  },
+  {
+    "id": "2d4788e6-3aa5-4d2d-b39f-b30aa94f53f9",
+    "video_id": "770f288c2ef7ff56412e65f73c884315ffef0de4",
+    "time_ms": 787000,
+    "title": "Identificação técnica dos controladores de entrada (Input Controllers) e Page Setups ativos.",
+    "group_name": "2026-02-20T14:18:10.808Z",
+    "keywords": "2026-02-20T14:18:10.808Z"
+  },
+  {
+    "id": "6af1c211-f777-49a0-82f2-bdfb6201d14b",
+    "video_id": "9c72b4c9ef8668ec818c458a0488f45ff705fab3",
+    "time_ms": 1890000,
+    "title": "Definição de liniatura de retícula (175 linhas) e ponto elíptico",
+    "group_name": "2026-02-20T14:24:51.804Z",
+    "keywords": "2026-02-20T14:24:51.804Z"
+  },
+  {
+    "id": "5d5a7cff-ffc9-4850-a819-1244210a75fb",
+    "video_id": "9c72b4c9ef8668ec818c458a0488f45ff705fab3",
+    "time_ms": 1623000,
+    "title": "Gestão de Output Intent e preservação técnica do canal preto (K)",
+    "group_name": "2026-02-20T14:24:51.801Z",
+    "keywords": "2026�U�\u001f\nU]\u0003�%==\u0000\u00005ca445"
+  },
+  {
+    "id": "5ca44505-3476-4418-b41d-11202e8cdaed",
+    "video_id": "06df3d5483769de79b5261acdc38f1588c4f7df1",
+    "time_ms": 842000,
+    "title": "Parâmetros de Run List: centralização automática de páginas na montagem",
+    "group_name": "2026-02-20T14:25:44.850Z",
+    "keywords": "2026-02-20T14:25:44.850Z"
+  },
+  {
+    "id": "7fadffba-a8e9-4b25-bf89-a000b85dde52",
+    "video_id": "06df3d5483769de79b5261acdc38f1588c4f7df1",
+    "time_ms": 760000,
+    "title": "Gestão de perfis ICC e calibração de bibliotecas Pantone",
+    "group_name": "2026-02-20T14:25:44.847Z",
+    "keywords": "2026-02-20T14:25:44.847Z"
+  },
+  {
+    "id": "18c2c2c9-9c56-460b-a36e-4747a418a837",
+    "video_id": "06df3d5483769de79b5261acdc38f1588c4f7df1",
+    "time_ms": 693000,
+    "title": "Configuração do nó Normalize (equivalente ao Acrobat Distiller)",
+    "group_name": "2026-02-20T14:25:44.844Z",
+    "keywords": "2026-02-20T14:25:44.844Z"
+  },
+  {
+    "id": "77cd9008-2091-47c3-acba-08908f230bd6",
+    "video_id": "06df3d5483769de79b5261acdc38f1588c4f7df1",
+    "time_ms": 648000,
+    "title": "Ordem de pastas de trabalhos e utilização de variáveis (OS/Cliente)",
+    "group_name": "2026-02-20T14:25:44.841Z",
+    "keywords": "2026-02-20T14:25:44.841Z"
+  },
+  {
+    "id": "afdf906c-8132-4e07-988b-299c05f4f8d5",
+    "video_id": "06df3d5483769de79b5261acdc38f1588c4f7df1",
+    "time_ms": 384000,
+    "title": "Criação de tíquetes padrão (Ticket Templates) e alimentação do sistema",
+    "group_name": "2026-02-20T14:25:44.838Z",
+    "keywords": "2026-02-20T14:25:44.838Z"
+  },
+  {
+    "id": "a4ec7b55-ce31-46d9-b06e-a222d23cea16",
+    "video_id": "4fae2c496eb75dcec6c1ee1b84bc6b37b892246c",
+    "time_ms": 184000,
+    "title": "Discussão sobre gestão de acessos e regras de domínio da rede",
+    "group_name": "2026-02-20T14:25:44.835Z",
+    "keywords": "2026-02-20T14:25:44.835Z"
+  },
+  {
+    "id": "58c645da-8e1b-46ff-99c8-b9a59eb81b31",
+    "video_id": "4fae2c496eb75dcec6c1ee1b84bc6b37b892246c",
+    "time_ms": 163000,
+    "title": "Arquitetura Cliente-Servidor e login via Apogee Client",
+    "group_name": "2026-02-20T14:25:44.831Z",
+    "keywords": "2026-02-20T14:25:44.831Z"
+  },
+  {
+    "id": "5aba94d7-8866-465d-89b4-d1c4ee8df9c1",
+    "video_id": "4fae2c496eb75dcec6c1ee1b84bc6b37b892246c",
+    "time_ms": 257000,
+    "title": "Interface principal e configuração de idioma para português",
+    "group_name": "2026-02-20T14:25:44.828Z",
+    "keywords": "2026-02-20T14:25:44.828Z"
+  },
+  {
+    "id": "b54c73a4-2904-46d7-9719-d9685e6b24d0",
+    "video_id": "4fae2c496eb75dcec6c1ee1b84bc6b37b892246c",
+    "time_ms": 0,
+    "title": "Introdução à parametrização do Apogee e conceito de tíquete de produção",
+    "group_name": "2026-02-20T14:25:44.822Z",
+    "keywords": "2026-02-20T14:25:44.822Z"
+  },
+  {
+    "id": "449e6992-501c-40ca-8ea5-a128a12d8242",
+    "video_id": "9c72b4c9ef8668ec818c458a0488f45ff705fab3",
+    "time_ms": 5433000,
+    "title": "Conceitos de Produto: materiais encadernados vs. desencadernados (Flatwork)",
+    "group_name": "2026-02-20T14:24:51.834Z",
+    "keywords": "2026-02-20T14:24:51.834Z"
+  },
+  {
+    "id": "2e7e7b50-d1a1-4d49-87e2-0724b0199ace",
+    "video_id": "9c72b4c9ef8668ec818c458a0488f45ff705fab3",
+    "time_ms": 5138000,
+    "title": "Personalização da nomenclatura dos ficheiros TIF de saída",
+    "group_name": "2026-02-20T14:24:51.832Z",
+    "keywords": "2026-02-20T14:24:51.832Z"
+  },
+  {
+    "id": "6a1fdd79-49dd-47de-b3f4-8893e1af8340",
+    "video_id": "9c72b4c9ef8668ec818c458a0488f45ff705fab3",
+    "time_ms": 4493000,
+    "title": "Dimensionamento de saída: compensação técnica de centésimos de milímetro",
+    "group_name": "2026-02-20T14:24:51.830Z",
+    "keywords": "2026-02-20T14:24:51.830Z"
+  },
+  {
+    "id": "670bfe75-ad28-4911-8466-83d4467ce1a5",
+    "video_id": "c44dbbc3b134d399d65858c739db760ce2affb6a",
+    "time_ms": 8632000,
+    "title": "Encerramento da sessão e formalização de pendências com a equipa de TI",
+    "group_name": "2026-02-20T14:20:10.296Z",
+    "keywords": "2026-02-20T14:20:10.296Z"
+  },
+  {
+    "id": "e2a7038c-b42d-452f-a949-84dcfcbb1b1d",
+    "video_id": "c44dbbc3b134d399d65858c739db760ce2affb6a",
+    "time_ms": 8130000,
+    "title": "Diagnóstico de falha de comunicação e identificação de bloqueio por firewall",
+    "group_name": "2026-02-20T14:20:10.293Z",
+    "keywords": "2026-02-20T14:20:10.293Z"
+  },
+  {
+    "id": "8252803b-25a6-484a-8d74-20397c19affc",
+    "video_id": "c44dbbc3b134d399d65858c739db760ce2affb6a",
+    "time_ms": 7725000,
+    "title": "Testes de conectividade remota utilizando o Apogee Client",
+    "group_name": "2026-02-20T14:20:10.289Z",
+    "keywords": "2026-02-20T14:20:10.289Z"
+  },
+  {
+    "id": "ed60409a-98bb-48cf-aa46-407e396cef5c",
+    "video_id": "c44dbbc3b134d399d65858c739db760ce2affb6a",
+    "time_ms": 6330000,
+    "title": "Verificação do estado dos serviços e logs após o arranque do sistema",
+    "group_name": "2026-02-20T14:20:10.287Z",
+    "keywords": "2026-02-20T14:20:10.287Z"
+  },
+  {
+    "id": "5727493a-eb72-41d3-bfb0-227c0b18c990",
+    "video_id": "ae4e10602fe5224541abc56201be49e22210593e",
+    "time_ms": 5000,
+    "title": "Teste Auditoria",
+    "group_name": "2026-02-25T18:41:00.262Z",
+    "keywords": "2026-02-25T18:41:00.262Z"
+  },
+  {
+    "id": "ac3a01e6-f400-4164-bee6-b9e6b9762c36",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 9801000,
+    "title": "Arquivamento de JOB",
+    "group_name": "2026-02-20T17:47:14.539Z",
+    "keywords": "2026-02-20T17:47:14.539Z"
+  },
+  {
+    "id": "6f372c8c-8ed7-46e7-a5c2-3f1fbb4a4585",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 9532000,
+    "title": "Fluxo de trabalho Apogee vs Workflow",
+    "group_name": "2026-02-20T16:20:42.750Z",
+    "keywords": "2026-02-20T16:26:01.254Z"
+  },
+  {
+    "id": "44843916-937d-479c-ba53-23536f96b978",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 9264000,
+    "title": "Saída de arquivos",
+    "group_name": "2026-02-20T16:17:22.324Z",
+    "keywords": "2026-02-20T16:19:08.889Z"
+  },
+  {
+    "id": "e7a8e539-9308-4d1b-9148-b5f67219d220",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 9102000,
+    "title": "Reprocessamento de JOBs - Receita de bolo",
+    "group_name": "2026-02-20T16:14:20.662Z",
+    "keywords": "2026-02-20T16:16:23.527Z"
+  },
+  {
+    "id": "69407d5d-0d86-4aee-a203-a4bf3c8ac8f1",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 9024000,
+    "title": "PDF Render - etapas da renderização",
+    "group_name": "2026-02-20T16:12:27.260Z",
+    "keywords": "2026-02-20T16:12:27.260Z"
+  },
+  {
+    "id": "a9971297-5b80-4ef5-84f6-53fa8edf1fec",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 8516000,
+    "title": "PDF Render - revisão",
+    "group_name": "2026-02-20T16:07:05.696Z",
+    "keywords": "2026-02-20T16:08:16.963Z"
+  },
+  {
+    "id": "24452409-dede-4711-a491-5d03881bdffb",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 8569000,
+    "title": "PDF Render - Reticulas",
+    "group_name": "2026-02-20T16:08:09.031Z",
+    "keywords": "2026-02-20T16:08:09.031Z"
+  },
+  {
+    "id": "a519894c-c0e2-492e-be66-8d5c0ed4f384",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 9570000,
+    "title": "Run list",
+    "group_name": "2026-02-20T16:21:18.996Z",
+    "keywords": "2026-02-20T16:21:18.996Z"
+  },
+  {
+    "id": "2abd5604-b8e7-4d1a-b7c4-56ac96992c0c",
+    "video_id": "660406e34a78b29ad78179537367d22219851773",
+    "time_ms": 9927000,
+    "title": "tt",
+    "group_name": "2026-02-20T16:29:40.310Z",
+    "keywords": "2026-02-20T16:29:40.310Z"
+  },
+  {
+    "id": "84c1487d-c717-43e6-858a-2aa552930b84",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 8240000,
+    "title": "PDF Render - output intent",
+    "group_name": "2026-02-20T16:02:19.108Z",
+    "keywords": "2026-02-20T16:02:19.108Z"
+  },
+  {
+    "id": "77a2f12a-464b-4177-8c70-7988d4e0d9fd",
+    "video_id": "660406e34a78b29ad78179537367d22219851773",
+    "time_ms": 8219000,
+    "title": "ttt",
+    "group_name": "2026-02-20T16:01:30.184Z",
+    "keywords": "2026-02-20T16:01:30.184Z"
+  },
+  {
+    "id": "331ef1c9-dad0-4d15-a905-646bb0bfcdb7",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 8068000,
+    "title": "PDF Render - output intent",
+    "group_name": "2026-02-20T16:00:13.019Z",
+    "keywords": "2026-02-20T16:00:13.019Z"
+  },
+  {
+    "id": "efb46a11-fceb-417b-99a5-51be1840a853",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 7826000,
+    "title": "PDF Render - gerenciamento de fontes",
+    "group_name": "2026-02-20T15:57:19.626Z",
+    "keywords": "2026-02-20T15:58:31.676Z"
+  },
+  {
+    "id": "fa1fd6e2-b43f-4fa4-9c50-287058bac36e",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 7793000,
+    "title": "PDF Render - Gerenciamento de cor",
+    "group_name": "2026-02-20T15:56:12.411Z",
+    "keywords": "2026-02-20T15:56:23.367Z"
+  },
+  {
+    "id": "7f79770f-8812-4eed-a8d9-e6546cded5e6",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 7378000,
+    "title": "PDF Render - conversão de spot pra CMYK",
+    "group_name": "2026-02-20T15:51:39.328Z",
+    "keywords": "2026-02-20T15:51:53.631Z"
+  },
+  {
+    "id": "7a038b33-c093-44e6-b200-805a4cfa1f6a",
+    "video_id": "d84c117fdf22d613e1505107c90fd6674403ef10",
+    "time_ms": 30000,
+    "title": "Configuração de Keywords (Palavras-chave) para automação de parâmetros de pinça",
+    "group_name": "2026-02-20T14:29:50.348Z",
+    "keywords": "2026-02-20T14:29:50.348Z"
+  },
+  {
+    "id": "08c94424-5c78-4565-b3e1-7ecea4868926",
+    "video_id": "d84c117fdf22d613e1505107c90fd6674403ef10",
+    "time_ms": 93000,
+    "title": "Exemplos de Keywords baseadas em formatos de chapa (Komori 760, 7.4)",
+    "group_name": "2026-02-20T14:29:50.345Z",
+    "keywords": "2026-02-20T14:29:50.345Z"
+  },
+  {
+    "id": "f4457f33-1355-479c-b7f1-5ffe00f48873",
+    "video_id": "d84c117fdf22d613e1505107c90fd6674403ef10",
+    "time_ms": 234000,
+    "title": "Início do processo de renderização e explicação sobre marcas \"Cooly App\"",
+    "group_name": "2026-02-20T14:29:50.330Z",
+    "keywords": "2026-02-20T14:29:50.330Z"
+  },
+  {
+    "id": "f6891200-2220-448b-9413-5df684486471",
+    "video_id": "4fae2c496eb75dcec6c1ee1b84bc6b37b892246c",
+    "time_ms": 5433000,
+    "title": "Conceitos de Produto: materiais encadernados vs. desencadernados (Flatwork)",
+    "group_name": "2026-02-20T14:25:44.904Z",
+    "keywords": "2026-02-20T14:25:44.904Z"
+  },
+  {
+    "id": "99e5a677-3cb8-441a-a326-d32473d9cab5",
+    "video_id": "4fae2c496eb75dcec6c1ee1b84bc6b37b892246c",
+    "time_ms": 5138000,
+    "title": "Personalização da nomenclatura dos ficheiros TIF de saída",
+    "group_name": "2026-02-20T14:25:44.900Z",
+    "keywords": "2026-02-20T14:25:44.900Z"
+  },
+  {
+    "id": "9c49524c-bdd9-41a6-b521-3074830bb4eb",
+    "video_id": "4fae2c496eb75dcec6c1ee1b84bc6b37b892246c",
+    "time_ms": 4493000,
+    "title": "Dimensionamento de saída: compensação técnica de centésimos de milímetro",
+    "group_name": "2026-02-20T14:25:44.895Z",
+    "keywords": "2026-02-20T14:25:44.895Z"
+  },
+  {
+    "id": "32d6570d-16d2-49a6-83a4-4b0ed002dc49",
+    "video_id": "4fae2c496eb75dcec6c1ee1b84bc6b37b892246c",
+    "time_ms": 4062000,
+    "title": "Gestão de bandejas de CTP e definição de formatos físicos de chapa",
+    "group_name": "2026-02-20T14:25:44.892Z",
+    "keywords": "2026-02-20T14:25:44.892Z"
+  },
+  {
+    "id": "52d31521-ac7c-43ee-82e4-3031e8541a5f",
+    "video_id": "4fae2c496eb75dcec6c1ee1b84bc6b37b892246c",
+    "time_ms": 3790000,
+    "title": "Configuração da pasta raiz para ficheiros CIP (Generic Press Root)",
+    "group_name": "2026-02-20T14:25:44.889Z",
+    "keywords": "2026-02-20T14:25:44.889Z"
+  },
+  {
+    "id": "582ab4a2-2692-4d8e-a965-5b252c00decb",
+    "video_id": "4fae2c496eb75dcec6c1ee1b84bc6b37b892246c",
+    "time_ms": 2444000,
+    "title": "Desafio de infraestrutura: mapeamento UNC e caminhos de rede entre servidores",
+    "group_name": "2026-02-20T14:25:44.885Z",
+    "keywords": "2026-02-20T14:25:44.885Z"
+  },
+  {
+    "id": "ccc607fe-0ad3-4c16-b6e2-880407e737db",
+    "video_id": "4fae2c496eb75dcec6c1ee1b84bc6b37b892246c",
+    "time_ms": 2345000,
+    "title": "Integração com o software PCC para geração de dados CIP3 (PPF)",
+    "group_name": "2026-02-20T14:25:44.883Z",
+    "keywords": "2026-02-20T14:25:44.883Z"
+  },
+  {
+    "id": "fb058fc5-eb02-474b-a642-1e651d8f2645",
+    "video_id": "4fae2c496eb75dcec6c1ee1b84bc6b37b892246c",
+    "time_ms": 2217000,
+    "title": "Definição de pinças de papel e puxadas para cada equipamento",
+    "group_name": "2026-02-20T14:25:44.881Z",
+    "keywords": "2026-02-20T14:25:44.881Z"
+  },
+  {
+    "id": "ff95f11c-cff2-48ec-93d6-5e001da89b45",
+    "video_id": "4fae2c496eb75dcec6c1ee1b84bc6b37b892246c",
+    "time_ms": 2154000,
+    "title": "Configuração de impressoras offset: Komori, PM52 e SM74",
+    "group_name": "2026-02-20T14:25:44.878Z",
+    "keywords": "2026-02-20T14:25:44.878Z"
+  },
+  {
+    "id": "6efad2db-e0bd-408c-b4d6-865d3e4bb2a5",
+    "video_id": "4fae2c496eb75dcec6c1ee1b84bc6b37b892246c",
+    "time_ms": 1974000,
+    "title": "Discussão sobre retículas Sublima (híbridas) e estocásticas",
+    "group_name": "2026-02-20T14:25:44.874Z",
+    "keywords": "2026-02-20T14:25:44.874Z"
+  },
+  {
+    "id": "289071a9-c40c-4d14-bfca-bcd99d450b0f",
+    "video_id": "4fae2c496eb75dcec6c1ee1b84bc6b37b892246c",
+    "time_ms": 1890000,
+    "title": "Definição de liniatura de retícula (175 linhas) e ponto elíptico",
+    "group_name": "2026-02-20T14:25:44.872Z",
+    "keywords": "2026-02-20T14:25:44.872Z"
+  },
+  {
+    "id": "c7abdf93-de19-45ac-8771-3fcb50684b51",
+    "video_id": "4fae2c496eb75dcec6c1ee1b84bc6b37b892246c",
+    "time_ms": 1623000,
+    "title": "Gestão de Output Intent e preservação técnica do canal preto (K)",
+    "group_name": "2026-02-20T14:25:44.869Z",
+    "keywords": "2026-02-20T14:25:44.869Z"
+  },
+  {
+    "id": "54c09707-acde-468e-b5e6-a81791b5f345",
+    "video_id": "4fae2c496eb75dcec6c1ee1b84bc6b37b892246c",
+    "time_ms": 1559000,
+    "title": "Opções para converter Pantones em CMYK ou manter a cor especial",
+    "group_name": "2026-02-20T14:25:44.865Z",
+    "keywords": "2026-02-20T14:25:44.865Z"
+  },
+  {
+    "id": "4b9ac148-4851-4606-b2e2-30e8d7d6ef95",
+    "video_id": "4fae2c496eb75dcec6c1ee1b84bc6b37b892246c",
+    "time_ms": 1338000,
+    "title": "Configuração de In-RIP Trapping e regras de notificação de cores especiais",
+    "group_name": "2026-02-20T14:25:44.861Z",
+    "keywords": "2026-02-20T14:25:44.861Z"
+  },
+  {
+    "id": "7231a8b5-2f80-4068-84f4-226059caee2f",
+    "video_id": "4fae2c496eb75dcec6c1ee1b84bc6b37b892246c",
+    "time_ms": 1041000,
+    "title": "Módulo de Renderização (RIP): reticulagem e separação de cores",
+    "group_name": "2026-02-20T14:25:44.858Z",
+    "keywords": "2026-02-20T14:25:44.858Z"
+  },
+  {
+    "id": "fb6070fe-70f6-498c-9c10-275162c1d325",
+    "video_id": "4fae2c496eb75dcec6c1ee1b84bc6b37b892246c",
+    "time_ms": 934000,
+    "title": "Modos de Imposição: Apogee Impose vs. modo Indefinido",
+    "group_name": "2026-02-20T14:25:44.855Z",
+    "keywords": "2026-02-20T14:25:44.855Z"
+  },
+  {
+    "id": "20bbe8c0-b4c0-4963-b9c8-cfbd236f2ba4",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 518000,
+    "title": "Introdução ao módulo de Preflight: perfis de verificação e listas de ações",
+    "group_name": "2026-02-20T14:30:49.196Z",
+    "keywords": "2026-02-20T14:30:49.196Z"
+  },
+  {
+    "id": "64e262c0-22ae-4543-9ca0-a61058b0200a",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 609000,
+    "title": "Normas da indústria: tipos de PDF (X1A, X3, X4, X6) e suporte a transparências",
+    "group_name": "2026-02-20T14:30:49.194Z",
+    "keywords": "2026-02-20T14:30:49.194Z"
+  },
+  {
+    "id": "c5058f58-c4bc-4b47-acb4-9618f80c7e98",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 30000,
+    "title": "Ajustes de posicionamento da montagem e deslocamento de pinça no Inspector",
+    "group_name": "2026-02-20T14:30:49.190Z",
+    "keywords": "2026-02-20T14:30:49.190Z"
+  },
+  {
+    "id": "7dcd366a-32ff-47fd-86c9-f7bce2c4257c",
+    "video_id": "d84c117fdf22d613e1505107c90fd6674403ef10",
+    "time_ms": 2608000,
+    "title": "Comandos de envio e plataforma de comunicação digital (IDC)",
+    "group_name": "2026-02-20T14:29:50.416Z",
+    "keywords": "2026-02-20T14:29:50.416Z"
+  },
+  {
+    "id": "b790e45a-3aba-4735-af33-79bac5d4ee79",
+    "video_id": "d84c117fdf22d613e1505107c90fd6674403ef10",
+    "time_ms": 2570000,
+    "title": "Requisitos de protocolos de rede para digital (HTTP e porta específica 8010)",
+    "group_name": "2026-02-20T14:29:50.412Z",
+    "keywords": "2026-02-20T14:29:50.412Z"
+  },
+  {
+    "id": "3b501d87-c905-42b1-89d6-4ad193d8fb3d",
+    "video_id": "d84c117fdf22d613e1505107c90fd6674403ef10",
+    "time_ms": 2514000,
+    "title": "Testes de conectividade direta com o painel de controlo de impressoras digitais",
+    "group_name": "2026-02-20T14:29:50.409Z",
+    "keywords": "2026-02-20T14:29:50.409Z"
+  },
+  {
+    "id": "761adfa1-b82d-4e36-9c01-d24716b1475f",
+    "video_id": "d84c117fdf22d613e1505107c90fd6674403ef10",
+    "time_ms": 1882000,
+    "title": "Gestão de revisões e versões de ficheiros TIFF gerados na pasta de saída",
+    "group_name": "2026-02-20T14:29:50.406Z",
+    "keywords": "2026-02-20T14:29:50.406Z"
+  },
+  {
+    "id": "457331d6-46fc-4f76-b687-b4f45640e3be",
+    "video_id": "d84c117fdf22d613e1505107c90fd6674403ef10",
+    "time_ms": 1342000,
+    "title": "Diferenciação visual entre os estados de Raster e PDF após o processamento",
+    "group_name": "2026-02-20T14:29:50.401Z",
+    "keywords": "2026-02-20T14:29:50.401Z"
+  },
+  {
+    "id": "503d5614-130a-4020-a08d-70048200b785",
+    "video_id": "d84c117fdf22d613e1505107c90fd6674403ef10",
+    "time_ms": 1406000,
+    "title": "Procedimento para reprocessar lâminas e restaurar o estado de renderização",
+    "group_name": "2026-02-20T14:29:50.383Z",
+    "keywords": "2026-02-20T14:29:50.383Z"
+  },
+  {
+    "id": "cd78017e-6504-4052-aa7b-983becdb4182",
+    "video_id": "d84c117fdf22d613e1505107c90fd6674403ef10",
+    "time_ms": 1145000,
+    "title": "Discussão estratégica sobre conectividade de rede (DFS data) e pastas do sistema PCC",
+    "group_name": "2026-02-20T14:29:50.378Z",
+    "keywords": "2026-02-20T14:29:50.378Z"
+  },
+  {
+    "id": "5ab9e7bc-28a5-46f7-bb88-fe9677ab691d",
+    "video_id": "d84c117fdf22d613e1505107c90fd6674403ef10",
+    "time_ms": 1085000,
+    "title": "Resolução de erros de caminho de saída e ajuste de permissões de gravação",
+    "group_name": "2026-02-20T14:29:50.374Z",
+    "keywords": "2026-02-20T14:29:50.374Z"
+  },
+  {
+    "id": "a5acfde9-cc7a-4b6a-8b2e-8333376fc619",
+    "video_id": "d84c117fdf22d613e1505107c90fd6674403ef10",
+    "time_ms": 914000,
+    "title": "Visualização e libertação manual de separações de cores individuais",
+    "group_name": "2026-02-20T14:29:50.368Z",
+    "keywords": "2026-02-20T14:29:50.368Z"
+  },
+  {
+    "id": "e4da11a6-5abc-4faa-ad10-78e9cb3d1ec6",
+    "video_id": "d84c117fdf22d613e1505107c90fd6674403ef10",
+    "time_ms": 811000,
+    "title": "Configuração de caminhos de rede e criação de pastas de saída (Root) no servidor",
+    "group_name": "2026-02-20T14:29:50.364Z",
+    "keywords": "2026-02-20T14:29:50.364Z"
+  },
+  {
+    "id": "0c3df724-4f1d-48b1-a55c-832e65e89e2d",
+    "video_id": "d84c117fdf22d613e1505107c90fd6674403ef10",
+    "time_ms": 682000,
+    "title": "Utilização da ferramenta Retriever Consistency para atualização em massa de modelos",
+    "group_name": "2026-02-20T14:29:50.363Z",
+    "keywords": "2026-02-20T14:29:50.363Z"
+  },
+  {
+    "id": "36fecb2e-f619-4a0e-bd43-98c5488a1d19",
+    "video_id": "d84c117fdf22d613e1505107c90fd6674403ef10",
+    "time_ms": 582000,
+    "title": "Ajuste de parâmetros globais de saída na Visão do Sistema (TIFF Quick Setter)",
+    "group_name": "2026-02-20T14:29:50.360Z",
+    "keywords": "2026-02-20T14:29:50.360Z"
+  },
+  {
+    "id": "d115a696-0c83-4456-acfe-8f3ef85679d3",
+    "video_id": "d84c117fdf22d613e1505107c90fd6674403ef10",
+    "time_ms": 307000,
+    "title": "Visualização técnica do Raster e uso da régua para medição de pinça",
+    "group_name": "2026-02-20T14:29:50.357Z",
+    "keywords": "2026-02-20T14:29:50.357Z"
+  },
+  {
+    "id": "fe905b59-6ac9-4e44-a01d-b5a4db86678a",
+    "video_id": "d84c117fdf22d613e1505107c90fd6674403ef10",
+    "time_ms": 215000,
+    "title": "Submissão de trabalhos via ícone do \"foguetinho\" e estado de salvamento",
+    "group_name": "2026-02-20T14:29:50.354Z",
+    "keywords": "2026-02-20T14:29:50.354Z"
+  },
+  {
+    "id": "becc5df1-bd13-428e-82ed-e6f9fd7ed5e5",
+    "video_id": "d84c117fdf22d613e1505107c90fd6674403ef10",
+    "time_ms": 384000,
+    "title": "Edição manual de parâmetros de imagem e deslocamento no plano",
+    "group_name": "2026-02-20T14:29:50.350Z",
+    "keywords": "2026-02-20T14:29:50.350Z"
+  },
+  {
+    "id": "7e5904ed-227c-44f4-9562-4605dfc08252",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 7622000,
+    "title": "Gestão de encartes e marcadores de página no fluxo editorial",
+    "group_name": "2026-02-20T14:30:49.263Z",
+    "keywords": "2026-02-20T14:30:49.263Z"
+  },
+  {
+    "id": "8f3071da-de4c-4f50-b5db-12a2c5631d46",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 7100000,
+    "title": "Multi-produtos: montagem de capas de diferentes materiais na mesma chapa",
+    "group_name": "2026-02-20T14:30:49.260Z",
+    "keywords": "2026-02-20T14:30:49.260Z"
+  },
+  {
+    "id": "05a95063-6d80-4587-a9b8-15b31a7d4dd8",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 6754000,
+    "title": "Recurso para adaptar o tamanho da página da imposição ao PDF original do cliente",
+    "group_name": "2026-02-20T14:30:49.258Z",
+    "keywords": "2026-02-20T14:30:49.258Z"
+  },
+  {
+    "id": "ca072ad6-7203-46a0-95c7-a193b0021b6c",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 6576000,
+    "title": "Montagem de capas com abas/orelhas e ajuste dinâmico de paginação",
+    "group_name": "2026-02-20T14:30:49.254Z",
+    "keywords": "2026-02-20T14:30:49.254Z"
+  },
+  {
+    "id": "893c053f-b5ae-430b-91b2-50a08d06281b",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 6375000,
+    "title": "Configuração de largura de lombada (manual vs. automática) e páginas casadas",
+    "group_name": "2026-02-20T14:30:49.251Z",
+    "keywords": "2026-02-20T14:30:49.251Z"
+  },
+  {
+    "id": "b97e039b-0f2f-4da0-af6b-f957a0ecda9e",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 6303000,
+    "title": "Editorial Avançado: inclusão de capas em produtos encadernados",
+    "group_name": "2026-02-20T14:30:49.248Z",
+    "keywords": "2026-02-20T14:30:49.248Z"
+  },
+  {
+    "id": "9046e44e-874d-4a72-843f-b6e66b5bc3dd",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 5994000,
+    "title": "Ajustes individuais de retícula, trapping e conversão de cores por dispositivo",
+    "group_name": "2026-02-20T14:30:49.246Z",
+    "keywords": "2026-02-20T14:30:49.246Z"
+  },
+  {
+    "id": "401f8f69-6aa4-41af-9b40-0a323cf2a681",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 5713000,
+    "title": "Fluxo Misto: gestão de cadernos para diferentes máquinas no mesmo tíquete",
+    "group_name": "2026-02-20T14:30:49.243Z",
+    "keywords": "2026-02-20T14:30:49.243Z"
+  },
+  {
+    "id": "51b0fd26-e666-4fa9-b2cd-016944697192",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 4623000,
+    "title": "Ferramenta Resolve Spreads: divisão automática de páginas duplas em individuais",
+    "group_name": "2026-02-20T14:30:49.240Z",
+    "keywords": "2026-02-20T14:30:49.240Z"
+  },
+  {
+    "id": "b6469faf-56d5-4a48-811a-35a238116657",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 4864000,
+    "title": "Impacto do Output Intent (Fogra 39) na fidelidade de visualização de cores",
+    "group_name": "2026-02-20T14:30:49.237Z",
+    "keywords": "2026-02-20T14:30:49.237Z"
+  },
+  {
+    "id": "20e25e54-d895-4e76-ac7a-2f69e602e648",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 2698000,
+    "title": "Análise prática de relatórios de Preflight e diagnóstico de erros de sistema",
+    "group_name": "2026-02-20T14:30:49.234Z",
+    "keywords": "2026-02-20T14:30:49.234Z"
+  },
+  {
+    "id": "8c9de1b8-0061-4e30-a31f-1d6c4af9aeb9",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 3727000,
+    "title": "Configuração de fluxos de exportação automática para pastas específicas (Export Root)",
+    "group_name": "2026-02-20T14:30:49.231Z",
+    "keywords": "2026-02-20T14:30:49.231Z"
+  },
+  {
+    "id": "24ada2fa-37fa-4036-a619-0babf219a03d",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 1861000,
+    "title": "Verificação técnica de sangria, resoluções de imagem e compactação JPEG",
+    "group_name": "2026-02-20T14:30:49.229Z",
+    "keywords": "2026-02-20T14:30:49.229Z"
+  },
+  {
+    "id": "ff4ec05a-b568-4317-92bb-d4e8910b1cf7",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 3408000,
+    "title": "Uso da ferramenta Bleed Creator para criar sangrias artificiais por espelhamento",
+    "group_name": "2026-02-20T14:30:49.226Z",
+    "keywords": "2026-02-20T14:30:49.226Z"
+  },
+  {
+    "id": "5cf6b9e8-067e-421c-abc8-c59a16f47bb6",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 2361000,
+    "title": "Conceito de fluxo de Export: exportação de PDFs tratados antes da gravação",
+    "group_name": "2026-02-20T14:30:49.223Z",
+    "keywords": "2026-02-20T14:30:49.223Z"
+  },
+  {
+    "id": "3d6986d5-8658-436b-a4b6-03b25cfbe76e",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 1331000,
+    "title": "Configuração de parâmetros de Preflight: definição de erros fatais vs. avisos",
+    "group_name": "2026-02-20T14:30:49.214Z",
+    "keywords": "2026-02-20T14:30:49.214Z"
+  },
+  {
+    "id": "492efcc1-8512-4150-90ed-f1051ce663bf",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 932000,
+    "title": "Ações de correção automática: remoção de perfis ICC e achatamento de transparências",
+    "group_name": "2026-02-20T14:30:49.201Z",
+    "keywords": "2026-02-20T14:30:49.201Z"
+  },
+  {
+    "id": "08d39680-0956-4c2e-8558-17c20b5a0848",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 305000,
+    "title": "Criação de padrões de deslocamento de pinça para automação via Autoimpose",
+    "group_name": "2026-02-20T14:30:49.198Z",
+    "keywords": "2026-02-20T14:30:49.198Z"
+  },
+  {
+    "id": "2f504e05-12a8-4f0b-8c54-d67794d2b24e",
+    "video_id": "2babf0647a04bb345d4a236e9c08da9510feadb8",
+    "time_ms": 11577000,
+    "title": "Procedimento para transferência de pedidos concluídos para o Archive Vault",
+    "group_name": "2026-02-20T14:32:06.282Z",
+    "keywords": "2026-02-20T14:32:06.282Z"
+  },
+  {
+    "id": "adc34b3f-cd66-4641-9296-aa76b5303ee8",
+    "video_id": "2babf0647a04bb345d4a236e9c08da9510feadb8",
+    "time_ms": 12216000,
+    "title": "Organização histórica por anos (2024 e 2025) e regras de nomenclatura de OS",
+    "group_name": "2026-02-20T14:32:06.279Z",
+    "keywords": "2026-02-20T14:32:06.279Z"
+  },
+  {
+    "id": "48d6bdfe-3dd6-4bb9-a4a1-964ca3da6f41",
+    "video_id": "2babf0647a04bb345d4a236e9c08da9510feadb8",
+    "time_ms": 10259000,
+    "title": "Diferença operacional entre a lista de Jobs ativos e o armazenamento em Arquivo",
+    "group_name": "2026-02-20T14:32:06.276Z",
+    "keywords": "2026-02-20T14:32:06.276Z"
+  },
+  {
+    "id": "a06e553e-d79e-4c5d-ad26-ce113f6872fb",
+    "video_id": "2babf0647a04bb345d4a236e9c08da9510feadb8",
+    "time_ms": 10719000,
+    "title": "Definição de chaves de identificação e metadados para processamento de PDFs",
+    "group_name": "2026-02-20T14:32:06.273Z",
+    "keywords": "2026-02-20T14:32:06.273Z"
+  },
+  {
+    "id": "98187abb-6022-4866-8518-0799b9d145d3",
+    "video_id": "2babf0647a04bb345d4a236e9c08da9510feadb8",
+    "time_ms": 10217000,
+    "title": "Introdução ao módulo Archive: gestão de ficheiros de trabalhos \"mortos\"",
+    "group_name": "2026-02-20T14:32:06.270Z",
+    "keywords": "2026-02-20T14:32:06.270Z"
+  },
+  {
+    "id": "a34d9ac0-cfd1-423c-9d56-ada024d38ec8",
+    "video_id": "2babf0647a04bb345d4a236e9c08da9510feadb8",
+    "time_ms": 8481000,
+    "title": "Suporte e configuração para fluxos de impressão via drivers GDI",
+    "group_name": "2026-02-20T14:32:06.264Z",
+    "keywords": "2026-02-20T14:32:06.264Z"
+  },
+  {
+    "id": "609caa92-1754-4a1b-8564-eb5edec0d2ec",
+    "video_id": "2babf0647a04bb345d4a236e9c08da9510feadb8",
+    "time_ms": 2772000,
+    "title": "Manutenção do Banco de Dados (PostgreSQL) e rotinas de backup diário",
+    "group_name": "2026-02-20T14:32:06.260Z",
+    "keywords": "2026-02-20T14:32:06.260Z"
+  },
+  {
+    "id": "6c94895d-8111-4c89-9420-52f3c42cda45",
+    "video_id": "2babf0647a04bb345d4a236e9c08da9510feadb8",
+    "time_ms": 2764000,
+    "title": "Estratégias de segurança: os três métodos de backup integral do sistema",
+    "group_name": "2026-02-20T14:32:06.258Z",
+    "keywords": "2026-02-20T14:32:06.258Z"
+  },
+  {
+    "id": "35c99a57-59c7-4221-adf8-f0a257bce888",
+    "video_id": "2babf0647a04bb345d4a236e9c08da9510feadb8",
+    "time_ms": 1404000,
+    "title": "Parametrização da pasta raiz de exportação (Export Root) e caminhos de rede",
+    "group_name": "2026-02-20T14:32:06.255Z",
+    "keywords": "2026-02-20T14:32:06.255Z"
+  },
+  {
+    "id": "21884169-e52f-4aac-86db-a27da962d617",
+    "video_id": "2babf0647a04bb345d4a236e9c08da9510feadb8",
+    "time_ms": 704000,
+    "title": "Adição de fluxos digitais e exportação de ficheiros tratados para pastas externas",
+    "group_name": "2026-02-20T14:32:06.253Z",
+    "keywords": "2026-02-20T14:32:06.253Z"
+  },
+  {
+    "id": "ca2baaae-1b38-446a-aa7f-e70ab54c81d1",
+    "video_id": "2babf0647a04bb345d4a236e9c08da9510feadb8",
+    "time_ms": 491000,
+    "title": "Definição de produtos em formato A3 e modo de imposição livrete (Booklet)",
+    "group_name": "2026-02-20T14:32:06.250Z",
+    "keywords": "2026-02-20T14:32:06.250Z"
+  },
+  {
+    "id": "21cfcdfc-0a60-41eb-8a47-b6709798bbf5",
+    "video_id": "2babf0647a04bb345d4a236e9c08da9510feadb8",
+    "time_ms": 189000,
+    "title": "Configuração de rotação de saída (90°, 180°, 270°) e compatibilidade Harlequin",
+    "group_name": "2026-02-20T14:32:06.248Z",
+    "keywords": "2026-02-20T14:32:06.248Z"
+  },
+  {
+    "id": "7270b50c-ebf5-494b-a552-c101f6898136",
+    "video_id": "2babf0647a04bb345d4a236e9c08da9510feadb8",
+    "time_ms": 1487000,
+    "title": "Gestão de tíquetes e organização de fluxos de teste (OS 2027)",
+    "group_name": "2026-02-20T14:32:06.245Z",
+    "keywords": "2026-02-20T14:32:06.245Z"
+  },
+  {
+    "id": "f02e94f1-c698-4df3-969a-541adbd5b92d",
+    "video_id": "2babf0647a04bb345d4a236e9c08da9510feadb8",
+    "time_ms": 69000,
+    "title": "Gestão de ficheiros Tiff e análise técnica de orientação de página",
+    "group_name": "2026-02-20T14:32:06.239Z",
+    "keywords": "2026-02-20T14:32:06.239Z"
+  },
+  {
+    "id": "1c736d76-4539-4d60-9f00-e2c837bd5c5b",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 10311000,
+    "title": "Utilização de variáveis de sistema (OS, Nome do Trabalho, Formato) nas marcas",
+    "group_name": "2026-02-20T14:30:49.274Z",
+    "keywords": "2026-02-20T14:30:49.274Z"
+  },
+  {
+    "id": "346c9249-c4ac-4dd8-ab86-d15fcc5dc408",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 9931000,
+    "title": "Lógica de ancoragem dinâmica de marcas em relação às bordas da chapa ou papel",
+    "group_name": "2026-02-20T14:30:49.272Z",
+    "keywords": "2026-02-20T14:30:49.272Z"
+  },
+  {
+    "id": "76736986-350b-46f0-922f-d7ec29e67ba5",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 9687000,
+    "title": "Personalização de Marcas: importação de logotipos e uso do Gravador de Marcas",
+    "group_name": "2026-02-20T14:30:49.269Z",
+    "keywords": "2026-02-20T14:30:49.269Z"
+  },
+  {
+    "id": "430b8de4-16d2-4b2e-a185-26f733597bab",
+    "video_id": "3e4ae62195bce997a83e95b86d8f3ba28c521c8b",
+    "time_ms": 7912000,
+    "title": "Configuração de múltiplas saídas: CTP e Prova Digital rasterizada (PDF Proofer)",
+    "group_name": "2026-02-20T14:30:49.267Z",
+    "keywords": "2026-02-20T14:30:49.267Z"
+  },
+  {
+    "id": "8bed1949-b34f-4383-bb0d-ce9edb6ee048",
+    "video_id": "f40589d6a4c8bc462bd28843f97f54c6cb01c0e1",
+    "time_ms": 1331000,
+    "title": "Configuração de marcas de página e barras de cores dinâmicas",
+    "group_name": "2026-02-20T14:34:14.844Z",
+    "keywords": "2026-02-20T14:34:14.844Z"
+  },
+  {
+    "id": "546b2c53-6ace-4118-a23d-8a288e651a52",
+    "video_id": "f40589d6a4c8bc462bd28843f97f54c6cb01c0e1",
+    "time_ms": 500000,
+    "title": "Automação de imposição: uso de Auto-Impose para materiais diversos",
+    "group_name": "2026-02-20T14:34:14.841Z",
+    "keywords": "2026-02-20T14:34:14.841Z"
+  },
+  {
+    "id": "d97840c1-ea0b-4379-8fb2-72a84b165fed",
+    "video_id": "f40589d6a4c8bc462bd28843f97f54c6cb01c0e1",
+    "time_ms": 105000,
+    "title": "Configuração de parâmetros de exportação e normalização de ficheiros",
+    "group_name": "2026-02-20T14:34:14.838Z",
+    "keywords": "2026-02-20T14:34:14.838Z"
+  },
+  {
+    "id": "4b98af95-15aa-43a8-8e2e-15298b952cfc",
+    "video_id": "f40589d6a4c8bc462bd28843f97f54c6cb01c0e1",
+    "time_ms": 930000,
+    "title": "Ajustes técnicos de pinça e formato de folha no módulo de imposição",
+    "group_name": "2026-02-20T14:34:14.836Z",
+    "keywords": "2026-02-20T14:34:14.836Z"
+  },
+  {
+    "id": "fffef915-e46d-4b0c-8873-1be6a1da247d",
+    "video_id": "f40589d6a4c8bc462bd28843f97f54c6cb01c0e1",
+    "time_ms": 252000,
+    "title": "Gestão de conjuntos de parâmetros (Parameter Sets) e nomenclatura SFC",
+    "group_name": "2026-02-20T14:34:14.833Z",
+    "keywords": "2026-02-20T14:34:14.833Z"
+  },
+  {
+    "id": "eaa52536-9c40-46b0-ae42-1883ce4fafae",
+    "video_id": "f40589d6a4c8bc462bd28843f97f54c6cb01c0e1",
+    "time_ms": 30000,
+    "title": "Criação de planos de fluxo destinados ao portal de aprovação (PNL)",
+    "group_name": "2026-02-20T14:34:14.829Z",
+    "keywords": "2026-02-20T14:34:14.829Z"
+  },
+  {
+    "id": "0fafacb1-6b73-4aed-bf79-2c263c7c3236",
+    "video_id": "dc77dbd84573afbf9864de6be0a4623841000f99",
+    "time_ms": 1398000,
+    "title": "Estudo de caso: alteração de nomes de máquinas para disparar diferentes regras de cor",
+    "group_name": "2026-02-20T14:33:17.353Z",
+    "keywords": "2026-02-20T14:33:17.353Z"
+  },
+  {
+    "id": "dae0f36d-1eea-4a12-be55-cc0443628bcd",
+    "video_id": "dc77dbd84573afbf9864de6be0a4623841000f99",
+    "time_ms": 1300000,
+    "title": "Diferenciação de fluxos de saída: Grey (Cinza) vs. Composite (Composto)",
+    "group_name": "2026-02-20T14:33:17.348Z",
+    "keywords": "2026-02-20T14:33:17.348Z"
+  },
+  {
+    "id": "066f7f3d-aa78-4f75-8200-c9305c0af9cd",
+    "video_id": "dc77dbd84573afbf9864de6be0a4623841000f99",
+    "time_ms": 1102000,
+    "title": "Lógica de decisão para manutenção ou conversão de cores Pantone no RIP",
+    "group_name": "2026-02-20T14:33:17.344Z",
+    "keywords": "2026-02-20T14:33:17.344Z"
+  },
+  {
+    "id": "48bee369-ec25-446f-be16-e0a7587ecdd0",
+    "video_id": "dc77dbd84573afbf9864de6be0a4623841000f99",
+    "time_ms": 930000,
+    "title": "Configuração avançada de cores: tratamento de Overprint (OP) e Spot colors",
+    "group_name": "2026-02-20T14:33:17.338Z",
+    "keywords": "2026-02-20T14:33:17.338Z"
+  },
+  {
+    "id": "744a988d-7a6d-4d12-8c92-d88c062906c7",
+    "video_id": "dc77dbd84573afbf9864de6be0a4623841000f99",
+    "time_ms": 755000,
+    "title": "Gestão de avisos de sistema e identificação de configurações pendentes",
+    "group_name": "2026-02-20T14:33:17.335Z",
+    "keywords": "2026-02-20T14:33:17.335Z"
+  },
+  {
+    "id": "6bceaf5b-51a0-44e4-a999-c0827e484c3d",
+    "video_id": "dc77dbd84573afbf9864de6be0a4623841000f99",
+    "time_ms": 494000,
+    "title": "Automação da seleção de máquina utilizando palavras-chave identificadoras",
+    "group_name": "2026-02-20T14:33:17.332Z",
+    "keywords": "2026-02-20T14:33:17.332Z"
+  },
+  {
+    "id": "caeae337-e9be-4dce-8f36-6cb6fcc5f1fb",
+    "video_id": "dc77dbd84573afbf9864de6be0a4623841000f99",
+    "time_ms": 601000,
+    "title": "Organização e seleção de Parameter Sets (SFC) no fluxo de trabalho",
+    "group_name": "2026-02-20T14:33:17.330Z",
+    "keywords": "2026-02-20T14:33:17.330Z"
+  },
+  {
+    "id": "8ca029e8-0485-4eff-83c9-3f6fc6d95309",
+    "video_id": "dc77dbd84573afbf9864de6be0a4623841000f99",
+    "time_ms": 285000,
+    "title": "O papel das Keywords na ligação entre máquinas e conjuntos de parâmetros",
+    "group_name": "2026-02-20T14:33:17.327Z",
+    "keywords": "2026-02-20T14:33:17.327Z"
+  },
+  {
+    "id": "c6e5d511-8fbc-450a-b638-a031b32098ab",
+    "video_id": "dc77dbd84573afbf9864de6be0a4623841000f99",
+    "time_ms": 90000,
+    "title": "Resolução de erros de parâmetros desativados e seleção manual de opções de entrada",
+    "group_name": "2026-02-20T14:33:17.324Z",
+    "keywords": "2026-02-20T14:33:17.324Z"
+  },
+  {
+    "id": "a6ada981-48be-4c7c-a5da-e37472518c0f",
+    "video_id": "dc77dbd84573afbf9864de6be0a4623841000f99",
+    "time_ms": 30000,
+    "title": "Configuração de parâmetros para comunicação bidirecional com front-ends digitais",
+    "group_name": "2026-02-20T14:33:17.320Z",
+    "keywords": "2026-02-20T14:33:17.320Z"
+  },
+  {
+    "id": "9d5f266c-6cc6-41e7-baba-497f3712169e",
+    "video_id": "2babf0647a04bb345d4a236e9c08da9510feadb8",
+    "time_ms": 14356000,
+    "title": "Configuração da estrutura de subpastas no Export Root para produção Digital",
+    "group_name": "2026-02-20T14:32:06.288Z",
+    "keywords": "2026-02-20T14:32:06.288Z"
+  },
+  {
+    "id": "ab30445b-c5b8-48b3-8484-cbfe94986bae",
+    "video_id": "2babf0647a04bb345d4a236e9c08da9510feadb8",
+    "time_ms": 12941000,
+    "title": "Utilização do Config Manager para parametrização de locais de armazenamento de dados",
+    "group_name": "2026-02-20T14:32:06.286Z",
+    "keywords": "2026-02-20T14:32:06.286Z"
+  },
+  {
+    "id": "a6016f7a-6ee0-4e30-ab40-2f58dfda7ba4",
+    "video_id": "54d5d47df70ea490dcd29a851e6ca6e9473e7860",
+    "time_ms": 12015000,
+    "title": "Ajustes finais de layout e conferência de cadernos antes da submissão",
+    "group_name": "2026-02-20T14:35:00.414Z",
+    "keywords": "2026-02-20T14:35:00.414Z"
+  },
+  {
+    "id": "4e859533-f636-4e81-8c9e-da6591d2c050",
+    "video_id": "54d5d47df70ea490dcd29a851e6ca6e9473e7860",
+    "time_ms": 4530000,
+    "title": "Resolução de problemas de sobreposição de marcas em montagens complexas",
+    "group_name": "2026-02-20T14:35:00.410Z",
+    "keywords": "2026-02-20T14:35:00.410Z"
+  },
+  {
+    "id": "fd8dc4de-1c96-40ad-aaee-f82dd1a794ac",
+    "video_id": "54d5d47df70ea490dcd29a851e6ca6e9473e7860",
+    "time_ms": 3790000,
+    "title": "Demonstração prática: processamento de arquivo via arrasto para Hot Ticket",
+    "group_name": "2026-02-20T14:35:00.406Z",
+    "keywords": "2026-02-20T14:35:00.406Z"
+  },
+  {
+    "id": "18e9eeba-cdd1-4c23-a006-a1bff5192da9",
+    "video_id": "54d5d47df70ea490dcd29a851e6ca6e9473e7860",
+    "time_ms": 2503000,
+    "title": "Gestão de pastas de saída (Export Root) e organização por OS",
+    "group_name": "2026-02-20T14:35:00.402Z",
+    "keywords": "2026-02-20T14:35:00.402Z"
+  },
+  {
+    "id": "bb8fd0cd-5d68-481d-a0fc-3d29cc9f159f",
+    "video_id": "54d5d47df70ea490dcd29a851e6ca6e9473e7860",
+    "time_ms": 1974000,
+    "title": "Automação de nomenclatura de ficheiros utilizando variáveis do sistema",
+    "group_name": "2026-02-20T14:35:00.398Z",
+    "keywords": "2026-02-20T14:35:00.398Z"
+  },
+  {
+    "id": "8be54106-5d1e-4457-ab81-c207d6987a91",
+    "video_id": "54d5d47df70ea490dcd29a851e6ca6e9473e7860",
+    "time_ms": 1530000,
+    "title": "Configuração de fluxos de exportação para PDF Composto (Composite)",
+    "group_name": "2026-02-20T14:35:00.394Z",
+    "keywords": "2026-02-20T14:35:00.394Z"
+  },
+  {
+    "id": "bb4b875b-6b6f-406c-a053-8636532a1533",
+    "video_id": "54d5d47df70ea490dcd29a851e6ca6e9473e7860",
+    "time_ms": 1331000,
+    "title": "Introdução à criação de Hot Tickets para automação de tarefas",
+    "group_name": "2026-02-20T14:35:00.392Z",
+    "keywords": "2026-02-20T14:35:00.392Z"
+  },
+  {
+    "id": "ec67b3dc-b20f-41fe-9fd8-70406a4af9af",
+    "video_id": "54d5d47df70ea490dcd29a851e6ca6e9473e7860",
+    "time_ms": 920000,
+    "title": "Uso do Inspector para ajustes finos de centralização e margens",
+    "group_name": "2026-02-20T14:35:00.388Z",
+    "keywords": "2026-02-20T14:35:00.388Z"
+  },
+  {
+    "id": "4bb44675-0ecc-4bb8-ac8e-fafa978b8de7",
+    "video_id": "54d5d47df70ea490dcd29a851e6ca6e9473e7860",
+    "time_ms": 340000,
+    "title": "Técnicas de montagem e rotação de cadernos no módulo de imposição",
+    "group_name": "2026-02-20T14:35:00.384Z",
+    "keywords": "2026-02-20T14:35:00.384Z"
+  },
+  {
+    "id": "73967223-e88c-40f8-a802-ef49226cbcee",
+    "video_id": "54d5d47df70ea490dcd29a851e6ca6e9473e7860",
+    "time_ms": 524000,
+    "title": "Configuração de marcas de dobra e marcas de corte dinâmicas",
+    "group_name": "2026-02-20T14:35:00.381Z",
+    "keywords": "2026-02-20T14:35:00.381Z"
+  },
+  {
+    "id": "49227f43-341a-4a59-9f29-34007153f350",
+    "video_id": "54d5d47df70ea490dcd29a851e6ca6e9473e7860",
+    "time_ms": 81000,
+    "title": "Identificação da \"primeira parte\" da dobra e impacto na sequência de páginas",
+    "group_name": "2026-02-20T14:35:00.377Z",
+    "keywords": "2026-02-20T14:35:00.377Z"
+  },
+  {
+    "id": "df247890-a293-4f2f-bee8-a97040999dff",
+    "video_id": "54d5d47df70ea490dcd29a851e6ca6e9473e7860",
+    "time_ms": 30000,
+    "title": "Personalização do esquema de 16 páginas para compatibilidade com a dobradeira",
+    "group_name": "2026-02-20T14:35:00.373Z",
+    "keywords": "2026-02-20T14:35:00.373Z"
+  },
+  {
+    "id": "3f203f99-0b0b-4858-90bf-9f62b4c126b8",
+    "video_id": "54d5d47df70ea490dcd29a851e6ca6e9473e7860",
+    "time_ms": 0,
+    "title": "Discussão sobre esquemas de dobra e ajustes de paginação de fábrica",
+    "group_name": "2026-02-20T14:35:00.368Z",
+    "keywords": "2026-02-20T14:35:00.368Z"
+  },
+  {
+    "id": "af828a3c-cb18-4b24-806a-da0fecb3baf4",
+    "video_id": "f40589d6a4c8bc462bd28843f97f54c6cb01c0e1",
+    "time_ms": 13516000,
+    "title": "Simulação de aumento de folha e verificação da distribuição automática",
+    "group_name": "2026-02-20T14:34:14.860Z",
+    "keywords": "2026-02-20T14:34:14.860Z"
+  },
+  {
+    "id": "0850c303-1c06-4c7c-963f-163d4c26c95d",
+    "video_id": "f40589d6a4c8bc462bd28843f97f54c6cb01c0e1",
+    "time_ms": 11295000,
+    "title": "Ajustes finais de layout e centralização de páginas na montagem",
+    "group_name": "2026-02-20T14:34:14.858Z",
+    "keywords": "2026-02-20T14:34:14.858Z"
+  },
+  {
+    "id": "1f163d79-dead-4065-9f96-7c76317faee4",
+    "video_id": "f40589d6a4c8bc462bd28843f97f54c6cb01c0e1",
+    "time_ms": 8140000,
+    "title": "Parametrização de regras de cores especiais (Pantone) para saída digital",
+    "group_name": "2026-02-20T14:34:14.855Z",
+    "keywords": "2026-02-20T14:34:14.855Z"
+  },
+  {
+    "id": "b45a8311-3a5a-434b-bd3e-c859b4287ba4",
+    "video_id": "f40589d6a4c8bc462bd28843f97f54c6cb01c0e1",
+    "time_ms": 6330000,
+    "title": "Demonstração de fluxos mistos entre offset e digital no mesmo tíquete",
+    "group_name": "2026-02-20T14:34:14.852Z",
+    "keywords": "2026-02-20T14:34:14.852Z"
+  },
+  {
+    "id": "78af56d3-ff1f-46ce-a297-433e550f6228",
+    "video_id": "f40589d6a4c8bc462bd28843f97f54c6cb01c0e1",
+    "time_ms": 3922000,
+    "title": "Resolução de conflitos de processamento e libertação manual de tarefas",
+    "group_name": "2026-02-20T14:34:14.849Z",
+    "keywords": "2026-02-20T14:34:14.849Z"
+  },
+  {
+    "id": "755396a0-cad2-4019-8767-5078ea9f2d8c",
+    "video_id": "f40589d6a4c8bc462bd28843f97f54c6cb01c0e1",
+    "time_ms": 2144000,
+    "title": "Estudo de caso: montagem de cadernos de 12 páginas e distribuição de folhas",
+    "group_name": "2026-02-20T14:34:14.847Z",
+    "keywords": "2026-02-20T14:34:14.847Z"
+  },
+  {
+    "id": "cf6a7d53-3462-4173-942c-5b0e7d4c32b9",
+    "video_id": "fa9b06a4dbe1ab921829bbc7d1444317fd145fab",
+    "time_ms": 2056000,
+    "title": "Configuração de sequenciais para Lado (Frente e Verso)",
+    "group_name": "2026-02-20T14:37:32.158Z",
+    "keywords": "2026-02-20T14:37:32.158Z"
+  },
+  {
+    "id": "5d9c17b0-c8a2-4c86-bb3f-8a244b30950a",
+    "video_id": "fa9b06a4dbe1ab921829bbc7d1444317fd145fab",
+    "time_ms": 1657000,
+    "title": "Correcção técnica de variáveis (Dollar Signature e Side) no template",
+    "group_name": "2026-02-20T14:37:32.154Z",
+    "keywords": "2026-02-20T14:37:32.154Z"
+  },
+  {
+    "id": "cc46efac-2077-4ae4-abaa-44580ace7936",
+    "video_id": "fa9b06a4dbe1ab921829bbc7d1444317fd145fab",
+    "time_ms": 1433000,
+    "title": "Prática de exportação de Tiff para pastas locais e ajuste de caminhos",
+    "group_name": "2026-02-20T14:37:32.151Z",
+    "keywords": "2026-02-20T14:37:32.151Z"
+  },
+  {
+    "id": "047ca668-7e1b-4b8b-b641-c567f0f45cfa",
+    "video_id": "fa9b06a4dbe1ab921829bbc7d1444317fd145fab",
+    "time_ms": 1051000,
+    "title": "Utilização de \"Patterns\" e variáveis de Signature e Side no fluxo",
+    "group_name": "2026-02-20T14:37:32.147Z",
+    "keywords": "2026-02-20T14:37:32.147Z"
+  },
+  {
+    "id": "c42a1bd0-b6ea-41d1-a75b-f2f82da8f649",
+    "video_id": "fa9b06a4dbe1ab921829bbc7d1444317fd145fab",
+    "time_ms": 581000,
+    "title": "Definição de modelos de nomenclatura para Tiffy Downloader",
+    "group_name": "2026-02-20T14:37:32.144Z",
+    "keywords": "2026-02-20T14:37:32.144Z"
+  },
+  {
+    "id": "acfe3d58-35a3-49c3-8e5d-2b89177d98d3",
+    "video_id": "fa9b06a4dbe1ab921829bbc7d1444317fd145fab",
+    "time_ms": 491000,
+    "title": "Ajuste de parâmetros de saída (Output) e Tiff Platesetter",
+    "group_name": "2026-02-20T14:37:32.141Z",
+    "keywords": "2026-02-20T14:37:32.141Z"
+  },
+  {
+    "id": "7d4369ed-6a1c-478b-a2db-a8470c3703cd",
+    "video_id": "fa9b06a4dbe1ab921829bbc7d1444317fd145fab",
+    "time_ms": 134000,
+    "title": "Discussão sobre agrupamento aleatório e histórico de testes de gravação",
+    "group_name": "2026-02-20T14:37:32.138Z",
+    "keywords": "2026-02-20T14:37:32.138Z"
+  },
+  {
+    "id": "a35a3f3c-85f5-45a1-bff8-b10f93bbb02e",
+    "video_id": "fa9b06a4dbe1ab921829bbc7d1444317fd145fab",
+    "time_ms": 455000,
+    "title": "Procedimentos para validação de pré-visualização de Tiff via Photoshop",
+    "group_name": "2026-02-20T14:37:32.135Z",
+    "keywords": "2026-02-20T14:37:32.135Z"
+  },
+  {
+    "id": "f5a4d97b-b1f2-446e-b552-799fc9c24335",
+    "video_id": "fa9b06a4dbe1ab921829bbc7d1444317fd145fab",
+    "time_ms": 345000,
+    "title": "Configuração de nomenclatura de ficheiros Tiff e variáveis de sistema",
+    "group_name": "2026-02-20T14:37:32.132Z",
+    "keywords": "2026-02-20T14:37:32.132Z"
+  },
+  {
+    "id": "9f6f57d8-8db4-4fc5-aca4-af47bdd03b4d",
+    "video_id": "fa9b06a4dbe1ab921829bbc7d1444317fd145fab",
+    "time_ms": 51000,
+    "title": "Diagnóstico de falhas na prévia e agrupamento de chapas no Print Kill",
+    "group_name": "2026-02-20T14:37:32.123Z",
+    "keywords": "2026-02-20T14:37:32.123Z"
+  },
+  {
+    "id": "eb9acfe4-323e-4c77-96e6-dc259bccd7de",
+    "video_id": "067492ce7a1c01154c4146614f04b8e2813dedd7",
+    "time_ms": 15831000,
+    "title": "Técnica para juntar capas e miolo em trabalhos encadernados",
+    "group_name": "2026-02-20T14:36:08.528Z",
+    "keywords": "2026-02-20T14:36:08.528Z"
+  },
+  {
+    "id": "b1fc94c2-3798-4982-8568-1ac9f209c154",
+    "video_id": "067492ce7a1c01154c4146614f04b8e2813dedd7",
+    "time_ms": 11295000,
+    "title": "Atributos de renderização para birô: exportação sem retícula e trap",
+    "group_name": "2026-02-20T14:36:08.526Z",
+    "keywords": "2026-02-20T14:36:08.526Z"
+  },
+  {
+    "id": "34a014fd-de93-411e-93d9-001dae101a15",
+    "video_id": "067492ce7a1c01154c4146614f04b8e2813dedd7",
+    "time_ms": 9093000,
+    "title": "Diferenciação técnica entre pinça do cliente e pinça de chapa",
+    "group_name": "2026-02-20T14:36:08.523Z",
+    "keywords": "2026-02-20T14:36:08.523Z"
+  },
+  {
+    "id": "8cc0db66-4c5b-4e05-8670-50b5eb41f933",
+    "video_id": "067492ce7a1c01154c4146614f04b8e2813dedd7",
+    "time_ms": 2690000,
+    "title": "Gestão de caminhos de rede e nomenclatura variável de ficheiros",
+    "group_name": "2026-02-20T14:36:08.520Z",
+    "keywords": "2026-02-20T14:36:08.520Z"
+  },
+  {
+    "id": "11d8b510-457c-42a8-9cf3-a52dbc543100",
+    "video_id": "067492ce7a1c01154c4146614f04b8e2813dedd7",
+    "time_ms": 1545000,
+    "title": "Criação de Hot Tickets para automação de exportação de PDF Composto",
+    "group_name": "2026-02-20T14:36:08.517Z",
+    "keywords": "2026-02-20T14:36:08.517Z"
+  },
+  {
+    "id": "6a36d9ce-abcc-4d3a-a7f6-de314e654087",
+    "video_id": "067492ce7a1c01154c4146614f04b8e2813dedd7",
+    "time_ms": 920000,
+    "title": "Configuração de marcas dinâmicas e automação de dobras",
+    "group_name": "2026-02-20T14:36:08.515Z",
+    "keywords": "2026-02-20T14:36:08.515Z"
+  },
+  {
+    "id": "b9f1728d-e131-40a0-b540-ea81f670083f",
+    "video_id": "067492ce7a1c01154c4146614f04b8e2813dedd7",
+    "time_ms": 4864000,
+    "title": "Análise de Output Intent e fidelidade de cores na exportação",
+    "group_name": "2026-02-20T14:36:08.513Z",
+    "keywords": "2026-02-20T14:36:08.513Z"
+  },
+  {
+    "id": "21c92704-8de3-4ecf-8a35-7018b85ebcac",
+    "video_id": "067492ce7a1c01154c4146614f04b8e2813dedd7",
+    "time_ms": 330000,
+    "title": "Ajuste de sangrias e margens em produtos editoriais complexos",
+    "group_name": "2026-02-20T14:36:08.509Z",
+    "keywords": "2026-02-20T14:36:08.509Z"
+  },
+  {
+    "id": "1f341b21-0ffe-4036-8fb1-d1f28823604b",
+    "video_id": "067492ce7a1c01154c4146614f04b8e2813dedd7",
+    "time_ms": 0,
+    "title": "Resolução de problemas nas aberturas (gutters) e parametrização de limites",
+    "group_name": "2026-02-20T14:36:08.505Z",
+    "keywords": "2026-02-20T14:36:08.505Z"
+  },
+  {
+    "id": "290594ac-6297-4005-9f27-69277e1dbae6",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 7052000,
+    "title": "PDF Render - Separate (spot color)",
+    "group_name": "2026-02-20T15:38:54.196Z",
+    "keywords": "2026-02-20T15:52:42.312Z"
+  },
+  {
+    "id": "06cda820-bc2c-47d9-b811-97fe4775da75",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 5870000,
+    "title": "Trapping - continuação",
+    "group_name": "2026-02-20T15:36:53.490Z",
+    "keywords": "2026-02-20T15:36:53.490Z"
+  },
+  {
+    "id": "db45e5a6-7769-420c-bb90-8a2295899168",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 5606000,
+    "title": "Manual do usuario",
+    "group_name": "2026-02-20T15:33:07.718Z",
+    "keywords": "2026-02-20T15:33:07.718Z"
+  },
+  {
+    "id": "d7e49ce3-db12-4a99-b521-4014a2c3d114",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 4904000,
+    "title": "PDF Render - introdução",
+    "group_name": "2026-02-20T15:25:22.580Z",
+    "keywords": "2026-02-20T15:31:49.631Z"
+  },
+  {
+    "id": "c98d49c7-5b62-452d-892b-138d51bc8d4b",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 4998000,
+    "title": "Trapping",
+    "group_name": "2026-02-20T15:30:34.047Z",
+    "keywords": "2026-02-20T15:30:34.047Z"
+  },
+  {
+    "id": "963e70d5-87a3-44b8-9b99-c48bfd2ff884",
+    "video_id": "660406e34a78b29ad78179537367d22219851773",
+    "time_ms": 7066000,
+    "title": "tt",
+    "group_name": "2026-02-20T15:44:38.921Z",
+    "keywords": "2026-02-20T15:44:38.921Z"
+  },
+  {
+    "id": "d332695c-fb4d-4fed-a67f-0976149d17ba",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 4770000,
+    "title": "Estrutura de pastas do ApogeeVM",
+    "group_name": "2026-02-20T15:21:37.312Z",
+    "keywords": "2026-02-20T15:21:37.312Z"
+  },
+  {
+    "id": "3083391c-2c4b-4633-a3a4-600c4a37a465",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 4759000,
+    "title": "Estrutura de pastas do ApogeeVM",
+    "group_name": "2026-02-20T15:19:23.670Z",
+    "keywords": "2026-02-20T15:19:23.670Z"
+  },
+  {
+    "id": "d0eb1354-a9fa-4a00-bab2-49e0dc58992d",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 4600000,
+    "title": "System overview",
+    "group_name": "2026-02-20T15:16:58.225Z",
+    "keywords": "2026-02-20T22:10:17.437Z"
+  },
+  {
+    "id": "7250caf3-8875-4318-964c-c5c40326fa7e",
+    "video_id": "2cfb7f6679355bd01d586bca3687f5376fd9c50b",
+    "time_ms": 4165000,
+    "title": "Raster preview - ferram de analise",
+    "group_name": "2026-02-20T15:09:55.483Z",
+    "keywords": "2026-02-20T15:13:39.859Z"
+  },
+  {
+    "id": "ede38c8b-2734-4ccc-9d63-92ca8810db15",
+    "video_id": "fa9b06a4dbe1ab921829bbc7d1444317fd145fab",
+    "time_ms": 6111000,
+    "title": "Conclusão sobre gestão de credenciais e segurança de pastas de saída",
+    "group_name": "2026-02-20T14:37:32.190Z",
+    "keywords": "2026-02-20T14:37:32.190Z"
+  },
+  {
+    "id": "be0dc74f-f73f-471f-903d-aac81df9dd7e",
+    "video_id": "fa9b06a4dbe1ab921829bbc7d1444317fd145fab",
+    "time_ms": 5641000,
+    "title": "Configuração de Export Root e validação de caminhos de disco mapeado",
+    "group_name": "2026-02-20T14:37:32.186Z",
+    "keywords": "2026-02-20T14:37:32.186Z"
+  },
+  {
+    "id": "3225d479-af3a-4972-ad95-0906475db925",
+    "video_id": "fa9b06a4dbe1ab921829bbc7d1444317fd145fab",
+    "time_ms": 4864000,
+    "title": "Procedimento de encerramento e reinicialização do servidor (Switch User)",
+    "group_name": "2026-02-20T14:37:32.184Z",
+    "keywords": "2026-02-20T14:37:32.184Z"
+  },
+  {
+    "id": "22e64134-7efe-40c9-96a0-f2cb6b4f2781",
+    "video_id": "fa9b06a4dbe1ab921829bbc7d1444317fd145fab",
+    "time_ms": 4432000,
+    "title": "Análise técnica sobre sessões de utilizador e direitos de acesso ao Apogee",
+    "group_name": "2026-02-20T14:37:32.182Z",
+    "keywords": "2026-02-20T14:37:32.182Z"
+  },
+  {
+    "id": "08a90d4a-2609-47c2-a9e1-f86498b57d39",
+    "video_id": "fa9b06a4dbe1ab921829bbc7d1444317fd145fab",
+    "time_ms": 3790000,
+    "title": "Mapeamento de unidades de rede e resolução de erros de compartilhamento",
+    "group_name": "2026-02-20T14:37:32.178Z",
+    "keywords": "2026-02-20T14:37:32.178Z"
+  },
+  {
+    "id": "405c6d66-8b8c-4c3e-9efa-187ef75dc33d",
+    "video_id": "fa9b06a4dbe1ab921829bbc7d1444317fd145fab",
+    "time_ms": 3614000,
+    "title": "Testes práticos de exportação de PDF com variáveis de Job Number",
+    "group_name": "2026-02-20T14:37:32.176Z",
+    "keywords": "2026-02-20T14:37:32.176Z"
+  },
+  {
+    "id": "87962390-5f69-4825-b1de-de3ab447b2ca",
+    "video_id": "fa9b06a4dbe1ab921829bbc7d1444317fd145fab",
+    "time_ms": 3211000,
+    "title": "Diagnóstico de permissões para criação de pastas em rede (DFS)",
+    "group_name": "2026-02-20T14:37:32.173Z",
+    "keywords": "2026-02-20T14:37:32.173Z"
+  },
+  {
+    "id": "1e5dde9b-7f1b-4e5d-a45e-13616c327d30",
+    "video_id": "fa9b06a4dbe1ab921829bbc7d1444317fd145fab",
+    "time_ms": 3136000,
+    "title": "Configuração de drivers de impressão no Painel de Controlo do servidor",
+    "group_name": "2026-02-20T14:37:32.170Z",
+    "keywords": "2026-02-20T14:37:32.170Z"
+  },
+  {
+    "id": "7ffb0c6b-0c5a-49c1-95d3-4c92db3d547c",
+    "video_id": "fa9b06a4dbe1ab921829bbc7d1444317fd145fab",
+    "time_ms": 2916000,
+    "title": "Requisitos de comunicação JDF e integração de Plotters via GDI",
+    "group_name": "2026-02-20T14:37:32.167Z",
+    "keywords": "2026-02-20T14:37:32.167Z"
+  },
+  {
+    "id": "a1b53b1f-3d84-4905-9aad-8f3ec13cd4cc",
+    "video_id": "fa9b06a4dbe1ab921829bbc7d1444317fd145fab",
+    "time_ms": 2511000,
+    "title": "Teste de criação automática de subpastas por caderno na exportação",
+    "group_name": "2026-02-20T14:37:32.164Z",
+    "keywords": "2026-02-20T14:37:32.164Z"
+  },
+  {
+    "id": "b30440a2-d392-4cda-adb9-9a49396c73d3",
+    "video_id": "fa9b06a4dbe1ab921829bbc7d1444317fd145fab",
+    "time_ms": 2280000,
+    "title": "Investigação sobre o desaparecimento da barra de cor no Harlequin RIP",
+    "group_name": "2026-02-20T14:37:32.161Z",
+    "keywords": "2026-02-20T14:37:32.161Z"
+  }
+]

@@ -1,0 +1,8 @@
+$env:MEDIA_ROOT="G:\Laboratorio\Equipamentos\Apogee Workflow\Videos Meeting"
+$env:DB_PATH="./data/app.db"
+$env:REINDEX_ON_START="true"
+npm run dev --workspace apps/api
+
+
+$env:NEXT_PUBLIC_API_URL="http://localhost:4000"
+npm run dev --workspace apps/web

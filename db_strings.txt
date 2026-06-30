@@ -1,0 +1,5244 @@
+SQLite format 3
+5tablevideosvideos
+CREATE TABLE videos 
+  id TEXT PRIMARY KEY
+  path TEXT NOT NULL UNIQUE
+  type TEXT NOT NULL CHECK 
+type IN 
+  title TEXT NOT NULL
+  duration_ms INTEGER
+  size_bytes INTEGER
+  created_at TEXT NOT NULL DEFAULT 
+strftime
+  updated_at TEXT NOT NULL DEFAULT 
+strftime
+ description TEXT
+ transcription_path TEXT
+ thumbnail_path TEXT DEFAULT NULL
+ is_title_custom INTEGER NOT NULL DEFAULT 0
+tablemarkersmarkers
+CREATE TABLE markers 
+  id TEXT PRIMARY KEY
+  video_id TEXT NOT NULL REFERENCES videos
+ ON DELETE CASCADE
+  time_ms INTEGER NOT NULL CHECK 
+time_ms 
+  title TEXT NOT NULL
+  created_at TEXT NOT NULL DEFAULT 
+strftime
+  updated_at TEXT NOT NULL DEFAULT 
+strftime
+ group_name TEXT DEFAULT NULL
+ keywords TEXT DEFAULT NULL
+  CONSTRAINT markers_unique_exact UNIQUE 
+video_id
+ time_ms
+ title
+tablevideosvideos
+CREATE TABLE videos 
+  id TEXT PRIMARY KE
+utablemarker_groupsmarker_groups7CREATE TABLE marker_groups 
+    id TEXT PRIMARY KEY
+    name TEXT NOT NULL UNIQUE
+    created_at TEXT NOT NULL DEFAULT 
+strftime
+ folder TEXT
+indexsqlite_autoindex_marker_groups_2marker_groups99
+indexsqlite_autoindex_marker_groups_1marker_groups8
+indexidx_videos_created_atvideos
+CREATE INDEX idx_videos_created_at ON videos
+created_at
+indexidx_markers_video_timemarkers
+CREATE INDEX idx_markers_video_time ON markers
+video_id
+ time_ms
+7tablemarkersmarkers
+CREATE TABLE markers 
+  id TEXT PRIMARY KEY
+  video_id TEXT NOT NULL REFERENCES videos
+ ON DELETE CASCADE
+  time_ms INTEGER NOT NULL CHECK 
+time_ms 
+  title TEXT NOT NULL
+  created_at TEXT NOT NULL DEFAULT 
+strftime
+  updated_at TEXT NOT NULL DEFAULT 
+strftime
+  CONSTRAINT markers_unique_exact UNIQUE 
+video_id
+ time_ms
+ title
+indexsqlite_autoindex_markers_2markers
+indexsqlite_autoindex_markers_1markers
+Ctablevideosvideos
+CREATE TABLE videos 
+  id TEXT PRIMARY KEY
+  path TEXT NOT NULL UNIQUE
+  type TEXT NOT NULL CHECK 
+type IN 
+  title TEXT NOT NULL
+  duration_ms INTEGER
+  size_bytes INTEGER
+  created_at TEXT NOT NULL DEFAULT 
+strftime
+  updated_at TEXT NOT NULL DEFAULT 
+strftime
+indexsqlite_autoindex_videos_2videos
+indexsqlite_autoindex_videos_1videos
+Ytablesqlite_sequencesqlite_sequence
+CREATE TABLE sqlite_sequence
+tableschema_migrationsschema_migrations
+CREATE TABLE schema_migrations 
+      id INTEGER PRIMARY KEY AUTOINCREMENT
+      name TEXT NOT NULL UNIQUE
+      applied_at TEXT NOT NULL DEFAULT 
+strftime
+indexsqlite_autoindex_schema_migrations_1schema_migrations
+008_add_folder_to_groups.sql2026-02-25T22:58:06.205Z8
+007_create_marker_groups.sql2026-02-20T12:40:19.389Z
+006_add_video_is_title_custom.sql2026-02-20T12:22:21.114Z7
+005_add_video_thumbnail.sql2026-02-19T17:06:50.569Z7
+004_add_marker_keywords.sql2026-02-19T16:17:48.116Z5
+003_add_marker_groups.sql2026-02-19T15:47:28.804Z6
+002_add_video_metadata.sql2026-02-13T13:18:04.552Z
+001_init.sql2026-02-13T11:07:24.011Z
+008_add_folder_to_groups.sql
+007_create_marker_groups.sql
+006_add_video_is_title_custom.sql
+005_add_video_thumbnail.sql
+004_add_marker_keywords.sql
+003_add_marker_groups.sql
+002_add_video_metadata.sql
+001_init.sql
+schema_migrations
+15a4d7d122d9c6a7c44b4f96b27d2d3bc10b8742Transcrever/2025 Mes10 10 17H05 - Instala
+Franklin
+.mp4mp42025 Mes10 10 17H05   Instala
+Franklin
+2026-02-13T22:02:13.136Z2026-02-13T22:02:13.136Z
+0ca2b38c28774291b85dabf8a1e1ac95abdea502Transcrever/2025 Mes11 05 13H30 - Apogee - Aula Sem1 3Dia M.
+mp4mp42025 Mes11 05 13H30   Apogee   Aula Sem1 3Dia M0
+2026-02-13T22:01:18.733Z2026-02-13T22:02:13.136Z
+4c3c06103de3ec62e233b44e8d794d6d4cd8d118Transcrever/2025 Mes11 04 18h30 - Apogee - Aula sem1 2dia t.
+mp4mp42025 Mes11 04 18h30   Apogee   Aula sem1 2dia t
+2026-02-13T22:01:18.733Z2026-02-13T22:02:13.136Z
+8848a59b97ab9d4f4b2512fa57bc6ede3c388dd0Transcrever/2025 Mes11 03 17H10 - Apogee - Aula Sem1 1Dia T 
+Intro
+.mp4mp42025 Mes11 03 17H10   Apogee   Aula Sem1 1Dia T 
+Intro
+2026-02-13T22:01:18.733Z2026-02-13T22:02:13.136Z
+d82d43e5324166500bb7bc8d99f07f05d70077d6Transcrever/2025 Mes10 29 16H31 - Apogee - Configs Iniciais 
+E Portal 
+Franklin
+.mp4mp42025 Mes10 29 16H31   Apogee   Configs Iniciais E Portal 
+Franklin
+2026-02-13T22:01:18.733Z2026-02-13T22:02:13.136Z
+c2a4133b4c1d17cf06dd9a97d9ba264fd699defdTranscrever/2025 Mes10 14 13H31 - Apogee Instala
+ao Server 
+Felipe
+.mp4mp42025 Mes10 14 13H31   Apogee Instala
+ao Server 
+Felipe
+2026-02-13T22:01:18.733Z2026-02-13T22:02:13.136Z
+426bd299e5481ca4bb4e433e74ac9b3cc96092f92025 Mes11 05 18H30 - Apogee - Aula Sem1 3Dia T.mp4mp42025 M
+es11 05 18H30   Apogee   Aula Sem1 3Dia T
+02026-02-13T21:14:27.849Z2026-02-13T22:02:13.136Z
+6410ef300ce2e203af8dfcf199f73e1a4dc5de822025 Mes10 14 13H31 - Apogee Instala
+ao Server 
+Felipe
+.mp4mp42025 Mes10 14 13H31   Apogee Instala
+ao Server 
+Felipe
+2026-02-13T22:21:51.907Z2026-02-13T22:21:51.907Z0ce
+9c72b4c9ef8668ec818c458a0488f45ff705fab32025 Mes10 10 17H05 - Instala
+Franklin
+.mp4mp42025 Mes10 10 17H05   Instala
+Franklin
+2026-02-13T22:21:51.907Z2026-02-13T22:21:51.907Z
+b8928a50233c286a3bcc1a5cee836cc0810d90472026 Mes02 05 15H59 - Apogee - Aula Sem3 4Dia M - Copia.mp4m
+p4Aula Sem3 4Dia M   Copia
+Z2026-02-13T18:16:26.886Z2026-02-13T22:02:13.136Z
+1c97b535a8a24ee95b245b5527e4f8b2a652e87f2025 Mes11 04 18h30 - Apogee - Aul
+1c97b535a8a24ee95b245b5527e4f8b2a652e87f2025 Mes11 04 18h30 - Apogee - Aula sem1 2dia t.mp4mp42025 M
+es11 04 18h30   Apogee   Aula sem1 2dia t
+2026-02-13T22:21:51.907Z2026-02-13T22:21:51.907Z
+660406e34a78b29ad78179537367d222198517732025 Mes11 03 17H10 - Apogee - Aula Sem1 1Dia T 
+Intro
+.mp4mp42025 Mes11 03 17H10   Apogee   Aula Sem1 1Dia T 
+Intro
+2026-02-13T22:21:51.907Z2026-02-13T22:21:51.907Z
+06df3d5483769de79b5261acdc38f1588c4f7df12025 Mes10 29 16H31 - Apogee - Configs Iniciais E Portal 
+Franklin
+.mp4mp42025 Mes10 29 16H31   Apogee   Configs Iniciais E Portal 
+Franklin
+2026-02-13T22:21:51.907Z2026-02-13T22:21:51.907Z
+c2f1dcd1fa6a43c70172c049908ecfb9a6bcafb82025 Mes10 01 20H09 - Aula - Testes Grav 
+Felipe
+.mp4mp4Testes Grav 
+Felipe
+2026-02-13T16:00:44.551Z2026-02-13T22:21:51.907Z
+887b5f9901c8b65e0253375eb8a61434e01a7b832025 Mes09 03 10H12 - Cip3 
+.mp4mp42025 Mes09 03 10h12   CIP3 
+2026-02-13T16:00:44.551Z2026-02-13T22:21:51.907Z
+2cd13d182264e98e31231ff61eb15b319f22083d2025 Mes08 13 10H06 - Presite 
+.mp4mp4Presite 
+2026-02-13T16:00:44.551Z2026-02-13T22:21:51.907Z
+a5d157bd0de0a5cd10ed5eb09b243d169a6cbf412025 Mes06 17 15H02 - Poc.mp4mp42025 Mes06 17 15h02   PoC_fH
+O2026-02-13T16:00:44.551Z2026-02-13T22:21:51.907Z
+4f6b15c49c5c6f170b2402b785db9c5f6d1b4a142025 Mes06 17 09H08 - Poc.mp4mp4PoC
+2026-02-13T16:00:44.551Z2026-02-13T22:21:51.907Z
+fa3113c1691f23a68ce210924e91e699ef8508cd2025 Mes06 12 18H18 - Poc - Teste Grav.mp4mp4PoC   Teste Gra
+2026-
+2ffb8816d37d1a0946407982cb3abc4cac8d87f3
+c725a500fcb5b5320b47b5cf534e3139f5e85b4d
+Zfbfdc0a3ec2e8294ef8d334d3dcbdf33d1e658eb
+-fa9b06a4dbe1ab921829bbc7d1444317fd145fabw-
+fa3113c1691f23a68ce210924e91e699ef8508cd
+f7def78c7c572dd3e8ac14747e0a46874f9ff8aa
+f40589d6a4c8bc462bd28843f97f54c6cb01c0e1t
+Zedaa82351b2bb5ab9415f6c432b6f53641c5e808o
+-ed95700a659941e0368d1d7e36936d69311df039n-
+e268ea9941f597c9a89de5b12887a2f1556c4f66
+e1b1c0289f1e5bce5f1fb124205463f97e378c74
+dc77dbd84573afbf9864de6be0a4623841000f99s
+-d84c117fdf22d613e1505107c90fd6674403ef10h-
+d6488f616da5ddcc7ba8e15e9efb6586d1310781
+-d18a13283cf4d3b24368f01b8402a31b72e82b73p-
+cd9a153d3fcb091c1318596a6e8db401cda38a70
+-c44dbbc3b134d399d65858c739db760ce2affb6ad-
+c2f1dcd1fa6a43c70172c049908ecfb9a6bcafb8
+-c2076d72e85f4a9d0817b9e0a0d38a601c408bbek-
+bdbbd1ba7c8266d5e934d709216b669d59a07fb8
+.bb9fce58544d2161ed27ba6746b1dbca29818895
+bb277fa5c8e9a70644d04c9b6686c1303af9c22d
+.ae4e10602fe5224541abc56201be49e22210593e
+aaf1f0fef8adfa347a4e759a40e4b4eb303a36fc
+-a6382891f571df0f351b893f4f60f7e6a2a80f93c-
+a5d157bd0de0a5cd10ed5eb09b243d169a6cbf41
+Z9ff7b38b2a516f1bde31ee9495243fb31ef21a59
+-9ca4172c461df1503f2c4309296c02b8ba39ad90y-
+9c72b4c9ef8668ec818c458a0488f45ff705fab3
+-9afce3ff75e744a418ab5a095838fe9ead6e0967m-
+9ab61b66bea10da596e7e16e1d910118fee172e9
+9828c068f5109e47d396ac98870982213c1e8327
+945394de6c8d60533daadb32704eb86f0cb63de9
+Z8a8c6056b4601c12e1475f670782217e187d51c7i
+88ecf60a66a700ab3a0b9b797407ebbd202e72fax-
+887b5f9901c8b65e0253375eb8a61434e01a7b83
+84b6c23eb56fafa07db2b3089307d3e293f59005
+7e2de330aca72a147d05eb176f390a8e69b08fdc
+.7d261a62f60d4d4f9566aa8a264e64a691a5586c
+7bfa6cbe0cc416804032fb695f2befdaa284ef83
+7acab91367fe83a66d6c806f4efb2c02234fa735r-
+770f288c2ef7ff56412e65f73c884315ffef0de4
+76021544fd9c4d32a0e8c306dea3267504336243
+725ac69b1eefa9b0c5aa8a0f15a1821852560a38
+-71a04ae879744eb2cef59eb7507060ad2ea4605cz-
+6964ed3aae4d60fb1fdd4693f65183f737ef351a
+.67fbb2cf6a24f0995762e17cfc41cf48cfce71d2
+660406e34a78b29ad78179537367d22219851773
+6410ef300ce2e203af8dfcf199f73e1a4dc5de82
+.629fa41d8bd64bd4ea7b5ef57aa123824cc26479
+5fdc629bd7b12fa639c6ef5f27313b36753e59a2
+Z57f2155729a88413a8fff6cc21d34fcdac5e492b
+-54d5d47df70ea490dcd29a851e6ca6e9473e7860u-
+510c84dbcc0e46b9e4e9bd633822e2f55ea28842
+-4fae2c496eb75dcec6c1ee1b84bc6b37b892246ce-
+4f6b15c49c5c6f170b2402b785db9c5f6d1b4a14
+-4c4fcd8c429c1d998b409e5e82838efacfbd7716
+4a621175c238931b4410d8b520b21c4a5a6cb04d
+4728367b54cb730311982b29a248be29748ce8be
+4541a8d7a77067664d35b56c468b111c2919c175
+426bd299e5481ca4bb4e433e74ac9b3cc96092f9
+424cc4140d2057f77d65d2fa05b420d9cfcb37df
+-3e4ae62195bce997a83e95b86d8f3ba28c521c8bj-
+3d9ea22a6714555545b1ea2c4af136b2ffc9e5ac
+2ef130f7f81a52d4eabd3c6f2b673ca8797fd0d5
+-2cfb7f6679355bd01d586bca3687f5376fd9c50bf-
+2cd13d182264e98e31231ff61eb15b319f22083d
+2c864291d5cac8f5ebeda121f66f61be8a4ac637
+2c7c638a1c99ecb41b620c05e2e6698ed192abe5g
+2babf0647a04bb345d4a236e9c08da9510feadb8l-
+2a2b920a83a9241ac0788991edef1967687bffd2
+2982af9d24a35aa4beeeed72eccd0857882b891a
+2572f5ac41752741a280c8200a025e2479dc3925
+.251c1ffc8830902cc7f27e3b417f1874c65895af
+201349c52aaf6d237baa9346ac9092d0768d2c30
+-1f953cec7ad8f8360153f83d20ac3c1d2c43f17cq-
+1c97b535a8a24ee95b245b5527e4f8b2a652e87f
+1954bbfbc377696ebc9d4d9590ee196479c2a29f
+-08ef1fb5b80b649d7e470ccde7b53c5b00c403d6
+07f21767cb2aa02f63b58da23aa42232c6fc41e9
+06df3d5483769de79b5261acdc38f1588c4f7df1
+-067492ce7a1c01154c4146614f04b8e2813dedd7v
+Apogee/2026 Mes02 05 16H05- Apogee - Aula Sem3 4Dia M.mp4
+Apogee/2026 Mes02 05 15H59 - Apogee - Aula Sem3 4Dia M.mp4
+Apogee/2026 Mes02 05 14H03 - Apogee - Aula Sem3 4Dia M.mp4
+Apogee/2026 Mes02 05 13H59 - Apogee - Aula Sem3 4Dia M.mp4
+Apogee/2026 Mes02 05 11H08 - Apogee - Aula Sem3 4Dia M.mp4
+Apogee/2026 Mes02 05 09H38 - Apogee - Aula Sem3 4Dia M.mp4
+Apogee/2026 Mes02 04 13H59 - Apogee - Aula Sem3 3Dia T.mp4
+Apogee/2026 Mes02 04 10H02 - Apogee - Aula Sem3 3Dia M.mp4
+Apogee/2026 Mes02 03 14H38 - Apogee - Aula Sem3 2Dia M.mp4
+Apogee/2026 Mes02 03 14H34 - Apogee - Aula Sem3 2Dia M.mp4
+Apogee/2026 Mes02 02 15H59 - Apogee - Aula Sem3 1Dia T.mp4z
+Apogee/2026 Mes02 02 14H32 - Apogee - Aula Sem3 1Dia T.mp4y
+Apogee/2026 Mes02 02 14H23 - Apogee - Aula Sem3 1Dia T.mp4x
+Apogee/2025 Mes12 05 10H00 - Configs 
+Felipe
+.mp4w
+Apogee/2025 Mes11 27 14H00 - Apogee - Aula Sem2 4Dia T.mp4v
+Apogee/2025 Mes11 27 09H00 - Apogee - Aula Sem2 4Dia M.mp4u
+Apogee/2025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia T.mp4t
+Apogee/2025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia M2.mp4s
+Apogee/2025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia M1.mp4r
+Apogee/2025 Mes11 25 14H30 - Apogee - Aula Sem2 2Dia T.mp4q
+Apogee/2025 Mes10 10 17H05 - Instala
+Franklin
+Apogee/2025 Mes10 01 20H09 - Aula - Testes Grav 
+Felipe
+Apogee/2025 Mes09 03 10H12 - Cip3 
+Apogee/2025 Mes08 13 10H06 - Presite 
+Apogee/2025 Mes06 17 15H02 - Poc.mp4
+aApogee/2025 Mes06 17 09H08 - Poc.mp4
+7Apogee/2025 Mes06 12 18H18 - Poc - Teste Grav.mp4
+2026 Mes02 05 16H05- Apogee - Aula Sem3 4Dia M.mp4
+2026 Mes02 05 15H59 - Apogee - Aula Sem3 4Dia M.mp4
+2026 Mes02 05 14H03 - Apogee - Aula Sem3 4Dia M.mp4
+2026 Mes02 05 13H59 - Apogee - Aula Sem3 4Dia M.mp4
+2026 Mes02 05 11H08 - Apogee - Aula Sem3 4Dia M.mp4
+2026 Mes02 05 09H38 - Apogee - Aula Sem3 4Dia M.mp4
+2026 Mes02 04 13H59 - Apogee - Aula Sem3 3Dia T.mp4
+2026 Mes02 04 10H02 - Apogee - Aula Sem3 3Dia M.mp4
+2026 Mes02 03 14H38 - Apogee - Aula Sem3 2Dia M.mp4
+2026 Mes02 03 14H34 - Apogee - Aula Sem3 2Dia M.mp4
+2026 Mes02 02 15H59 - Apogee - Aula Sem3 1Dia T.mp4
+2026 Mes02 02 14H32 - Apogee - Aula Sem3 1Dia T.mp4
+2026 Mes02 02 14H23 - Apogee - Aula Sem3 1Dia T.mp4
+2025 Mes12 05 10H00 - Configs 
+Felipe
+2025 Mes11 27 14H00 - Apogee - Aula Sem2 4Dia T.mp4
+2025 Mes11 27 09H00 - Apogee - Aula Sem2 4Dia M.mp4
+2025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia T.mp4
+2025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia M2.mp4
+2025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia M1.mp4
+2025 Mes11 25 9H00 - Apogee - Aula Sem2 2Dia M.mp4
+2025 Mes11 25 14H30 - Apogee - Aula Sem2 2Dia T.mp4
+2025 Mes11 24 9H00 - Apogee - Aula Sem2 1Dia T.mp4
+2025 Mes11 24 9H00 - Apogee - Aula Sem2  1Dia M.mp4
+2025 Mes11 19 13H02 - Apogee - Config Email 
+Franklin
+2025 Mes11 07 13H30 - Apogee - Aula Sem1 5Dia M.mp4
+2025 Mes11 06 17H56 - Apogee - Aula Sem1 4Dia T.mp4
+2025 Mes11 06 14H26 - Apogee - Aula Sem1 4Dia M.mp4
+2025 Mes11 06 11H59 - Apogee - Aula Sem1 4Dia M.mp4
+2025 Mes11 05 18H30 - Apogee - Aula Sem1 3Dia T.mp4
+2025 Mes11 05 13H30 - Apogee - Aula Sem1 3Dia M.mp4
+2025 Mes11 04 18h30 - Apogee - Aula sem1 2dia t.mp4
+2025 Mes11 03 17H10 - Apogee - Aula Sem1 1Dia T 
+Intro
+2025 Mes10 29 16H31 - Apogee - Configs Iniciais E Portal 
+Franklin
+2025 Mes10 14 13H31 - Apogee Instala
+ao Server 
+Felipe
+2025 Mes10 10 17H05 - Instala
+Franklin
+2025 Mes10 01 20H09 - Aula - Testes Grav 
+Felipe
+2025 Mes09 03 10H12 - Cip3 
+2025 Mes08 13 10H06 - Presite 
+2025 Mes06 17 15H02 - Poc.mp4
+2025 Mes06 17 09H08 - Poc.mp4
+2025 Mes06 12 18H18 - Poc - Teste Grav.mp4
+08744c87-c35d-44c2-8707-e1a49e12a1d91c97b535a8a24ee95b245b5527e4f8b2a652e87fd
+tica: Cria
+o de Trabalho Flatwork Frente e Verso2026-02-19T15:31:48.930Z2026-02-19T15:31:48.930Z
+e2f5d8e1-8274-42f9-826e-d0c45342be441c97b535a8a24ee95b245b5527e4f8b2a652e87f
+HReserva de Cola em Revistas 
+Lombada Quadrada
+2026-02-19T15:31:38.259Z2026-02-19T15:31:38.259Z
+6c667496-862d-4fc5-b8cc-dd30d9d2c6ab1c97b535a8a24ee95b245b5527e4f8b2a652e87fL
+Defini
+o de Cortes: Lombada
+ Cabe
+ e Face2026-02-19T15:31:26.995Z2026-02-19T15:31:26.995Z
+96f1fce2-606d-4
+2d6a2f4f-88f4-4c6b-a653-dffae1f699387acab91367fe83a66d6c806f4efb2c02234fa735R
+hImport
+ncia de nomes 
+nicos para evitar conflitos de automa
+o no banco de dados.2026-02-19T16:47:18.181Z2026-02-19T16:47:18.181Z
+62ff7d1d-1a11-45c6-b773-8ee2a969aae87acab91367fe83a66d6c806f4efb2c02234fa735M
+Automa
+o via Keywords: como o sistema associa o nome da m
+quina aos par
+metros de sa
+da.2026-02-19T16:47:18.176Z2026-02-19T16:47:18.176Z
+58c56f82-2c3d-4dfd-b57f-12f2b13080dd7acab91367fe83a66d6c806f4efb2c02234fa735G
+Corre
+cnica de orienta
+o de chapa 
+ e largura de m
+dia.2026-02-19T16:47:18.170Z2026-02-19T16:47:18.170Z
+2c87e510-7c64-4cc4-8d36-385df6fecd187acab91367fe83a66d6c806f4efb2c02234fa735B
+Calibra
+o e gerenciamento de cores baseado na norma ISO 12647.2026-02-19T16:47:18.167Z2026-02-19T16:47:18.16
+f9f9e183-d01e-4963-b94d-7615764b6f357acab91367fe83a66d6c806f4efb2c02234fa735
+HConfigura
+o da Sa
+Output
+: caminhos de rede para o TIFF e limites de m
+dia de chapa.2026-02-19T16:47:18.163Z2026-02-19T16:47:18.163Z
+ee65205e-5093-4fbe-8554-0d6125b761e57acab91367fe83a66d6c806f4efb2c02234fa735
+Ajustes de ret
+cula: liniaturas
+ngulos e tipos de ponto 
+ptico
+.2026-02-19T16:47:18.157Z2026-02-19T16:47:18.157Z
+6b0090e7-7004-4586-8851-be26e4e7395f7acab91367fe83a66d6c806f4efb2c02234fa7355
+Gerenciamento de Cores no RIP: preserva
+o de pretos 100
+ e simula
+o de perfis 
+Fogra
+.2026-02-19T16:47:18.150Z2026-02-19T16:47:18.150Z
+3f38dab7-3113-42a7-a439-5c28f8c4c7817acab91367fe83a66d6c806f4efb2c02234fa73535
+Configura
+o do n
+ Render: par
+metros de Trapping e separa
+o de cores.2026-02-19T16:47:18.144Z2026-02-19T16:47:18.144Z
+5ca0b458-faf4-41f0-9ec3-121ce121d1497acab91367fe83a66d6c806f4efb2c02234fa735/E
+Explica
+o sobre o recurso de 
+Indefinido
+ na imposi
+o para permitir salvar o Job sem montagem final.2026-02-19T16:47:18.141Z2026-02-19T16:47:18.141Z
+4918567c-c4cc-45cc-96d9-b91e705948bd7acab91367fe83a66d6c806f4efb2c02234fa735-
+metros de ajuste de p
+gina: centraliza
+o do PDF na montagem.2026-02-19T16:47:18.135Z2026-02-19T16:47:18.135Z
+47e95df0-5ef6-4567-9e88-e7905be620847acab91367fe83a66d6c806f4efb2c02234fa735
+Configura
+o do n
+ de Imposi
+Impose
+ e Run List 
+banco de p
+ginas
+.2026-02-19T16:47:18.131Z2026-02-19T16:47:18.131Z
+e4069311-9fd4-49e3-94fe-3270f12380bc7acab91367fe83a66d6c806f4efb2c02234fa735
+HGerenciamento de Cores: cria
+o de par
+metros para manter ou converter Spots para CMYK.2026-02-19T16:47:18.128Z2026-02-19T16:47:18.128Z
+f96e9076-a27e-46ba-b8b2-4b31de50fd1f7acab91367fe83a66d6c806f4efb2c02234fa735&1XDiscuss
+o sobre notifica
+es de cores especiais 
+Pantone
+ e tomada de decis
+o operacional.2026-02-19T16:47:18.123Z2026-02-19T16:47:18.123Z
+5bf4230a-df15-4bff-862f-4075863b4b617acab91367fe83a66d6c806f4efb2c02234fa735
+dulo de Preflight: uso de padr
+es Standard e perfis de corre
+o autom
+tica.2026-02-19T16:47:18.117Z2026-02-19T16:47:18.117Z
+6ea0d6bc-26a1-4533-9d3f-3e3e0e3a37367acab91367fe83a66d6c806f4efb2c02234fa735
+Nomenclatura de Parameter Sets 
+prefixo SFC
+ e limpeza de par
+metros de f
+brica.2026-02-19T16:47:18.112Z2026-02-19T16:47:18.112Z
+694c7843-0593-4022-be32-0f8fe990be00_
+dc13df6f-059b-4ef6-8d02-62d125caa076
+85ac309b-67cd-4d88-97ce-d5a2f8218602
+3fbfa00f-5f21-4174-8522-3c320672e3bf
+416dcdd2-8e6b-4b0d-b713-7ced45a091de
+c2b7da0e-e65d-44f8-9d85-bbadb97b9fc6Z
+18093385-1f32-4f6e-b252-0866f08c1025Y
+449bb9d5-d0ca-41bb-b2ae-acd42baf62b2X
+e5b90bca-439f-415a-b04f-a50411e10401W
+e7d103f5-ae75-431f-9ca7-3a2eb6d7e4fdV
+69796325-37c2-43d8-a997-76f7507148e3U
+29c1032a-a2c9-462e-b599-b527d514bf86T
+ac04268f-9525-4d8f-9067-9068a1113b18S
+14b33e38-eaae-42b2-b8aa-115a8e68146fR
+d771bdf2-62c2-400f-bba9-5d2aa3b1cfd5Q
+349a936d-5d60-4e4a-9e11-2123fac5e3ffP
+1e134291-5ed4-4f65-a59b-17aa71e451ceO
+a91e8021-ae03-4710-b622-03bccad5929dN
+daf5fb79-a061-4823-8639-5b1263cc6a04M
+865499a1-6837-4b76-b66a-857a6ca5458bL
+ca602ec5-d938-471b-85d7-a6afa5068cc3K
+44bd039a-db54-467f-a074-5c19eddccf97J
+a3486490-92b6-4699-9ed4-a39ec8b15dceI
+2d2491bb-c822-4bb0-9e85-1e88e8daf80cH
+cd64523b-c7ad-4cae-bfe3-cfa8578d4e7eG
+640141b9-bd5c-4fbe-914f-c03aafa9ea98F
+1f1471d6-ab48-4539-a2f2-72041bd8bd51E
+f41ea89f-91
+ffcb1ead-9ac9-414e-a12b-8725c641044b
+ff5d90d2-f6a1-43d2-8c89-6191a03327a6
+fdc67b3e-57f0-4047-9a31-ff6d3321adce
+f9f9e183-d01e-4963-b94d-7615764b6f35
+f96e9076-a27e-46ba-b8b2-4b31de50fd1f
+f7986d27-ab44-4f4c-840a-0fb1c383896d
+Tf4680d21-0ba2-4bea-9a3b-42541742df15
+eecff83b-6407-40fb-9b03-c5356c7d64ac
+ee65205e-5093-4fbe-8554-0d6125b761e5
+e4069311-9fd4-49e3-94fe-3270f12380bc
+nde10f737-85eb-4200-973c-b975b7d25b70
+d73d3f75-b621-40ce-8bc3-ad0ed9c3aff5
+d3348d9c-0901-40ca-b6bf-2bdf84489e3b
+cf89c0f2-440b-4603-8cc9-6a13d7c5f68b
+cc8dbd11-720b-4f42-9ae9-ad54b7e47701
+c8aab469-8744-4494-ac36-2cf04c246dd0
+Hc569ca7a-9b00-4083-a655-1291aad31a24
+c2dccf9e-dde0-4f7f-b85b-3004ba0d44ce
+c198ae0e-1b9d-4b88-aade-d5ddf9cde6f7
+bf970680-cf21-4633-921e-9ea46f455708
+bf6b65f6-8425-4a0c-8301-56a5093a70a8
+bf26d350-b0d2-4f2f-b88f-4f4f1814e331
+bcb46987-3c01-449c-a918-e127773ee712
+bcb22139-ef1e-4fa8-95d0-f8f0fd379a35
+b86bdeb0-5eea-4e18-84c5-aea24db08101
+b182235d-c974-445c-909a-14c9f35d8862
+afae2549-5c31-4ac5-93f4-e441cf29b410
+ab57d34b-9830-4856-b4df-24869404ac7b
+9a684733-7458-4338-9dde-1669b525d9c5
+972772b9-19b1-4c0f-b791-71a2ffc21705
+880b197e-e85f-4ebf-84c5-eec41b6f4baf
+85e30681-6ace-4fdc-8ed9-3cb975b12dfa
+848fd060-9849-4c7b-b518-ba355b051fef
+82fa0f72-1d78-48b3-9884-c99a1b2a244d
+7f3558c0-de75-4e2f-acb4-31d4960f28c7
+7752b0be-35dd-4cc3-8921-fe641c585ffb
+6ea0d6bc-26a1-4533-9d3f-3e3e0e3a3736
+6b0090e7-7004-4586-8851-be26e4e7395f
+68a13b2a-d569-42d8-84a3-0092ba4efff7
+62ff7d1d-1a11-45c6-b773-8ee2a969aae8
+L5ca0b458-faf4-41f0-9ec3-121ce121d149
+T5bf4230a-df15-4bff-862f-4075863b4b61
+5982710d-81d2-4287-b5be-ebdc8b7f89b8
+58c56f82-2c3d-4dfd-b57f-12f2b13080dd
+55568efc-baea-4c03-8c40-9edfba01a0cd
+T4e999e33-1303-4297-87c7-cb72b378cd86
+4d83d9f0-8709-47a2-8c45-e169d486fc49
+4918567c-c4cc-45cc-96d9-b91e705948bd
+47e95df0-5ef6-4567-9e88-e7905be62084
+468217f5-e038-48ef-83de-2f7cf91b0a99
+T4672e35c-3746-46d9-97bf-838000da745c
+42e3db16-e425-40ed-b1d4-f2881a6f766d
+3f38dab7-3113-42a7-a439-5c28f8c4c781
+3a10b78c-7167-4d9f-931f-b79c86c75b9e
+2d6a2f4f-88f4-4c6b-a653-dffae1f69938
+2c87e510-7c64-4cc4-8d36-385df6fecd18
+287dfd69-3a14-4681-a891-43efb410ec6f
+24d7730e-c91f-4614-9878-a8340f1e8bd2
+21aeeecd-2d1f-4ae5-9d87-3aa140da031e
+T1b551961-6e53-4540-bfb4-55ba4e95f752
+199add80-2620-435a-a782-5a2dbfad4fad
+18296af5-9729-492b-8d94-59aff7faf5f3
+13e49604-f2cf-4d19-b7cb-f78dd05d3cfa
+0e283a18-7cbf-4ea9-9ea0-0b54123d1e34
+T0d128685-bced-4db8-863f-366ee9c3a002
+02c3abff-948a-4e71-b00e-953e8eecaf48
+426bd299e5481ca4bb4e433e74ac9b3cc96092f9
+hUso do Inspector 
+Ctrl 
+ para sele
+o de m
+quina e repeti
+o de imposi
+426bd299e5481ca4bb4e433e74ac9b3cc96092f9
+o de esquemas de dobra e ajustes de pin
+a invertida ou rota
+426bd299e5481ca4bb4e433e74ac9b3cc96092f9
+Uso da tecla Control para divis
+o autom
+tica de m
+ltiplos cadernos em partes iguais
+426bd299e5481ca4bb4e433e74ac9b3cc96092f9
+PGest
+o de Cadernos: Interface de pagina
+o e ferramentas para dividir ou juntar cadernos
+426bd299e5481ca4bb4e433e74ac9b3cc96092f9
+tica: Iniciando um trabalho editorial a partir de modelos e defini
+o de formatos
+426bd299e5481ca4bb4e433e74ac9b3cc96092f9
+Defini
+o de aberturas de caderno
+ sangrias e 
+rir americana
+426bd299e5481ca4bb4e433e74ac9b3cc96092f9
+Conceitos de Editorial: Materiais encadernados e a norma de esquemas de dobra
+426bd299e5481ca4bb4e433e74ac9b3cc96092f9
+Introdu
+o e revis
+o de materiai
+7acab91367fe83a66d6c806f4efb2c02234fa735R
+hImport
+ncia de nomes 
+nicos para evitar conflitos de automa
+o no banco de dados.
+7acab91367fe83a66d6c806f4efb2c02234fa735M
+Automa
+o via Keywords: como o sistema associa o nome da m
+quina aos par
+metros de sa
+7acab91367fe83a66d6c806f4efb2c02234fa735G
+Corre
+cnica de orienta
+o de chapa 
+ e largura de m
+7acab91367fe83a66d6c806f4efb2c02234fa735B
+Calibra
+o e gerenciamento de cores baseado na norma ISO 12647.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+HConfigura
+o da Sa
+Output
+: caminhos de rede para o TIFF e limites de m
+dia de chapa.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+Ajustes de ret
+cula: liniaturas
+ngulos e tipos de ponto 
+ptico
+7acab91367fe83a66d6c806f4efb2c02234fa7355
+Gerenciamento de Cores no RIP: preserva
+o de pretos 100
+ e simula
+o de perfis 
+Fogra
+7acab91367fe83a66d6c806f4efb2c02234fa73535
+Configura
+o do n
+ Render: par
+metros de Trapping e separa
+o de cores.
+7acab91367fe83a66d6c806f4efb2c02234fa735/E
+Explica
+o sobre o recurso de 
+Indefinido
+ na imposi
+o para permitir salvar o Job sem montagem final.
+7acab91367fe83a66d6c806f4efb2c02234fa735-
+metros de ajuste de p
+gina: centraliza
+o do PDF na montagem.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+Configura
+o do n
+ de Imposi
+Impose
+ e Run List 
+banco de p
+ginas
+7acab91367fe83a66d6c806f4efb2c02234fa735
+HGerenciamento de Cores: cria
+o de par
+metros para manter ou converter Spots para CMYK.
+7acab91367fe83a66d6c806f4efb2c02234fa735&1XDiscuss
+o sobre notifica
+es de cores especiais 
+Pantone
+ e tomada de decis
+o operacional.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+dulo de Preflight: uso de padr
+es Standard e perfis de corre
+o autom
+tica.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+Nomenclatura de Parameter Sets 
+prefixo SFC
+ e limpeza de par
+metros de f
+brica.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+Configura
+o do n
+ Normalize: diferen
+as entre perfis com e sem Render 
+7acab91367fe83a66d6c806f4efb2c02234fa735
+Configura
+o do n
+ de Entrada 
+Input
+ e sele
+o de padr
+es de Hot Folder.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+o de um 
+Blank Job
+ para demonstra
+o da montagem de fluxo do zero.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+tica de duplica
+o e modifica
+o de templates a partir de modelos existentes.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+xGerenciamento de Templates padr
+em negrito
+ e facilita
+o para o operador.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+Organiza
+o de modelos: cria
+o de categorias de templates para Offset e Digital.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+Explica
+o sobre reprocessamento de l
+minas e gera
+o autom
+tica de CIP3 
+Ink Drive
+2ef130f7f81a52d4eabd3c6f2b673ca8797fd0d5aFXP0
+2ef130f7f81a52d4eabd3c6f2b673ca8797fd0d5
+2ef130f7f81a52d4eabd3c6f2b673ca8797fd0d5
+2ef130f7f81a52d4eabd3c6f2b673ca8797fd0d5W
+2ef130f7f81a52d4eabd3c6f2b673ca8797fd0d5J8
+2ef130f7f81a52d4eabd3c6f2b673ca8797fd0d5F
+2ef130f7f81a52d4eabd1
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e808Y
+edaa82351b2bb5ab9415f6c432b6f53641c5e808U
+edaa82351b2bb5ab9415f6c432b6f53641c5e808S
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73W
+d18a13283cf4d3b24368f01b8402a31b72e82b73Q
+d18a13283cf4d3b24368f01b8402a31b72e82b73NC
+d18a13283cf4d3b24368f01b8402a31b72e82b73L
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b7386
+d18a13283cf4d3b24368f01b8402a31b72e82b73.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73&P
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73 A
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+7acab91367fe83a66d6c806f4efb2c02234fa735R
+7acab91367fe83a66d6c806f4efb2c02234fa735M
+7acab91367fe83a66d6c806f4efb2c02234fa735G
+7acab91367fe83a66d6c806f4efb2c02234fa735B
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa7355
+7acab91367fe83a66d6c806f4efb2c02234fa73535
+7acab91367fe83a66d6c806f4efb2c02234fa735/E
+7acab91367fe83a66d6c806f4efb2c02234fa735-
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735&1X
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17cQL
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17cF
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17c:
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17c7
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17c
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17c
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17c
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17c
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17c
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17c
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17c
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17c
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+2026-02-25T22:59:25.746Z
+92026-02-19T22:18:15.781Z
+2026-02-19T22:18:15.781Z
+2026-02-19T22:18:15.781Z
+2026-02-19T22:18:15.781Z
+2026-02-14T15:57:38.720Z
+52026-02-13T21:14:27.849Zc
+2026-02-14T16:37:13.
+2026-02-19T22:18:15.781Z
+/2026-02-14T16:37:13.883Z
+2026-02-14T16:28:42.550Z
+2026-02-14T16:28:42.550Z
+2026-02-14T16:12:24.461Z
+2026-02-14T15:45:38.241Z
+2026-02-14T15:22:57.620Z
+2026-02-14T15:02:03.656Z
+2026-02-14T15:02:03.656Z
+C2026-02-14T14:25:33.893Z
+&2026-02-14T14:09:28.616Zz
+2026-02-14T13:57:01.166Zy
+2026-02-14T13:55:52.978Zx
+2026-02-14T13:29:11.889Zw
+2026-02-14T12:08:37.786Zv
+2026-02-14T11:01:50.601Zu
+x2026-02-14T09:54:08.692Zt
+2026-02-14T09:47:14.247Zs
+2026-02-14T09:19:43.939Zr
+2026-02-14T08:21:59.348Zq
+2026-02-14T07:03:03.682Zp
+2026-02-14T06:05:00.170Zo
+2026-02-14T05:15:43.004Zn
+2026-02-14T05:02:17.543Zm
+2026-02-14T03:03:59.278Zl
+s2026-02-14T01:27:24.782Zk
+V2026-02-13T22:21:51.907Zf
+92026-02-13T22:21:51.907Ze
+2026-02-19T22:18:15.781Z
+2026-02-19T22:18:15.781Z
+92026-02-13T22:21:51.907Zg
+2026-02-19T22:18:15.781Z
+2026-02-19T22:18:15.781Z
+2026-02-13T22:21:51.907Zh
+2026-02-19T22:18:15.781Z
+2026-02-13T23:21:27.624Zi
+U2026-02-19T22:18:15.781Za
+2026-02-13T22:21:51.907Zd
+2026-02-19T22:18:15.781
+2026-02-25T22:59:25.746Z
+2026-02-14T00:51:11.116Zj
+887b5f9901c8b65e0253375eb8a61434e01a7b832025 Mes09 03 10H12 - Cip3 
+.mp4mp42025 Mes09 03 10H12   Cip3 
+2026-02-19T22:18:15.781Z2026-02-20T15:47:16.147Z
+2cd13d182264e98e31231ff61eb15b319f22083d2025 Mes08 13 10H06 - Presite 
+.mp4mp
+fa9b06a4dbe1ab921829bbc7d1444317fd145fabApogee/2025 Mes12 05 10H00 - Configs 
+Felipe
+.mp4mp42025 Mes12 05 10H00   Configs 
+Felipe
+2026-02-14T13:29:11.889Z2026-02-20
+9c72b4c9ef8668ec818c458a0488f45ff705fab32025 Mes10 10 17H05 - Instala
+Franklin
+.mp4mp42025 Mes10 10 17H05   Instala
+Franklin
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+9828c068f5109e47d396ac98870982213c1e83272025 Mes11 05 13H30 - Apogee - Aula Sem1 3Dia M.mp4mp42025 M
+es11 05 13H30   Apogee   Aula Sem1 3Dia M0
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+1c97b535a8a24ee95b245b5527e4f8b2a652e87f2025 Mes11 04 18h30 - Apogee - Aula sem1 2dia t.mp4mp42025 M
+es11 04 18h30   Apogee   Aula sem1 2dia t
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+660406e34a78b29ad78179537367d222198517732025 Mes11 03 17H10 - Apogee - Aula Sem1 1Dia T 
+Intro
+.mp4mp42025 Mes11 03 17H10   Apogee   Aula Sem1 1Dia T 
+Intro
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+06df3d5483769de79b5261acdc38f1588c4f7df12025 Mes10 29 16H31 - Apogee - Configs Iniciais E Portal 
+Franklin
+.mp4mp42025 Mes10 29 16H31   Apogee   Configs Iniciais E Portal 
+Franklin
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+6410ef300ce2e203af8dfcf199f73e1a4dc5de822025 Mes10 14 13H31 - Apogee Instala
+ao Server 
+Felipe
+.mp4mp42025 Mes10 14 13H31   Apogee Instala
+ao Server 
+Felipe
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+4f6b15c49c5c6f170b2402b785db9c5f6d1b4a142025 Mes06 17 09H08 - Poc.mp4mp42025 Mes06 17 09H08   Poc
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+fa3113c1691f23a68ce210924e91e699ef8508cd2025 Mes06 12 18H18 - Poc - Teste Grav.mp4mp42025 Mes06 12 1
+8H18   Poc   Teste Grav
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+424cc4140d2057f77d65d2fa05b420d9cfcb37dfApogee/2025 Mes10 10 17H05 - Instala
+Franklin
+.mp4mp42025 Mes10 10 
+510c84dbcc0e46b9e4e9bd633822e2f55ea288422025 Mes11 06 17H56 - Apogee - Aula Sem1 4Dia T.mp4mp42025 M
+es11 06 17H56   Apogee   Aula Sem1 4Dia T
+aK /.
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+07f21767cb2aa02f63b58da23aa42232c6fc41e92025 Mes11 06 14H26 - Apogee - Aula Sem1 4Dia M.mp4mp42025 M
+es11 06 14H26   Apogee   Aula Sem1 4Dia ME
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+2ef130f7f81a52d4eabd3c6f2b673ca8797fd0d52025 Mes11 06 11H59 - Apogee - Aula Sem1 4Dia M.mp4mp42025 M
+es11 06 11H59   Apogee   Aula Sem1 4Dia M
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+426bd299e5481ca4bb4e433e74ac9b3cc96092f92025 Mes11 05 18H30 - Apogee - Aula Sem1 3Dia T.mp4mp42025 M
+es11 05 18H30   Apogee   Aula Sem1 3Dia T
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+c2f1dcd1fa6a43c70172c049908ecfb9a6bcafb82025 Mes10 01 20H09 - Aula - Testes Grav 
+Felipe
+.mp4mp42025 Mes10 01 20H09   Aula   Testes Grav 
+Felipe
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+887b5f9901c8b65e0253375eb8a61434e01a7b832025 Mes09 03 10H12 - Cip3 
+.mp4mp42025 Mes09 03 10H12   Cip3 
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+2cd13d182264e98e31231ff61eb15b319f22083d2025 Mes08 13 10H06 - Presite 
+.mp4mp42025 Mes08 13 10H06   Presite 
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+a5d157bd0de0a5cd10ed5eb09b243d169a6cbf412025 Mes06 17 15H02 - Poc.mp4mp42025 Mes06 17 15H02   Poc_fH
+O2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+d84c117fdf22d613e1505107c90fd6674403ef10Apogee/2025
+08ef1fb5b80b649d7e470ccde7b53c5b00c403d6Apogee/2026 Mes02 03 14H38 - Apogee - Aula Sem3 2Dia M.mp4mp
+42026 Mes02 03 14H38   Apogee   Aula Sem3 2Dia MDx
+s2026-02-14T15:02:03.656Z2026-02-20T15:47:16.148Z4a621175c238931b4410d8b520b21c4a5a6cb04d-1771527106
+967.png
+4c4fcd8c429c1d998b409e5e82838efacfbd7716Apogee/2026 Mes02 03 14H34 - Apogee - Aula Sem3 2Dia M.mp4mp
+42026 Mes02 03 14H34   Apogee   Aula Sem3 2Dia M
+Z2026-02-14T14:25:33.893Z2026-02-20T15:47:16.148Z4a621175c238931b4410d8b520b21c4a5a6cb04d-1771527106
+967.png
+4f6b15c
+aaf1f0fef8adfa347a4e759a40e4b4eb303a36fc2026 Mes02 02 14H32 - Apogee - Aula Sem3 1Dia T.mp4mp42026 M
+es02 02 14H32   Apogee   Aula Sem3 1Dia TKA
+M2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+e268ea9941f597c9a89de5b12887a2f1556c4f662025 Mes11 24 9H00 - Apogee - Aula Sem2 1Dia T.mp4mp42025 Me
+s11 24 9H00   Apogee   Aula Sem2 1Dia T
+9BID2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+7bfa6cbe0cc416804032fb695f2befdaa284ef832025 Mes11 24 9H00 - Apogee - Aula Sem2  1Dia M.mp4mp42025 M
+es11 24 9H00   Apogee   Aula Sem2  1Dia M
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+76021544fd9c4d32a0e8c306dea32675043362432025 Mes11 19 13H02 - Apogee - Config Email 
+Franklin
+.mp4mp42025 Mes11 19 13H02   Apogee   Config Email 
+Franklin
+/2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+cd9a153d3fcb091c1318596a6e8db401cda38a702025 Mes11 07 13H30 - Apogee - Aula Sem1 5Dia M.mp4mp42025 M
+es11 07 13H30   Apogee   Aula Sem1 5Dia M
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+510c84dbcc0e46b9e4e9bd633822e2f55ea288422025 Mes11 06 17H56 - Apogee - Aula Sem1 4Dia T.mp4mp42025 M
+es11 06 17H56   Apogee   Aula Sem1 4Dia T
+aK /.
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.
+84b6c23eb56fafa07db2b3089307d3e293f590052026 Mes02 02 14H23 - Apogee - Aula Sem3 1Dia T.mp4mp42026 M
+es02 02 14H23   Apogee   Aula Sem3 1Dia T
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+5fdc629bd7b12fa639c6ef5f27313b36753e59a22025 Mes12 05 10H00 - Configs 
+Felipe
+.mp4mp42025 Mes12 05 10H00   Configs 
+Felipe
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+2982af9d24a35aa4beeeed72eccd0857882b891a2025 Mes11 27 14H00 - Apogee - Aula Sem2 4Dia T.mp4mp42025 M
+es11 27 14H00   Apogee   Aula Sem2 4Dia T
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+4a621175c238931b4410d8b520b21c4a5a6cb04d2025 Mes11 27 09H00 - Apogee - Aula Sem2 4Dia M.mp4mp42025 M
+es11 27 09H00   Apogee   Aula Sem2 4Dia M
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+725ac69b1eefa9b0c5aa8a0f15a1821852560a382025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia T.mp4mp42025 M
+es11 26 09H00   Apogee   Aula Sem2 3Dia T
+O2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+2c864291d5cac8f5ebeda121f66f61be8a4ac6372025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia M2.mp4mp42025 
+Mes11 26 09H00   Apogee   Aula Sem2 3Dia M2
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+3d9ea22a6714555545b1ea2c4af136b2ffc9e5ac2025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia M1.mp4mp42025 
+Mes11 26 09H00   Apogee   Aula Sem2 3Dia M1Vr
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+e1b1c0289f1e5bce5f1fb124205463f97e378c742025 Mes11 25 9H00 - Apogee - Aula Sem2 2Dia M.mp4mp42025 Me
+s11 25 9H00   Apogee   Aula Sem2 2Dia M
+BR2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+4541a8d7a77067664d35b56c468b111c2919c1752025 Mes11 25 14H30 - Apogee - Aula Sem2 2Dia T.mp4mp42025 M
+es11 25 14H30   Apogee   Aula Sem2 2Dia T
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+Apogee/2026 Mes02 05 16H05- Apogee - Aula Sem3 4Dia M.mp4
+Apogee/2026 Mes02 05 15H59 - Apogee - Aula Sem3 4Dia M.mp4
+Apogee/2026 Mes02 05 14H03 - Apogee - Aula Sem3 4Dia M.mp4
+Apogee/2026 Mes02 05 13H59 - Apogee - Aula Sem3 4Dia M.mp4
+Apogee/2026 Mes02 05 11H08 - Apogee - Aula Sem3 4Dia M.mp4
+Apogee/2026 Mes02 05 09H38 - Apogee - Aula Sem3 4Dia M.mp4
+Apogee/2026 Mes02 04 13H59 - Apogee - Aula Sem3 3Dia T.mp4
+Apogee/2026 Mes02 04 10H02 - Apogee - Aula Sem3 3Dia M.mp4
+Apogee/2026 Mes02 03 14H38 - Apogee - Aula Sem3 2Dia M.mp4
+Apogee/2026 Mes02 03 14H34 - Apogee - Aula Sem3 2Dia M.mp4
+Apogee/2026 Mes02 02 15H59 - Apogee - Aula Sem3 1Dia T.mp4z
+Apogee/2026 Mes02 02 14H32 - Apogee - Aula Sem3 1Dia T.mp4y
+Apogee/2026 Mes02 02 14H23 - Apogee - Aula Sem3 1Dia T.mp4x5
+Apogee/2025 Mes12 05 10H00 - Configs 
+Felipe
+.mp4w
+Apogee/2025 Mes11 27 14H00 - Apogee - Aula Sem2 4Dia T.mp4v
+Apogee/2025 Mes11 27 09H00 - Apogee - Aula Sem2 4Dia M.mp4u
+Apogee/2025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia T.mp4t
+Apogee/2025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia M2.mp4s
+Apogee/2025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia M1.mp4r
+Apogee/2025 Mes11 25 14H30 - Apogee - Aula Sem2 2Dia T.mp4q
+Apogee/2025 Mes10 10 17H05 - Instala
+Franklin
+Apogee/2025 Mes10 01 20H09 - Aula - Testes Grav 
+Felipe
+Apogee/2025 Mes09 03 10H12 - Cip3 
+Apogee/2025 Mes08 13 10H06 - Presite 
+Apogee/2025 Mes06 17 15H02 - Poc.mp4
+Apogee/2025 Mes06 17 09H08 - Poc.mp4
+Apogee/2025 Mes06 12 18H18 - Poc - Teste Grav.mp4
+2026 Mes02 05 16H05- Apogee - Aula Sem3 4Dia M.mp4
+2026 Mes02 05 15H59 - Apogee - Aula Sem3 4Dia M.mp4
+2026 Mes02 05 14H03 - Apogee - Aula Sem3 4Dia M.mp4
+2026 Mes02 05 13H59 - Apogee - Aula Sem3 4Dia M.mp4
+2026 Mes02 05 11H08 - Apogee - Aula Sem3 4Dia M.mp4
+2026 Mes02 05 09H38 - Apogee - Aula Sem3 4Dia M.mp4
+2026 Mes02 04 13H59 - Apogee - Aula Sem3 3Dia T.mp4
+2026 Mes02 04 10H02 - Apogee - Aula Sem3 3Dia M.mp4
+2026 Mes02 03 14H38 - Apogee - Aula Sem3 2Dia M.mp4
+2026 Mes02 03 14H34 - Apogee - Aula Sem3 2Dia M.mp4
+2026 Mes02 02 15H59 - Apogee - Aula Sem3 1Dia T.mp4
+2026 Mes02 02 14H32 - Apogee - Aula Sem3 1Dia T.mp4
+2026 Mes02 02 14H23 - Apogee - Aula Sem3 1Dia T.mp4
+2025 Mes12 05 10H00 - Configs 
+Felipe
+2025 Mes11 27 14H00 - Apogee - Aula Sem2 4Dia T.mp4
+2025 Mes11 27 09H00 - Apogee - Aula Sem2 4Dia M.mp4
+2025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia T.mp4
+2025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia M2.mp4
+2025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia M1.mp4
+2025 Mes11 25 9H00 - Apogee - Aula Sem2 2Dia M.mp4
+2025 Mes11 25 14H30 - Apogee - Aula Sem2 2Dia T.mp4
+2025 Mes11 24 9H00 - Apogee - Aula Sem2 1Dia T.mp4
+2025 Mes11 24 9H00 - Apogee - Aula Sem2  1Dia M.mp4
+2025 Mes11 19 13H02 - Apogee - Config Email 
+Franklin
+2025 Mes11 07 13H30 - Apogee - Aula Sem1 5Dia M.mp4
+2025 Mes11 06 17H56 - Apogee - Aula Sem1 4Dia T.mp4
+2025 Mes11 06 14H26 - Apogee - Aula Sem1 4Dia M.mp4
+2025 Mes11 06 11H59 - Apogee - Aula Sem1 4Dia M.mp4
+2025 Mes11 05 18H30 - Apogee - Aula Sem1 3Dia T.mp4
+2025 Mes11 05 13H30 - Apogee - Aula Sem1 3Dia M.mp4
+2025 Mes11 04 18h30 - Apogee - Aula sem1 2dia t.mp4
+2025 Mes11 03 17H10 - Apogee - Aula Sem1 1Dia T 
+Intro
+2025 Mes10 29 16H31 - Apogee - Configs Iniciais E Portal 
+Franklin
+2025 Mes10 14 13H31 - Apogee Instala
+ao Server 
+Felipe
+2025 Mes10 10 17H05 - Instala
+Franklin
+2025 Mes10 01 20H09 - Aula - Testes Grav 
+Felipe
+2025 Mes09 03 10H12 - Cip3 
+2025 Mes08 13 10H06 - Presite 
+2025 Mes06 17 15H02 - Poc.mp4
+2025 Mes06 17 09H08 - Poc.mp4
+2025 Mes06 12 18H18 - Poc - Teste Grav.mp4
+2d6a2f4f-88f4-4c6b-a653-dffae1f699387acab91367fe83a66d6c806f4efb2c02234fa735R
+hImport
+ncia de nomes 
+nicos para evitar conflitos de automa
+o no banco de dados.2026-02-19T16:47:18.181Z2026-02-19T16:47:18.181Z
+62ff7d1d-1a11-45c6-b773-8ee2a969aae87acab91367fe83a66d6c806f4efb2c02234fa735M
+Automa
+o via Keywords: como o sistema associa o nome da m
+quina aos par
+metros de sa
+da.2026-02-19T16:47:18.176Z2026-02-19T16:47:18.176Z
+58c56f82-2c3d-4dfd-b57f-12f2b13080dd7acab91367fe83a66d6c806f4efb2c02234fa735G
+Corre
+cnica de orienta
+o de chapa 
+ e largura de m
+dia.2026-02-19T16:47:18.170Z2026-02-19T16:47:18.170Z
+2c87e510-7c64-4cc4-8d36-385df6fecd187acab91367fe83a66d6c806f4efb2c02234fa735B
+Calibra
+o e gerenciamento de cores baseado na norma ISO 12647.2026-02-19T16:47:18.167Z2026-02-19T16:47:18.16
+f9f9e183-d01e-4963-b94d-7615764b6f357acab91367fe83a66d6c806f4efb2c02234fa735
+HConfigura
+o da Sa
+Output
+: caminhos de rede para o TIFF e limites de m
+dia de chapa.2026-02-19T16:47:18.163Z2026-02-19T16:47:18.163Z
+ee65205e-5093-4fbe-8554-0d6125b761e57acab91367fe83a66d6c806f4efb2c02234fa735
+Ajustes de ret
+cula: liniaturas
+ngulos e tipos de ponto 
+ptico
+.2026-02-19T16:47:18.157Z2026-02-19T16:47:18.157Z
+6b0090e7-7004-4586-8851-be26e4e7395f7acab91367fe83a66d6c806f4efb2c02234fa7355
+Gerenciamento de Cores no RIP: preserva
+o de pretos 100
+ e simula
+o de perfis 
+Fogra
+.2026-02-19T16:47:18.150Z2026-02-19T16:47:18.150Z
+3f38dab7-3113-42a7-a439-5c28f8c4c7817acab91367fe83a66d6c806f4efb2c02234fa73535
+Configura
+o do n
+ Render: par
+metros de Trapping e separa
+o de cores.2026-02-19T16:47:18.144Z2026-02-19T16:47:18.144Z
+5ca0b458-faf4-41f0-9ec3-121ce121d1497acab91367fe83a66d6c806f4efb2c02234fa735/E
+Explica
+o sobre o recurso de 
+Indefinido
+ na imposi
+o para permitir salvar o Job sem montagem final.2026-02-19T16:47:18.141Z2026-02-19T16:47:18.141Z
+4918567c-c4cc-45cc-96d9-b91e705948bd7acab91367fe83a66d6c806f4efb2c02234fa735-
+metros de ajuste de p
+gina: centraliza
+o do PDF na montagem.2026-02-19T16:47:18.135Z2026-02-19T16:47:18.135Z
+47e95df0-5ef6-4567-9e88-e7905be620847acab91367fe83a66d6c806f4efb2c02234fa735
+Configura
+o do n
+ de Imposi
+Impose
+ e Run List 
+banco de p
+ginas
+.2026-02-19T16:47:18.131Z2026-02-19T16:47:18.131Z
+e4069311-9fd4-49e3-94fe-3270f12380bc7acab91367fe83a66d6c806f4efb2c02234fa735
+HGerenciamento de Cores: cria
+o de par
+metros para manter ou converter Spots para CMYK.2026-02-19T16:47:18.128Z2026-02-19T16:47:18.128Z
+f96e9076-a27e-46ba-b8b2-4b31de50fd1f7acab91367fe83a66d6c806f4efb2c02234fa735&1XDiscuss
+o sobre notifica
+es de cores especiais 
+Pantone
+ e tomada de decis
+o operacional.2026-02-19T16:47:18.123Z2026-02-19T16:47:18.123Z
+5bf4230a-df15-4bff-862f-4075863b4b617acab91367fe83a66d6c806f4efb2c02234fa735
+dulo de Preflight: uso de padr
+es Standard e perfis de corre
+o autom
+tica.2026-02-19T16:47:18.117Z2026-02-19T16:47:18.117Z
+6ea0d6bc-26a1-4533-9d3f-3e3e0e3a37367acab91367fe83a66d6c806f4efb2c02234fa735
+Nomenclatura de Parameter Sets 
+prefixo SFC
+ e limpeza de par
+metros de f
+brica.2026-02-19T16:47:18.112Z2026-02-19T16:47:18.112Z
+a781b1f7-cd43-427b-b28f-858dd3d26947edaa82351b2bb5ab9415f6
+1241068c-53d9-4507-b1c2-6c3466d61670d18a13283cf4d3b24368f01b8402a31b72e82b73
+Diferencia
+o de produtos e impacto na abertura de cortes.2026-02-19T16:44:01.617Z2026-02-19T16:44:01.617Z
+071c7249-0da9-4dc6-90ed-8f29f61e4a8aed95700a659941e0368d1d7e36936d69311df039
+8Fluxo de exporta
+o de 
+PDF de Chapa
+: Alternativa para bir
+s externos
+68a13b2a-d569-42d8-84a3-0092ba4efff7d18a13283cf4d3b24368f01b8402a31b72e82b73
+Transi
+o de produto lado simples para lado duplo 
+frente e verso
+.2026
+d73d3f75-b621-40ce-8bc3-ad0ed9c3
+2d6a2f4f-88f4-4c6b-a653-dffae1f699387acab91367fe83a66d6c806f4efb2c02234fa735R
+hImport
+ncia de nomes 
+nicos para evitar conflitos de automa
+o no banco de dados.2026-02-19T16:47:18.181Z2026-02-19T16:47:18.181Z
+62ff7d1d-1a11-45c6-b773-8ee2a969aae87acab91367fe83a66d6c806f4efb2c02234fa735M
+Automa
+o via Keywords: como o sistema associa o nome da m
+quina aos par
+metros de sa
+da.2026-02-19T16:47:18.176Z2026-02-19T16:47:18.176Z
+58c56f82-2c3d-4dfd-b57f-12f2b13080dd7acab91367fe83a66d6c806f4efb2c02234fa735G
+Corre
+cnica de orienta
+o de chapa 
+ e largura de m
+dia.2026-02-19T16:47:18.170Z2026-02-19T16:47:18.170Z
+f9f9e183-d01e-4963-b94d-7615764b6f357acab91367fe83a66d6c806f4efb2c02234fa735
+HConfigura
+o da Sa
+Output
+: caminhos de rede para o TIFF e limites de m
+dia de chapa.2026-02-19T16:47:18.163Z2026-02-19T16:47:18.163Z
+e4069311-9fd4-49e3-94fe-3270f12380bc7acab91367fe83a66d6c806f4efb2c02234fa735
+HGerenciamento de Cores: cria
+o de par
+metros para manter ou converter Spots para CMYK.2026-02-19T16:47:18.128Z2026-02-19T16:47:18.128Z
+f96e9076-a27e-46ba-b8b2-4b31de50fd1f7acab91367fe83a66d6c806f4efb2c02234fa735&1XDiscuss
+o sobre notifica
+es de cores especiais 
+Pantone
+ e tomada de decis
+o operacional.2026-02-19T16:47:18.123Z2026-02-19T16:47:18.123Z
+5bf4230a-df15-4bff-862f-4075863b4b617acab91367fe83a66d6c806f4efb2c02234fa735
+dulo de Preflight: uso de padr
+es Standard e perfis de corre
+o autom
+tica.2026-02-19T16:47:18.117Z2026-02-19T16:47:18.117Z
+6ea0d6bc-26a1-4533-9d3f-3e3e0e3a37367acab91367fe83a66d6c806f4efb2c02234fa735
+Nomenclatura de Parameter Sets 
+prefixo SFC
+ e limpeza de par
+metros de f
+brica.2026-02-19T16:47:18.112Z2026-02-19T16:47:18.112Z
+2c87e510-7c64-4cc4-8d36-385df6fecd187acab91367fe83a66d6c806f4efb2c02234fa735B
+Calibra
+o e gerenciamento de cores baseado na norma ISO 12647.2026-02-19T16:47:18.167Z2026-02-19T16:47:18.16
+ee65205e-5093-4fbe-8554-0d6125b761e57acab91367fe83a66d6c806f4efb2c02234fa735
+Ajustes de ret
+cula: liniaturas
+ngulos e tipos de ponto 
+ptico
+.2026-02-19T16:47:18.157Z2026-02-19T16:47:18.157Z
+6b0090e7-7004-4586-8851-be26e4e7395f7acab91367fe83a66d6c806f4efb2c02234fa7355
+Gerenciamento de Cores no RIP: preserva
+o de pretos 100
+ e simula
+o de perfis 
+Fogra
+.2026-02-19T16:47:18.150Z2026-02-19T16:47:18.150Z
+3f38dab7-3113-42a7-a439-5c28f8c4c7817acab91367fe83a66d6c806f4efb2c02234fa73535
+Configura
+o do n
+ Render: par
+metros de Trapping e separa
+o de cores.2026-02-19T16:47:18.144Z2026-02-19T16:47:18.144Z
+5ca0b458-faf4-41f0-9ec3-121ce121d1497acab91367fe83a66d6c806f4efb2c02234fa735/E
+Explica
+o sobre o recurso de 
+Indefinido
+ na imposi
+o para permitir salvar o Job sem montagem final.2026-02-19T16:47:18.141Z2026-02-19T16:47:18.141Z
+4918567c-c4cc-45cc-96d9-b91e705948bd7acab91367fe83a66d6c806f4efb2c02234fa735-
+metros de ajuste de p
+gina: centraliza
+o do PDF na montagem.2026-02-19T16:47:18.135Z2026-02-19T16:47:18.135Z
+47e95df0-5ef6-4567-9e88-e7905be620847acab91367fe83a66d6c806f4efb2c02234fa735
+Configura
+o do n
+ de Imposi
+Impose
+ e Run List 
+banco de p
+ginas
+.2026-02-19T16:47:18.131Z2026-02-19T16:47:18.131Z
+7acab91367fe83a66d6c806f4efb2c02234fa735R
+hImport
+ncia de nomes 
+nicos para evitar conflitos de automa
+o no banco de dados.
+7acab91367fe83a66d6c806f4efb2c02234fa735M
+Automa
+o via Keywords: como o sistema associa o nome da m
+quina aos par
+metros de sa
+7acab91367fe83a66d6c806f4efb2c02234fa735G
+Corre
+cnica de orienta
+o de chapa 
+ e largura de m
+7acab91367fe83a66d6c806f4efb2c02234fa735B
+Calibra
+o e gerenciamento de cores baseado na norma ISO 12647.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+HConfigura
+o da Sa
+Output
+: caminhos de rede para o TIFF e limites de m
+dia de chapa.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+Ajustes de ret
+cula: liniaturas
+ngulos e tipos de ponto 
+ptico
+7acab91367fe83a66d6c806f4efb2c02234fa7355
+Gerenciamento de Cores no RIP: preserva
+o de pretos 100
+ e simula
+o de perfis 
+Fogra
+7acab91367fe83a66d6c806f4efb2c02234fa73535
+Configura
+o do n
+ Render: par
+metros de Trapping e separa
+o de cores.
+7acab91367fe83a66d6c806f4efb2c02234fa735/E
+Explica
+o sobre o recurso de 
+Indefinido
+ na imposi
+o para permitir salvar o Job sem montagem final.
+7acab91367fe83a66d6c806f4efb2c02234fa735-
+metros de ajuste de p
+gina: centraliza
+o do PDF na montagem.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+Configura
+o do n
+ de Imposi
+Impose
+ e Run List 
+banco de p
+ginas
+7acab91367fe83a66d6c806f4efb2c02234fa735
+HGerenciamento de Cores: cria
+o de par
+metros para manter ou converter Spots para CMYK.
+7acab91367fe83a66d6c806f4efb2c02234fa735&1XDiscuss
+o sobre notifica
+es de cores especiais 
+Pantone
+ e tomada de decis
+o operacional.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+dulo de Preflight: uso de padr
+es Standard e perfis de corre
+o autom
+tica.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+Nomenclatura de Parameter Sets 
+prefixo SFC
+ e limpeza de par
+metros de f
+brica.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+Configura
+o do n
+ Normalize: diferen
+as entre perfis com e sem Render 
+7acab91367fe83a66d6c806f4efb2c02234fa735
+Configura
+o do n
+ de Entrada 
+Input
+ e sele
+o de padr
+es de Hot Folder.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+o de um 
+Blank Job
+ para demonstra
+o da montagem de fluxo do zero.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+tica de duplica
+o e modifica
+o de templates a partir de modelos existentes.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+xGerenciamento de Templates padr
+em negrito
+ e facilita
+o para o operador.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+Organiza
+o de modelos: cria
+o de categorias de templates para Offset e Digital.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+Explica
+o sobre reprocessamento de l
+minas e gera
+o autom
+tica de CIP3 
+Ink Drive
+2cfb7f6679355bd01d586bca3687f5376fd9c50b.
+Normaliza
+Normalize
+: Convers
+o de PDFs e verifica
+o de integridade.
+2ef130f7p
+2cfb7f6679355bd01d586bca3687f5376fd9c50bw
+XDiferen
+a entre prova digital de layout e prova de contrato.
+2cfb7f6679355bd01d586bca3687f5376fd9c50b
+Gerenciamento de Sa
+da: Configura
+o de dispositivos CTPc
+d18a13283cf4d3b24368f01b8402a31b72e82b73 A
+gica de encaixe por quantidade no Auto-Impose.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Discuss
+o sobre o uso do Auto-Impose para materiais planos 
+Flatwork
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Processo de atualiza
+o de conte
+do de produ
+s edi
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Transi
+o de produto lado simples para lado duplo 
+frente e verso
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+S Repeti
+o de imposi
+o em partes compat
+veis.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+o e duplica
+o de pe
+as e l
+minas em um produto 
+nico.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+HEspa
+amento eny
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+xComparativo visual entre arquivos originais e resultados rasterizados
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Extra
+o de p
+ginas espec
+ficas via Acrobat para corre
+o pontual.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Discuss
+o sobre o tempo de processamento ao converter arquivos em curvas.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Identifica
+o e intera
+o com o 
+bonequinho azul
+notifica
+o fatais
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Diferen
+a entre Normalize 
+Distiller
+ e Preflight no fluxo de trabalho.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Uso pr
+tico de Hot Tickets para converter PDF em curvas e cinza.
+7acab91367fe83a66d6c806f4efb2c02234fa735M
+Automa
+o via Keywords: como o sistema associa o nome da m
+quina aos par
+metros de sa
+7acab91367fe83a66d6c806f4efb2c02234fa735G
+Corre
+cnica de orienta
+o de chapa 
+ e largura de m
+7acab91367fe83a66d6c806f4efb2c02234fa735B
+Calibra
+o e gerenciamento de cores baseado na norma ISO 12647.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+HConfigura
+o da Sa
+Output
+: caminhos de rede para o TIFF e limites de m
+dia de chapa.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+Ajustes de ret
+cula: liniaturas
+ngulos e tipos de ponto 
+ptico
+7acab91367fe83a66d6c806f4efb2c02234fa7355
+Gerenciamento de Cores no RIP: preserva
+o de pretos 100
+ e simula
+o de perfis 
+Fogra
+d18a13283cf4d3b24368f01b8402a31b72e82b73Q
+Configura
+o de produtos compensados por gramatura.
+7acab91367fe83a66d6c806f4efb2c02234fa735R
+hImport
+ncia de nomes 
+nicos para evitar conflitos de automa
+o no banco de dados.
+7acab91367fe83a66d6c806f4efb2c02234fa73535
+Configura
+o do n
+ Render: par
+metros de Trapping e separa
+o de cores.
+7acab91367fe83a66d6c806f4efb2c02234fa735/E
+Explica
+o sobre o recurso de 
+Indefinido
+ na imposi
+o para permitir salvar o Job sem montagem final.
+7acab91367fe83a66d6c806f4efb2c02234fa735-
+metros de ajuste de p
+gina: centraliza
+o do PDF na montagem.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+Configura
+o do n
+ de Imposi
+Impose
+ e Run List 
+banco de p
+ginas
+7acab91367fe83a66d6c806f4efb2c02234fa735
+HGerenciamento de Cores: cria
+o de par
+metros para manter ou converter Spots para CMYK.
+7acab91367fe83a66d6c806f4efb2c02234fa735&1XDiscus
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Estrat
+gias de convers
+o para PB 
+Preto e Branco
+ no Render vs. Preflight.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Gerenciamento de cores: Convers
+o de RGB para Preto e perfis ISO.
+d18a13283cf4d3b24368f01b8402a31b72e82b73W
+Gerenciador de dobras e prioriza
+o de esquemas de dobra.
+1644e133-a303-4c4b-9a7d-01379611a0f5426bd299e5481ca4bb4e433e74ac9b3cc96092f9p
+tica de posicionamento de barra de cores e ajuste para
+1644e133-a303-4c4b-9a7d-01379611a0f5a6382891f571df0f351b893f4f60f7e6a2a80f93p
+tica de posicionamento de barra de cores e ajuste para acompanhar varia
+es de papel.2026-02-19T16:20:10.102Z2026-02-19T16:20:10.102Z
+9cb33073-5273-4b1e-aac5-aae09c6600aca6382891f571df0f351b893f4f60f7e6a2a80f93g
+gica de Ancoragem: Conceito de bordas e lados para posicionamento din
+mico de marcas.2026-02-19T16:20:10.097Z2026-02-19T16:20:10.097Z
+529f0cb7-1f95-46fd-bf7e-8320af75c882a6382891f571df0f351b893f4f60f7e6a2a80f93f
+PPersona
+44bd039a-db54-467f-a074-5c19eddccf978a8c6056b4601c12e1475f670782217e187d51c78
+Configura
+o de fluxos de exporta
+o autom
+tica para pastas espec
+ficas 
+Export Root
+.2026-02-19T16:25:22.243Z2026-02-19T16:25:22.243Z
+a3486490-92b6-4699-9ed4-a39ec8b15dce8a8c6056b4601c12e1475f670782217e187d51c74
+Uso da ferramenta Bleed Creator para criar sangria artificial via espelhamento.2026-02-19T16:25:22.2
+37Z2026-02-19T16:25:22.237Z
+2d2491bb-c822-4bb0-9e85-1e88e8daf80c8a8c6056b4601c12e1475f670782217e187d51c7
+lise pr
+tica de relat
+rios de Preflight e ci
+ncia de erros no sistema.2026-02-19T16:25:22.232Z2026-02-19T16:25:22.232Z
+cd64523b-c7ad-4cae-bfe3-cfa8578d4e7e8a8c6056b4601c12e1475f670782217e187d51c7
+Conceito de fluxo de Export: Exporta
+o de PDFs normalizados antes da grava
+o.2026-02-19T16:25:22.227Z2026-02-19T16:25:22.227Z
+640141b9-bd5c-4fbe-914f-c03aafa9ea988a8c6056b4601c12e1475f670782217e187d51c7
+Verifica
+o de sangria
+ resolu
+nimas e qualidade de compacta
+o JPEG.2026-02-19T16:25:22.221Z2026-02-19T16:25:22.221Z
+1f1471d6-ab48-4539-a2f2-72041bd8bd518a8c6056b4601c12e1475f670782217e187d51c7
+O8Configura
+o de par
+metros de Preflight: Defini
+o de erros 
+Failure
+ vs. avisos 
+Warning
+.2026-02-19T16:25:22.216Z2026-02-19T16:25:22.216Z
+f41ea89f-91fe-4357-8ea5-098d37394be58a8c6056b4601c12e1475f670782217e187d51c7
+Discuss
+o sobre transpar
+ncias 
+normais
+ vs. modos de mesclagem complexos 
+Multiply
+ Luminosity
+.2026-02-19T16:25:22.211Z2026-02-19T16:25:22.211Z
+1de44698-afad-4516-8243-1366f4399c528a8c6056b4601c12e1475f670782217e187d51c7
+es de corre
+o autom
+tica: Remo
+o de perfis ICC e achatamento de transpar
+ncias.2026-02-19T16:25:22.202Z2026-02-19T16:25:22.202Z
+04ecc1a5-c9da-4aa8-a58d-1b7304ed3f138a8c6056b4601c12e1475f670782217e187d51c7
+Diferen
+cnicas entre arquivos PDFX1A 
+achatado
+ e PDFX4 
+transpar
+ncias e RGB
+.2026-02-19T16:25:22.197Z2026-02-19T16:25:22.197Z
+3ab8ff28-d5ed-4706-8866-290b49eae2598a8c6056b4601c12e1475f670782217e187d51c7
+Tipos de PDF na ind
+stria 
+ e suas permiss
+es de transpar
+ncia e cores.2026-02-19T16:25:22.191Z2026-02-19T16:25:22.191Z
+d3827b89-e166-44f9-9606-f7bb00bf3cff8a8c6056b4601c12e1475f670782217e187d51c7
+pIntrodu
+o ao m
+dulo de Preflight: Perfis de verifica
+o e listas de a
+es.2026-02-19T16:25:22.187Z2026-02-19T16:25:22.187Z
+ac918d1a-7038-4431-ae77-12972a7eb6708a8c6056b4601c12e1475f670782217e187d51c7
+hCria
+o de padr
+es de deslocamento de pin
+ para uso no Autoimpose.2026-02-19T16:25:22.182Z2026-02-19T16:25:22.182Z
+788aaf42-a19a-4248-bb7d-8c6c3007f3208a8c6056b4601c12e1475f670782217e187d51c7u0Ajustes de posicioname
+nto da montagem e deslocamento de pin
+a no Inspector.2026-02-19T16:25:22.176Z2026-02-20T16:30:07.494Zteste 1
+fbc7c48c-2378-4ce2-bef4-a2f1700bd36ca6382891f571df0f351b893f4f60f7e6a2a80f93
+8Ajustes finais de pin
+a vari
+vel e compensa
+o de folha para grava
+o de chapas.2026-02-19T16:20:10.123Z2026-02-19T16:20:10.123Z
+788aaf42-a19a-4248-bb7d-8c6c3007f3208a8c6056b4601c12e1475f670782217e187d51c7u0Ajustes de posicioname
+nto da montagem e deslocamento de pin
+a no Inspector.2026-02-19T16:25:22.176Z2026-02-20T16:30:07.494Zteste 1
+44bd039a-db54-467f-a074-5c19eddccf978a8c6056b4601c12e1475f670782217e187d51c78
+Configura
+o de fluxos de exporta
+o autom
+tica para pastas espec
+ficas 
+Export Root
+.2026-02-19T16:25:22.243Z2026-02-19T16:25:22.243Z
+a3486490-92b6-4699-9ed4-a39ec8b15dce8a8c6056b4601c12e1475f670782217e187d51c74
+Uso da ferramenta Bleed Creator para criar sangria artificial via espelhamento.2026-02-19T16:25:22.2
+37Z2026-02-19T16:25:22.237Z
+2d2491bb-c822-4bb0-9e85-1e88e8daf80c8a8c6056b4601c12e1475f670782217e187d51c7
+lise pr
+tica de relat
+rios de Preflight e ci
+ncia de erros no sistema.2026-02-19T16:25:22.232Z2026-02-19T16:25:22.232Z
+cd64523b-c7ad-4cae-bfe3-cfa8578d4e7e8a8c6056b4601c12e1475f670782217e187d51c7
+Conceito de fluxo de Export: Exporta
+o de PDFs normalizados antes da grava
+o.2026-02-19T16:25:22.227Z2026-02-19T16:25:22.227Z
+640141b9-bd5c-4fbe-914f-c03aafa9ea988a8c6056b4601c12e1475f670782217e187d51c7
+Verifica
+o de sangria
+ resolu
+nimas e qualidade de compacta
+o JPEG.2026-02-19T16:25:22.221Z2026-02-19T16:25:22.221Z
+1f1471d6-ab48-4539-a2f2-72041bd8bd518a8c6056b4601c12e1475f670782217e187d51c7
+O8Configura
+o de par
+metros de Preflight: Defini
+o de erros 
+Failure
+ vs. avisos 
+Warning
+.2026-02-19T16:25:22.216Z2026-02-19T16:25:22.216Z
+f41ea89f-91fe-4357-8ea5-098d37394be58a8c6056b4601c12e1475f670782217e187d51c7
+Discuss
+o sobre transpar
+ncias 
+normais
+ vs. modos de mesclagem complexos 
+Multiply
+ Luminosity
+.2026-02-19T16:25:22.211Z2026-02-19T16:25:22.211Z
+1de44698-afad-4516-8243-1366f4399c528a8c6056b4601c12e1475f670782217e187d51c7
+es de corre
+o autom
+tica: Remo
+o de perfis ICC e achatamento de transpar
+ncias.2026-02-19T16:25:22.202Z2026-02-19T16:25:22.202Z
+04ecc1a5-c9da-4aa8-a58d-1b7304ed3f138a8c6056b4601c12e1475f670782217e187d51c7
+Diferen
+cnicas entre arquivos PDFX1A 
+achatado
+ e PDFX4 
+transpar
+ncias e RGB
+.2026-02-19T16:25:22.197Z2026-02-19T16:25:22.197Z
+3ab8ff28-d5ed-4706-8866-290b49eae2598a8c6056b4601c12e1475f670782217e187d51c7
+Tipos de PDF na ind
+stria 
+ e suas permiss
+es de transpar
+ncia e cores.2026-02-19T16:25:22.191Z2026-02-19T16:25:22.191Z
+d3827b89-e166-44f9-9606-f7bb00bf3cff8a8c6056b4601c12e1475f670782217e187d51c7
+pIntrodu
+o ao m
+dulo de Preflight: Perfis de verifica
+o e listas de a
+es.2026-02-19T16:25:22.187Z2026-02-19T16:25:22.187Z
+ac918d1a-7038-4431-ae77-12972a7eb6708a8c6056b4601c12e1475f670782217e187d51c7
+hCria
+o de padr
+es de deslocamento de pin
+ para uso no Autoimpose.2026-02-19T16:25:22.182Z2026-02-19T16:25:22.182Z
+fbc7c48c-2378-4ce2-bef4-a2f1700bd36ca6382891f571df0f351b893f4f60f7e6a2a80f93
+8Ajustes finais de pin
+a vari
+vel e compensa
+o de folha para grava
+o de chapas.2026-02-19T16:20:10.123Z2026-02-19T16:20:10.123Z
+feb8c6c6-6e24-44c5-af82-23f892d3709fa6382891f571df0f351b893f4f60f7e6a2a80f93
+Estudo de Caso Final: Montagem de miolo 
+ginas
+ com capa integrada no mesmo ticket.2026-02-19T16:20:10.117Z2026-02-19T16:20:10.117Z
+2bd12dea-0476-4c38-994e-d6f883baed4ea6382891f571df0f351b893f4f60f7e6a2a80f93u
+Configura
+o do 
+Margeador
+marca lateral/sideray
+ e ancoragem no limite do papel.2026-02-19T16:20:10.111Z2026-02-19T16:20:10.111Z
+916680dd-fc02-4476-ad49-fff09ad146ffa6382891f571df0f351b893f4f60f7e6a2a80f93s
+Gravador de Marcas: Regras de automa
+marcas fixas vs. manuais por m
+quina
+.2026-02-19T16:20:10.106Z2026-02-19T16:20:10.106Z
+3d9ea22a6714555545b1ea2c4af136b2ffc9e5ac
+Discuss
+o sobre localiza
+o de pastas de arquivos e reprocessamento de TIFFs.
+4541a8d7a77067664d35b56c468b111c2919c175
+o de Templates: organiza
+08ef1fb5b80b649d7e470ccde7b53c5b00c403d6Apogee/2026 Mes02 03 14H38 - Apogee - Aula Sem3 2Dia M.mp4mp
+42026 Mes02 03 14H38   Apogee   Aula Sem3 2Dia MDx
+s2026-02-14T15:02:03.656Z2026-02-20T15:47:16.148Z4a621175c238931b4410d8b520b21c4a5a6cb04d-1771527106
+967.png
+4c4fcd8c429c1d998b409e5e82838efacfbd7716Apogee/2026 Mes02 03 14H34 - Apogee - Aula Sem3 2Dia M.mp4mp
+42026 Mes02 03 14H34   Apogee   Aula Sem3 2Dia M
+Z2026-02-14T14:25:33.893Z2026-02-20T15:47:16.148Z4a621175c238931b4410d8b520b21c4a5a6cb04d-1771527106
+967.png
+71a04ae879744eb2cef59eb7507060ad2ea4605cApogee/2026 Mes02 02 15H59 - Apogee - Aula Sem3 1Dia T.mp4mp
+42026 Mes02 02 15H59   Apogee   Aula Sem3 1Dia TR
+2026-02-14T14:09:28.616Z2026-02-20T15:47:16.148Z4a621175c238931b4410d8b520b21c4a5a6cb04d-17715271069
+67.png
+9ca4172c461df1503f2c4309296c02b8ba39ad90Apogee/2026 Mes02 02 14H32 - Apogee - Aula Sem3 1Dia T.mp4mp
+42026 Mes02 02 14H32   Apogee   Aula Sem3 1Dia TKA
+M2026-02-14T13:57:01.166Z2026-02-20T15:47:16.148Z4a621175c238931b4410d8b520b21c4a5a6cb04d-1771527106
+967.png
+88ecf60a66a700ab3a0b9b797407ebbd202e72faApogee/2026 Mes02 02 14H23 - Apogee - Aula Sem3 1Dia T.mp4mp
+42026 Mes02 02 14H23   Apogee   Aula Sem3 1Dia T
+2026-02-14T13:55:52.978Z2026-02-20T15:47:16.148Z4a621175c238931b4410d8b520b21c4a5a6cb04d-17715271069
+67.png
+fa9b06a4dbe1ab921829bbc7d1444317fd145fabApogee/2025 Mes12 05 10H00 - Configs 
+Felipe
+.mp4mp42025 Mes12 05 10H00   Configs 
+Felipe
+2026-02-14T13:29:11.889Z2026-02-20T15:47:16.148Z4a621175c238931b4410d8b520b21c4a5a6cb04d-17715271069
+67.png
+067492ce7a1c01154c4146614f04b8e2813dedd7Apogee/2025 Mes11 27 14H00 - Apogee - Aula Sem2 4Dia T.mp4mp
+42025 Mes11 27 14H00   Apogee   Aula Sem2 4Dia T
+2026-02-14T12:08:37.786Z2026-02-20T15:47:16.148Z4a621175c238931b4410d8b520b21c4a5a6cb04d-17715271069
+67.png
+54d5d47df70ea490dcd29a851e6ca6e9473e7860Apogee/2025 Mes11 27 09H00 - Apogee - Aula Sem2 4Dia M.mp4mp
+42025 Mes11 27 09H00   Apogee   Aula Sem2 4Dia M
+2026-02-14T11:01:50.601Z2026-02-20T15:47:16.148Z4a621175c238931b4410d8b520b21c4a5a6cb04d-17715271069
+67.png
+f40589d6a4c8bc462bd28843f97f54c6cb01c0e1Apogee/2025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia T.mp4mp
+42025 Mes11 26 09H00   Apogee   Aula Sem2 3Dia T
+O2026-02-14T09:54:08.692Z2026-02-20T15:47:16.148Z4a621175c238931b4410d8b520b21c4a5a6cb04d-1771527106
+967.png
+dc77dbd84573afbf9864de6be0a4623841000f99Apogee/2025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia M2.mp4m
+p42025 Mes11 26 09H00   Apogee   Aula Sem2 3Dia M2
+2026-02-14T09:47:14.247Z2026-02-20T15:47:16.148Z4a621175c238931b4410d8b520b21c4a5a6cb04d-17715271069
+67.png
+7acab91367fe83a66d6c806f4efb2c02234fa735Apogee/2025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia M1.mp4m
+p4Apogee - Aula Sem2 3Dia M1 2025 Mes11 26 09H00Vr
+2026-02-14T09:19:43.939Z2026-02-20T15:47:16.148ZEsta aula do treinamento t
+cnico do sistema Apogee 
+Semana 2
+ Dia 3 - Manh
+ focou na padroniza
+o e personaliza
+o de Templates 
+Modelos
+ e Parameter Sets 
+Conjuntos de Par
+metros
+ para otimizar o fluxo de trabalho da empresa. O conte
+do detalhou como organizar modelos por categorias 
+Offset e Digital
+ a import
+ncia de definir um template padr
+o e como construir um fluxo de processamento do zero
+ passando pelos n
+s de Normalize
+ Preflight
+ Imposi
+o e Renderiza
+o. Um ponto central da discuss
+o foi a automa
+o via Keywords 
+Palavras-chave
+ que permite ao sistema associar automaticamente as configura
+es de sa
+chapa
+cula e curvas de calibra
+ ao nome da m
+quina selecionada pelo operador.4a621175c238931b4410d8b520b21c4a5a6cb04d-1771527106967.png
+3fbfa00f-5f21-4174-8522-3c320672e3bf510c84dbcc0e46b9e4e9bd633822e2f55ea28842
+Normas ISO e Vers
+es de PDF/X 
+ X-4 e o novo X-6
+.2026-02-1
+3fbfa00f-5f21-4174-8522-3c320672e3bfc2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Normas ISO e Vers
+es de PDF/X 
+ X-4 e o novo X-6
+.2026-02-19T16:35:08.005Z2026-02-19T16:35:08.005Z
+416dcdd2-8e6b-4b0d-b713-7ced45a091dec2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+es da ind
+stria e o papel do Ghent Workgroup 
+.2026-02-19T16:35:07.997Z2026-02-19T16:35:07.997Z
+c2b7da0e-e65d-44f8-9d85-bbadb97b9fc6c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+8Recursos de verifica
+o e gerenciamento de cores 
+Preflight ATP
+.2026-02-19T16:35:07.991Z2026-02-19T16:35:07.991Z
+18093385-1f32-4f6e-b252-0866f08c1025c2076d72e85f4a9d0817b9e0a0d38a601c408bbe:
+Introdu
+ Normaliza
+o de PDF e Preflight.2026-02-19T16:35:07.987Z2026-02-19T16:35:07.987Z
+449bb9d5-d0ca-41bb-b2ae-acd42baf62b28a8c6056b4601c12e1475f670782217e187d51c7
+UXUso de vari
+veis de sistema 
+ Nome do Trabalho
+ Formato do Papel
+ nas marcas da chapa.2026-02-19T16:25:22.302Z2026-02-19T16:25:22.302Z
+e5b90bca-439f-415a-b04f-a50411e104018a8c6056b4601c12e1475f670782217e187d51c7
+gica de ancoragem din
+mica de marcas em rela
+s bordas da chapa.2026-02-19T16:25:22.298Z2026-02-19T16:25:22.298Z
+e7d103f5-ae75-431f-9ca7-3a2eb6d7e4fd8a8c6056b4601c12e1475f670782217e187d51c7
+Personaliza
+o de Marcas: Importa
+o de logotipos e uso do Gravador de Marcas.2026-02-19T16:25:22.293Z2026-02-19T16:25:22.293Z
+69796325-37c2-43d8-a997-76f7507148e38a8c6056b4601c12e1475f670782217e187d51c7x
+Configura
+o de m
+ltiplas sa
+das: CTP e Prova Digital rasterizada 
+PDF Proofer
+.2026-02-19T16:25:22.288Z2026-02-19T16:25:22.288Z
+29c1032a-a2c9-462e-b599-b527d514bf868a8c6056b4601c12e1475f670782217e187d51c7tMpInclus
+o de encartes e marcadores de p
+gina no fluxo editorial.2026-02-19T16:25:22.282Z2026-02-19T16:25:22.282Z
+ac04268f-9525-4d8f-9067-9068a1113b188a8c6056b4601c12e1475f670782217e187d51c7lV
+Multi-produtos: Rodar capas de dois materiais diferentes na mesma montagem/chapa.2026-02-19T16:25:22
+.277Z2026-02-19T16:25:22.277Z
+14b33e38-eaae-42b2-b8aa-115a8e68146f8a8c6056b4601c12e1475f670782217e187d51c7g
+Recurso para ajustar automaticamente o tamanho da p
+gina da imposi
+o ao PDF do cliente.2026-02-19T16:25:22.272Z2026-02-19T16:25:22.272Z
+d771bdf2-62c2-400f-bba9-5d2aa3b1cfd58a8c6056b4601c12e1475f670782217e187d51c7dW
+o de capas com abas/orelhas e ajuste autom
+tico de pagina
+o.2026-02-19T16:25:22.269Z2026-02-19T16:25:22.269Z
+349a936d-5d60-4e4a-9e11-2123fac5e3ff8a8c6056b4601c12e1475f670782217e187d51c7aFXConfigura
+o de lombada 
+manual vs. autom
+ginas casadas.2026-02-19T16:25:22.265Z2026-02-19T16:25:22.265Z
+1e134291-5ed4-4f65-a59b-17aa71e451ce8a8c6056b4601c12e1475f670782217e187d51c7
+Editorial Avan
+ado: Adi
+o de capas em materiais encadernados.2026-02-19T16:25:22.262Z2026-02-19T16:25:22.262Z
+a91e8021-ae03-4710-b622-03bccad5929d8a8c6056b4601c12e1475f670782217e187d51c7
+Ajustes individuais de ret
+ trapping e convers
+o de cores no fluxo misto.2026-02-19T16:25:22.258Z2026-02-19T16:25:22.258Z
+daf5fb79-a061-4823-8639-5b1263cc6a048a8c6056b4601c12e1475f670782217e187d51c7W
+hFluxo Misto: Gerenciamento de cadernos que saem em m
+quinas diferentes no mesmo trabalho.2026-02-19T16:25:22.255Z2026-02-19T16:25:22.255Z
+865499a1-6837-4b76-b66a-857a6ca5458b8a8c6056b4601c12e1475f670782217e187d51c7J8
+Impacto do Output Intent 
+Fogra 39
+ etc.
+ na visualiza
+o e fidelidade de cores do PDF.2026-02-19T16:25:22.251Z2026-02-19T16:25:22.251Z
+ca602ec5-d938-471b-85d7-a6afa5068cc38a8c6056b4601c12e1475f670782217e187d51c7F
+Ferramenta Resolve Spreads: Corte autom
+tico de p
+ginas duplas em p
+ginas individuais.2026-02-19T16:25:22.247Z2026-02-19T16:25:22.247Z
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e808Y
+edaa82351b2bb5ab9415f6c432b6f53641c5e808U
+edaa82351b2bb5ab9415f6c432b6f53641c5e808S
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73W
+d18a13283cf4d3b24368f01b8402a31b72e82b73Q
+d18a13283cf4d3b24368f01b8402a31b72e82b73NC
+d18a13283cf4d3b24368f01b8402a31b72e82b73L
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b7386
+d18a13283cf4d3b24368f01b8402a31b72e82b73.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73&P
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73 A
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+7acab91367fe83a66d6c806f4efb2c02234fa735R
+7acab91367fe83a66d6c806f4efb2c02234fa735M
+7acab91367fe83a66d6c806f4efb2c02234fa735G
+7acab91367fe83a66d6c806f4efb2c02234fa735B
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa7355
+7acab91367fe83a66d6c806f4efb2c02234fa73535
+7acab91367fe83a66d6c806f4efb2c02234fa735/E
+7acab91367fe83a66d6c806f4efb2c02234fa735-
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735&1X
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17cQL
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17cF
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17c:
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17c7
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17c
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17c
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17c
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17c
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17c
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17c
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17c
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17c
+7acab91367fe83a66d6c806f4efb2c02234fa735
+7acab91367fe83a66d6c806f4efb2c02234fa735
+8a8c6056b4601c12e1475f670782217e187d51c7dW
+8a8c6056b4601c12e1475f670782217e187d51c7aFXP
+8a8c6056b4601c12e1475f670782217e187d51c7
+8a8c6056b4601c12e1475f670782217e187d51c7
+8a8c6056b4601c12e1475f670782217e187d51c7W
+8a8c6056b4601c12e1475f670782217e187d51c7J8
+8a8c6056b4601c12e1475f670782217e187d51c7F
+8a8c6056b4601c12e1475f670782217e187d51c78
+8a8c6056b4601c12e1475f670782217e187d51c74
+8a8c6056b4601c12e1475f670782217e187d51c7
+8a8c6056b4601c12e1475f670782217e187d51c7
+8a8c6056b4601c12e1475f670782217e187d51c7
+8a8c6056b4601c12e1475f670782217e187d51c7
+8a8c6056b4601c12e1475f670782217e187d51c7
+8a8c6056b4601c12e1475f670782217e187d51c7
+8a8c6056b4601c12e1475f670782217e187d51c7
+8a8c6056b4601c12e1475f670782217e187d51c7
+8a8c6056b4601c12e1475f670782217e187d51c7
+8a8c6056b4601c12e1475f670782217e187d51c7
+8a8c6056b4601c12e1475f670782217e187d51c7u0
+7acab91367fe83a66d6c806f4efb2c02234fa735R
+7acab91367fe83a66d6c806f4efb2c02234fa735B
+9afce3ff75e744a418ab5a095838fe9ead6e0967
+9afce3ff75e744a418ab5a095838fe9ead6e0967
+9afce3ff75e744a418ab5a095838fe9ead6e0967
+9afce3ff75e744a418ab5a095838fe9ead6e0967
+9afce3ff75e744a418ab5a095838fe9ead6e0967
+9afce3ff75e744a418ab5a095838fe9ead6e0967
+9afce3ff75e744a418ab5a095838fe9ead6e0967
+9afce3ff75e744a418ab5a095838fe9ead6e0967
+9afce31
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e808Y
+edaa82351b2bb5ab9415f6c432b6f53641c5e808U
+edaa82351b2bb5ab9415f6c432b6f53641c5e808S
+edaa82351b2bb5ab9415f6c432b6f53641c5e808L
+edaa82351b2bb5ab9415f6c432b6f53641c5e808K
+edaa82351b2bb5ab9415f6c432b6f53641c5e808J8
+edaa82351b2bb5ab9415f6c432b6f53641c5e808Gap
+edaa82351b2bb5ab9415f6c432b6f53641c5e808E
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73W
+d18a13283cf4d3b24368f01b8402a31b72e82b73Q
+d18a13283cf4d3b24368f01b8402a31b72e82b73NC
+d18a13283cf4d3b24368f01b8402a31b72e82b73L
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b7386
+d18a13283cf4d3b24368f01b8402a31b72e82b73.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73&P
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73 A
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+edaa82351b2bb5ab9415f6c432b6f53641c5e8087
+edaa82351b2bb5ab9415f6c432b6f53641c5e8083l
+edaa82351b2bb5ab9415f6c432b6f53641c5e8082
+edaa82351b2bb5ab9415f6c432b6f53641c5e808/5
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d8fc87fe-74c0-4806-a1e2-665fdf3fb044510c84dbcc0e46b9e4e9bd633822e2f55ea28842CZ0C
+lculo autom
+tico de largura de lombada baseada em gramatura.2026-02-19T16:3
+d8fc87fe-74c0-4806-a1e2-665fdf3fb044c2076d72e85f4a9d0817b9e0a0d38a601c408bbeCZ0C
+lculo autom
+tico de largura de lombada baseada em gramatura.2026-02-19T16:35:08.123Z2026-02-19T16:35:08.123Z
+384b8ab9-8daa-4bcf-8484-046646a7cf08c2076d72e85f4a9d0817b9e0a0d38a601c408bbe5
+Configura
+o de lombada
+ orelhas 
+flaps
+ginas casadas.2026-02-19T16:35:08.116Z2026-02-19T16:35:08.116Z
+3f9aa9a6-d41b-42a8-8ffb-201fab6aeae1c2076d72e85f4a9d0817b9e0a0d38a601c408bbe5
+xEditorial Avan
+ado: Adi
+o de capas a produtos encadernados.2026-02-19T16:35:08.111Z2026-02-19T16:35:08.111Z
+8c653964-bdc3-4596-b629-f5ac0c798e94c2076d72e85f4a9d0817b9e0a0d38a601c408bbe/p
+metros individuais de ret
+cula e sa
+da no fluxo misto.2026-02-19T16:35:08.104Z2026-02-19T16:35:08.104Z
+aa0bf2e6-2578-413b-868c-f56ee16df31fc2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+PFluxo Misto: Gerenciamento de m
+ltiplas m
+quinas no mesmo trabalho.2026-02-19T16:35:08.090Z2026-02-19T16:35:08.090Z
+3e323665-91a0-4173-b8fa-f741aa23e945c2076d72e85f4a9d0817b9e0a0d38a601c408bbe&L
+Convers
+o para Preto e Branco diretamente na Renderiza
+Render
+.2026-02-19T16:35:08.075Z2026-02-19T16:35:08.075Z
+e6953695-890e-400e-9634-dd9292ac3747c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+nPConfigura
+o de fluxo: Parar para an
+lise vs. Somente Alertar.2026-02-19T16:35:08.071Z2026-02-19T16:35:08.071Z
+5841cea2-8bde-40e1-8ca1-8570ac129626c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Divis
+o de p
+ginas duplas ou espelhadas 
+Resolve Spreads
+.2026-02-19T16:35:08.067Z2026-02-19T16:35:08.067Z
+68415af2-b47a-4aa0-8682-e7d08cbedbd1c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Convers
+o autom
+tica para Tons de Cinza 
+Greyscale
+.2026-02-19T16:35:08.062Z2026-02-19T16:35:08.062Z
+8b5b9732-4d71-4cec-a68b-169348c16b53c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+o autom
+tica de sangria espelhada 
+Bleed Creator
+.2026-02-19T16:35:08.058Z2026-02-19T16:35:08.058Z
+f3bd5f09-b2b2-4524-8dca-39b2211a5856c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Convers
+o de textos em curvas 
+Outlines
+ via Modelo R
+pido.2026-02-19T16:35:08.053Z2026-02-19T16:35:08.053Z
+d7d49954-6ed4-46e3-8275-a7f0b08b3048c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+hUso de Modelos R
+pidos para exporta
+o e convers
+o de arquivos.2026-02-19T16:35:08.047Z2026-02-19T16:35:08.047Z
+690eee05-e496-47d8-b4ae-3cac3d19466ac2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+0Interpreta
+o de relat
+rios de Preflight 
+Avisos vs. Erros
+.2026-02-19T16:35:08.041Z2026-02-19T16:35:08.041Z
+8a5edd8a-e356-42fe-8773-31bddb776bb6c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+PVerifica
+o de fontes
+ contornos cruzados e problemas de renderiza
+o.2026-02-19T16:35:08.037Z2026-02-19T16:35:08.037Z
+0f7e621b-1f23-43b6-92cb-8adb7964fd65c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+RGB Device vs. Perfil ICC incorporado 
+Efeito Gray-out
+.2026-02-19T16:35:08.030Z2026-02-19T16:35:08.030Z
+6a700035-8533-4e3f-a58e-773a45114a05c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Auto-ajuste de Trim Box e identifica
+o de sangria.2026-02-19T16:35:08.022Z2026-02-19T16:35:08.022Z
+694c7843-0593-4022-be32-0f8fe990be00c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Configura
+o de par
+metros de Preflight por categoria.2026-02-19T16:35:08.019Z2026-02-19T16:35:08.019Z
+dc13df6f-059b-4ef6-8d02-62d125caa076c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+es de corre
+o autom
+tica 
+Achatamento
+ CMYK
+ Remo
+o de ICC
+.2026-02-19T16:35:08.015Z2026-02-19T16:35:08.015Z
+85ac309b-67cd-4d88-97ce-d5a2f8218602c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+XDiferen
+cnicas: Transpar
+ncia e RGB em arquivos PDF/X.2026-02-19T16:35:08.009Z2026-02-19T16:35:08.009Z
+ffcb1ead-9ac9-414e-a12b-8725c641044b
+ff5d90d2-f6a1-43d2-8c89-6191a03327a6
+fdc67b3e-57f0-4047-9a31-ff6d3321adce
+f9f9e183-d01e-4963-b94d-7615764b6f35
+f96e9076-a27e-46ba-b8b2-4b31de50fd1f
+f7986d27-ab44-4f4c-840a-0fb1c383896d
+f4680d21-0ba2-4bea-9a3b-42541742df15
+eecff83b-6407-40fb-9b03-c5356c7d64ac
+ee65205e-5093-4fbe-8554-0d6125b761e5
+e4069311-9fd4-49e3-94fe-3270f12380bc
+de10f737-85eb-4200-973c-b975b7d25b70
+d73d3f75-b621-40ce-8bc3-ad0ed9c3aff5
+d3348d9c-0901-40ca-b6bf-2bdf84489e3b
+cf89c0f2-440b-4603-8cc9-6a13d7c5f68b
+cc8dbd11-720b-4f42-9ae9-ad54b7e47701
+c8aab469-8744-4494-ac36-2cf04c246dd0
+c569ca7a-9b00-4083-a655-1291aad31a24
+c2dccf9e-dde0-4f7f-b85b-3004ba0d44ce
+c198ae0e-1b9d-4b88-aade-d5ddf9cde6f7
+bf970680-cf21-4633-921e-9ea46f455708
+bf6b65f6-8425-4a0c-8301-56a5093a70a8
+bf26d350-b0d2-4f2f-b88f-4f4f1814e331
+bcb46987-3c01-449c-a918-e127773ee712
+bcb22139-ef1e-4fa8-95d0-f8f0fd379a35
+b86bdeb0-5eea-4e18-84c5-aea24db08101
+b182235d-c974-445c-909a-14c9f35d8862
+afae2549-5c31-4ac5-93f4-e441cf29b410
+ab57d34b-9830-4856-b4df-24869404ac7b
+9a684733-7458-4338-9dde-1669b525d9c5
+972772b9-19b1-4c0f-b791-71a2ffc21705
+880b197e-e85f-4ebf-84c5-eec41b6f4baf
+85e30681-6ace-4fdc-8ed9-3cb975b12dfa
+848fd060-9849-4c7b-b518-ba355b051fef
+82fa0f72-1d78-48b3-9884-c99a1b2a244d
+7f3558c0-de75-4e2f-acb4-31d4960f28c7
+7752b0be-35dd-4cc3-8921-fe641c585ffb
+6ea0d6bc-26a1-4533-9d3f-3e3e0e3a3736
+6b0090e7-7004-4586-8851-be26e4e7395f
+68a13b2a-d569-42d8-84a3-0092ba4efff7
+62ff7d1d-1a11-45c6-b773-8ee2a969aae8
+5ca0b458-faf4-41f0-9ec3-121ce121d149
+5bf4230a-df15-4bff-862f-4075863b4b61
+5982710d-81d2-4287-b5be-ebdc8b7f89b8
+58c56f82-2c3d-4dfd-b57f-12f2b13080dd
+55568efc-baea-4c03-8c40-9edfba01a0cd
+4e999e33-1303-4297-87c7-cb72b378cd86
+4d83d9f0-8709-47a2-8c45-e169d486fc49
+4918567c-c4cc-45cc-96d9-b91e705948bd
+47e95df0-5ef6-4567-9e88-e7905be62084
+468217f5-e038-48ef-83de-2f7cf91b0a99
+4672e35c-3746-46d9-97bf-838000da745c
+42e3db16-e425-40ed-b1d4-f2881a6f766d
+3f38dab7-3113-42a7-a439-5c28f8c4c781
+3a10b78c-7167-4d9f-931f-b79c86c75b9e
+2d6a2f4f-88f4-4c6b-a653-dffae1f69938
+2c87e510-7c64-4cc4-8d36-385df6fecd18
+287dfd69-3a14-4681-a891-43efb410ec6f
+24d7730e-c91f-4614-9878-a8340f1e8bd2
+21aeeecd-2d1f-4ae5-9d87-3aa140da031e
+1b551961-6e53-4540-bfb4-55ba4e95f752
+199add80-2620-435a-a782-5a2dbfad4fad
+18296af5-9729-492b-8d94-59aff7faf5f3
+13e49604-f2cf-4d19-b7cb-f78dd05d3cfa
+0e283a18-7cbf-4ea9-9ea0-0b54123d1e34
+0d128685-bced-4db8-863f-366ee9c3a002
+02c3abff-948a-4e71-b00e-953e8eecaf48
+62ff7d1d-1a11-45c6-b773-8ee2a969aae
+58c56f82-2c3d-4dfd-b57f-12f2b13080dd
+ab57d34b-9830-4856-b4df-24869404
+a781b1f7-cd43-427b-b28f-858dd3d26947
+a627c09a-0a7d-4275-8ce0-d5facc8ae01b
+a561f56f-d175-40c9-a827-b6408e80bcb1
+9f0583ac-540d-44a3-99e4-d9d043e1268b
+9ee8a753-0abf-4de3-9440-b4d55f7a7fe8r
+9c406202-a511-48e1-818b-241c63ca6f8a
+9a684733-7458-4338-9dde-1669b525d9c5
+99a0eec4-6a1c-42f4-9c4a-390eeb2ef43d
+972772b9-19b1-4c0f-b791-71a2ffc21705
+G94c9a6d9-eb26-4f6c-aa2f-48b4bea5dd49
+5841cea2-8bde-40e1-8ca1-8
+c8aab469-8744-4494-ac36-2cf04c246dd0
+c5803feb-5064-4713-bd0a-3a4b937cf739
+c569ca7a-9b00-4083-a655-1291aad31a24
+c4158b0a-2cce-4281-a6c5-b770b76c7692
+c2dccf9e-dde0-4f7f-b85b-3004ba0d44ce
+c198ae0e-1b9d-4b88-aade-d5ddf9cde6f7
+bf970680-cf21-4633-921e-9ea46f455708
+bf6b65f6-8425-4a0c-8301-56a5093a70a8
+bf26d350-b0d2-4f2f-b88f-4f4f1814e331
+bcb46987-3c01-449c-a918-e127773ee712
+bcb22139-ef1e-4fa8-95d0-f8f0fd379a35
+b86bdeb0-5eea-4e18-84c5-aea24db08101
+b7872987-684f-495d-a3a7-a4cca2d07bd1
+Tb5ac296a-9c00-49a2-9827-3265ab4f9e79
+b3922b86-7815-4178-9b17-519ca02114d1
+b182235d-c974-445c-909a-14c9f35d8862
+afae2549-5c31-4ac5-93f4-e441cf29b410
+ab57d34b-9830-4856-b4df-24869404ac7b
+a781b1f7-cd43-427b-b28f-858dd3d26947
+880b197e-e85f-4ebf-84c5-eec41b6f4baf
+S86b8dc07-a257-4033-93ab-e11d9e205d87
+865499a1-6837-4b76-b66a-857a6ca5458bL
+85e30681-6ace-4fdc-8ed9-3cb975b12dfa
+85ac309b-67cd-4d88-97ce-d5a2f8218602
+cc8dbd11-720b-4f42-9ae9-ad54b7e47701
+848fd060-9849-4c7b-b518-ba355b051fef
+8447ab1c-40e6-4cea-b9e2-e5cb4b57ccb6
+82fa0f72-1d78-48b3-9884-c99a1b2a244d
+802a7972-21c9-40da-939e-d896f11743bb
+7f3558c0-de75-4e2f-acb4-31d4960f28c7
+7e2bb28c-995d-4e2e-ba3a-3064c2d9c5dfw
+7c8d1bc5-3fcf-4564-afee-0454cea3eba6
+7c343559-c8ba-4e1a-867d-4e7ff77b2e8e
+7bcc2983-537f-4c9f-bcfe-78135aa547fe
+7b0ca1ba-86bb-4e28-bbd2-74619a9d3b2b
+7ab4e367-5225-45ba-9eaf-dd591e77abf3
+79e901b1-cc35-470a-86bb-51a2de34bfd8
+7923d15c-9a80-4089-987c-c19a7bba5444 
+79129c1b-b24e-4d7c-a679-5f7b544be33ez
+R788aaf42-a19a-4248-bb7d-8c6c3007f320
+78662c5e-b224-4bd2-8aab-ad3bb76dddd0
+784356c9-c663-4249-874c-aea9155cc40c
+7752b0be-35dd-4cc3-8921-fe641c585ffb
+76fa62dc-ecfb-4a22-9893-af1d642cdce7
+R76c5c341-1a45-4ca8-8d2d-e495a6d791c2
+765de046-c74f-496e-a126-d8b16c15ee882
+75fd0892-ba3e-4624-8b3e-caa87a595c3c
+R752bf1ce-e405-4d42-9755-b39b385d22535
+70d1e4c5-978d-4286-b1d9-0cffea3e6408s
+7079b4f1-449e-4693-baa1-b083470728bd
+704f088b-da96-45aa-a8bb-f0339383338d
+6f4dc0a3-7610-4433-ba02-4b2536c26d72
+6ea0d6bc-26a1-4533-9d3f-3e3e0e3a3736
+d6e257701-8679-4639-9f6a-9b5b5434f0f1
+6cdbd3e9-a4b9-4a31-8ce3-bb002a537452
+S6c667496-862d-4fc5-b8cc-dd30d9d2c6ab
+6c30dbaf-1896-4a4f-8b0d-fed4518b806f
+6b0090e7-7004-4586-8851-be26e4e7395f
+6ab6bee9-137f-4a3f-97b1-c7abed396b64
+j6a700035-8533-4e3f-a58e-773a45114a05
+6a3eafed-d483-4406-85ba-2851c37c7a5ft
+69f404fd-1900-4883-ab4f-1cdeb27b2c15
+69796325-37c2-43d8-a997-76f7507148e3U
+694c7843-0593-4022-be32-0f8fe990be
+ffcb1ead-9ac9-414e-a12b-8725c641044b
+ff5d90d2-f6a1-43d2-8c89-6191a03327a6
+fdc67b3e-57f0-4047-9a31-ff6d3321adce
+f9f9e183-d01e-4963-b94d-7615764b6f35
+f96e9076-a27e-46ba-b8b2-4b31de50fd1f
+f7986d27-ab44-4f4c-840a-0fb1c383896d
+f4680d21-0ba2-4bea-9a3b-42541742df15
+eecff83b-6407-40fb-9b03-c5356c7d64ac
+ee65205e-5093-4fbe-8554-0d6125b761e5
+ea7ba224-3923-415e-b771-edc6bc9dee2b
+e4069311-9fd4-49e3-94fe-3270f12380bc
+de10f737-85eb-4200-973c-b975b7d25b70
+dc004f7e-23f9-4cf7-9824-de513943268a
+d73d3f75-b621-40ce-8bc3-ad0ed9c3aff5
+d3348d9c-0901-40ca-b6bf-2bdf84489e3b
+cf89c0f2-440b-4603-8cc9-6a13d7c5f68b
+510c84dbcc0e46
+76021544fd9c4d32a0e8c306dea
+7bfa6cbe0cc416804032fb695f2befdaa284ef83J8
+Interpreta
+o de 
+cones de status espec
+ficos ao n
+vel de trabalho 
+7bfa6cbe0cc416804032fb695f2befdaa284ef83GapMonitoramento da comunica
+o com impressoras digitais 
+8a8c6056b4601c12e1475f670782217e187d51c7
+pIntrodu
+o ao m
+dulo de Preflight: Perfis de verifica
+o e listas de a
+8a8c6056b4601c12e1475f670782217e187d51c7
+hCria
+o de padr
+es de deslocamento de pin
+ para uso no Autoimpose.
+8a8c6056b4601c12e1475f670782217e187d51c7u0Ajustes de posicionamento da montagem e deslocamento de pi
+a no Inspector.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+tica de duplica
+o e modifica
+o de templates a partir de modelos existentes.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+Explica
+o sobre reprocessamento de l
+minas e gera
+o autom
+tica de CIP3 
+Ink Drive
+3d9ea22a6714555545b1ea2c4af136b2ffc9e5ac-
+metros de ajx
+7acab91367fe83a66d6c806f4efb2c02234fa735-
+metros de ajuste de p
+gina: centraliza
+o do PDF na montagem.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+Configura
+o do n
+ de Imposi
+Impose
+ e Run List 
+banco de p
+ginas
+7acab91367fe83a66d6c806f4efb2c02234fa735
+HGerenciamento de Cores: cria
+o de par
+metros para manter ou converter Spots para CMYK.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+XProcedimentos para reenvio e regenera
+o de arquivos no fluxo de trabalho.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+Discuss
+o sobre localiza
+o de pastas de arquivos e reprocessamento de TIFFs.
+7acab91367fe83a66d6c806f4efb2c02234fa735R
+hImport
+ncia de nomes 
+nicos para evitar conflitos de automa
+o no banco de dados.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+Configura
+o do n
+ de Entrada 
+Input
+ e sele
+o de padr
+es de Hot Folder.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+o de um 
+Blank Job
+ para demonstra
+o da montagem de fluxo do zero.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+Organiza
+o de modelos: cria
+o de categorias de templates para Offset e Digital.
+7acab91367fe83a66d6c806f4efb2c02234fa735&1XDiscuss
+o sobre notifica
+es de cores especiais 
+Pantone
+ e tomada de decis
+o operacional.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+dulo de Preflight: uso de padr
+es Standard e perfis de corre
+o autom
+tica.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+Nomenclatura de Parameter Sets 
+prefixo SFC
+ e limpeza de par
+metros de f
+brica.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+Configura
+o do n
+ Normalize: diferen
+as entre perfis com e sem Render 
+7acab91367fe83a66d6c806f4efb2c02234fa735
+xGerenciamento de Templates padr
+em negrito
+ e facilita
+o para o operador.
+7acab91367fe83a66d6c806f4efb2c02234fa735M
+Automa
+o via Keywords: como o sistema associa o nome da m
+quina aos par
+metros de sa
+7acab91367fe83a66d6c806f4efb2c02234fa735G
+Corre
+cnica de orienta
+o de chapa 
+ e largura de m
+7acab91367fe83a66d6c806f4efb2c02234fa735B
+Calibra
+o e gerenciamento de cores baseado na norma ISO 12647.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+HConfigura
+o da Sa
+Output
+: caminhos de rede para o TIFF e limites de m
+dia de chapa.
+7acab91367fe83a66d6c806f4efb2c02234fa735
+Ajustes de ret
+cula: liniaturas
+ngulos e tipos de ponto 
+ptico
+7acab91367fe83a66d6c806f4efb2c02234fa7355
+Gerenciamento de Cores no RIP: preserva
+o de pretos 100
+ e simula
+o de perfis 
+Fogra
+7acab91367fe83a66d6c806f4efb2c02234fa73535
+Configura
+o do n
+ Render: par
+metros de Trapping e separa
+o de cores.
+7acab91367fe83a66d6c806f4efb2c02234fa735/E
+Explica
+o sobre o recurso de 
+Indefinido
+ na imposi
+o para permitir salvar o Job sem montagem final.
+bdf55a25-9721-45ea-abd1-1de046f5912e76021544fd9c4d32a0e8c306dea3267504336243
+pTestes de envio de e-mail e an
+lise de erros de conex
+o com o servi
+bdf55a25-9721-45ea-abd1-1de046f5912e9afce3ff75e744a418ab5a095838fe9ead6e0967
+pTestes de envio de e-mail e an
+lise de erros de conex
+o com o servidor 
+.2026-02-19T16:37:51.621Z2026-02-19T16:37:51.621Z
+644c5f01-04db-4f22-a81f-97b56341be299afce3ff75e744a418ab5a095838fe9ead6e0967
+PConfigura
+tica do servidor de correio eletr
+nico 
+ no Apogee.2026-02-19T16:37:51.608Z2026-02-19T16:37:51.608Z
+d91c0d32-6257-4fc2-8427-3c624706c5d59afce3ff75e744a418ab5a095838fe9ead6e0967
+Prioridade para configura
+o das credenciais de e-mail do portal.2026-02-19T16:37:51.584Z2026-02-19T16:37:51.584Z
+76c5c341-1a45-4ca8-8d2d-e495a6d791c29afce3ff75e744a418ab5a095838fe9ead6e0967
+6hSitua
+o atual do fluxo digital: montagem manual e envio de PDF offline.2026-02-19T16:37:51.562Z2026-02-19T
+16:37:51.562Z
+c526bf9a-9436-4a0e-ae6c-9be4e08109a49afce3ff75e744a418ab5a095838fe9ead6e0967
+Discuss
+o sobre o protocolo JDF para interc
+mbio de informa
+es entre sistemas.2026-02-19T16:37:51.534Z2026-02-19T16:37:51.534Z
+93c8ac2a-ea72-44a6-9472-1897667011ea9afce3ff75e744a418ab5a095838fe9ead6e0967
+o0Problemas detectados com a ferramenta Submit Test Tools e falha de comunica
+o.2026-02-19T16:37:51.494Z2026-02-19T16:37:51.494Z
+a79a9f4d-9fa6-4e38-a7fe-9ac1f607bd8f9afce3ff75e744a418ab5a095838fe9ead6e0967
+ Necessidade de realizar testes para identificar bloqueios de porta ou protocolo.2026-02-19T16:37:51
+.470Z2026-02-19T16:37:51.470Z
+79129c1b-b24e-4d7c-a679-5f7b544be33e9afce3ff75e744a418ab5a095838fe9ead6e0967In
+cio da reuni
+o e pauta: integra
+o de impressoras digitais e portal de aprova
+o.2026-02-19T16:37:51.437Z2026-02-19T16:37:51.437Z
+d5d18a4e-9be2-46d4-b19a-ac397a163614c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Quick Proof: Impress
+o direta via arrasto e drivers GDI.2026-02-19T16:35:08.179Z2026-02-19T16:35:08.179Z
+19bf4389-652a-4c95-8af5-1258dd4b8f4ac2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Configura
+o de caminhos de exporta
+o autom
+tica por OS.2026-02-19T16:35:08.172Z2026-02-19T16:35:08.172Z
+7e2bb28c-995d-4e2e-ba3a-3064c2d9c5dfc2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+pia de par
+metros entre deriva
+Sinal de Maior/Menor
+.2026-02-19T16:35:08.165Z2026-02-19T16:35:08.165Z
+ac6f9b3e-4898-4b94-8b83-2c2adda77289c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Deriva
+o de sa
+das simult
+neas 
+CTP e Prova Digital/Plotter
+.2026-02-19T16:35:08.157Z2026-02-19T16:35:08.157Z
+4f0756a6-1d85-4771-a16b-1fb75ffa9270c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Recurso 
+Manter Resultados
+ para agilizar o reprocessamento.2026-02-19T16:35:08.154Z2026-02-19T16:35:08.154Z
+6a3eafed-d483-4406-85ba-2851c37c7a5fc2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Configura
+o de exibi
+o de sobreimpress
+Simulate Overprint
+ no Acrobat.2026-02-19T16:35:08.149Z2026-02-19T16:35:08.149Z
+70d1e4c5-978d-4286-b1d9-0cffea3e6408c2076d72e85f4a9d0817b9e0a0d38a601c408bbeT.
+Problemas comuns de transpar
+ncia e modos de mesclagem 
+Multiply
+.2026-02-19T16:35:08.145Z2026-02-19T16:35:08.145Z
+9ee8a753-0abf-4de3-9440-b4d55f7a7fe8c2076d72e85f4a9d0817b9e0a0d38a601c408bbeQ
+Uso de sangria da primeira capa para criar a lombada.2026-02-19T16:35:08.140Z2026-02-19T16:35:08.140
+bd3cdf87-578d-4a71-b31b-5efac2bff6bac2076d72e85f4a9d0817b9e0a0d38a601c408bbeP
+Estrat
+gias para receber capas 
+abertas vs. lombada separada
+.2026-02-19T16:35:08.134Z2026-02-19T16:35:08.134Z
+d317d666-dc7c-46dc-adb5-109ebd5d835fc2076d72e85f4a9d0817b9e0a0d38a601c408bbeG
+Uso do micr
+metro para alimentar a espessura da folha no c
+lculo.2026-02-19T16:35:08.129Z2026-02-19T16:35:08.129Z
+a781b1f7-cd43-427b-b28f-858dd3d269477bfa6cbe0cc416804032fb695f2befdaa284ef83
+Diferen
+a estrutural entre Order e Job e nomenclatura de se
+a781b1f7-cd43-427b-b28f-858dd3d26947edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Diferen
+a estrutural entre Order e Job e nomenclatura de servi
+os.2026-02-19T16:40:00.614Z2026-02-19T16:40:00.614Z
+55a7f057-a718-4fe8-b31d-5ca83bf2255eedaa82351b2bb5ab9415f6c432b6f53641c5e808u0Licen
+as do portal de aprova
+o e gerenciamento de contas de usu
+rios.2026-02-19T16:40:00.601Z2026-02-19T16:40:00.601Z
+41ea26eb-9887-4e75-b170-a3fe2d7c02549afce3ff75e744a418ab5a095838fe9ead6e0967
+Encerramento e solicita
+o da lista de d
+vidas para o retreinamento avan
+ado.2026-02-19T16:37:51.807Z2026-02-19T16:37:51.807Z
+d7b6ad4a-9b06-4656-8b19-06e9786786799afce3ff75e744a418ab5a095838fe9ead6e0967
+Planejamento para envolver t
+cnicos das impressoras na identifica
+o de portas espec
+ficas.2026-02-19T16:37:51.792Z2026-02-19T16:37:51.792Z
+76fa62dc-ecfb-4a22-9893-af1d642cdce79afce3ff75e744a418ab5a095838fe9ead6e096782
+Demonstra
+o do aplicativo de conex
+o para Digital Front-End 
+ e Fiery.2026-02-19T16:37:51.777Z2026-02-19T16:37:51.777Z
+1e6178f9-93d7-4b86-833c-4093dfe3b1049afce3ff75e744a418ab5a095838fe9ead6e09672
+lise t
+cnica de protocolos digitais: JDF e comunica
+o via HTTP na porta 8010.2026-02-19T16:37:51.767Z2026-02-19T16:37:51.767Z
+d47a7576-6571-42c7-9f03-cba5c3b99f749afce3ff75e744a418ab5a095838fe9ead6e0967
+Recomenda
+o para uso de conta de servi
+o para gest
+o do portal.2026-02-19T16:37:51.757Z2026-02-19T16:37:51.757Z
+a561f56f-d175-40c9-a827-b6408e80bcb19afce3ff75e744a418ab5a095838fe9ead6e0967
+Sucesso na valida
+o do teste de envio de e-mail para aprova
+o.2026-02-19T16:37:51.751Z2026-02-19T16:37:51.751Z
+5aba84b5-5d0c-4992-96cd-a1a8dd27149c9afce3ff75e744a418ab5a095838fe9ead6e0967&D
+Retomada da configura
+o de e-mail com o endere
+o SMTP do servidor Mailer.2026-02-19T16:37:51.742Z2026-02-19T16:37:51.742Z
+54eeda72-df64-4b2a-962e-a5d22ea4c1049afce3ff75e744a418ab5a095838fe9ead6e0967
+Estrat
+gias de automa
+o para aprova
+pida e gest
+o de alta demanda.2026-02-19T16:37:51.737Z2026-02-19T16:37:51.737Z
+b94c91b4-6a8e-4b8f-a7c8-62f27a4788bd9afce3ff75e744a418ab5a095838fe9ead6e0967
+Conceitos do Portal: Diferen
+a entre colabora
+o e portal de aprova
+o.2026-02-19T16:37:51.732Z2026-02-19T16:37:51.732Z
+e3a8bbdd-9a8e-448e-9da7-83878314d6ea9afce3ff75e744a418ab5a095838fe9ead6e0967
+Discuss
+o sobre o cronograma de treinamento
+ instala
+o remota e c
+lculo de horas.2026-02-19T16:37:51.727Z2026-02-19T16:37:51.727Z
+a8fe5505-62d0-4930-bde6-43edfa854aa09afce3ff75e744a418ab5a095838fe9ead6e0967
+Defini
+o de modelos de trabalho 
+templates
+ e padr
+es de nomenclatura 
+Ano/OS/T
+.2026-02-19T16:37:51.723Z2026-02-19T16:37:51.723Z
+6c30dbaf-1896-4a4f-8b0d-fed4518b806f9afce3ff75e744a418ab5a095838fe9ead6e0967
+Comparativo de arquitetura: integra
+o de m
+dulos no Apogee vs. Speedflow.2026-02-19T16:37:51.717Z2026-02-19T16:37:51.717Z
+3cd2d459-64d3-4c9e-ad14-f9e3c91d64009afce3ff75e744a418ab5a095838fe9ead6e0967
+Alinhamento para a pr
+xima semana de treinamento: automa
+o e esclarecimento de d
+vidas.2026-02-19T16:37:51.712Z2026-02-19T16:37:51.712Z
+b79f08c7-295f-4ccb-a8c1-18e977047d609afce3ff75e744a418ab5a095838fe9ead6e0967
+-requisitos para automa
+o: dom
+nio da montagem manual e configura
+o de templates.2026-02-19T16:37:51.706Z2026-02-19T16:37:51.706Z
+e7a3c014-ec2f-4b63-ac01-ae1dc29068299afce3ff75e744a418ab5a095838fe9ead6e0967
+uPTentativa de autentica
+o usando usu
+rio e senha da rede da C
+mara.2026-02-19T16:37:51.699Z2026-02-19T16:37:51.699Z
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Configura
+o de exibi
+o de sobreimpress
+Simulate Overprint
+ no Acrobat.t
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbeT.
+Problemas comuns de trany
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+xComparativo visual entre arquivos originais e resultados rasterizados
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Extra
+o de p
+ginas espec
+ficas via Acrobat para corre
+o pontual.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Discuss
+o sobre o tempo de processamento ao converter arquivos em curvas.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Identifica
+o e intera
+o com o 
+bonequinho azul
+notifica
+o fatais
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Diferen
+a entre Normalize 
+Distiller
+ e Preflight no fluxo de trabalho.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Uso pr
+tico de Hot Tickets para converter PDF em curvas e cinza.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Estrat
+gias de convers
+o para PB 
+Preto e Branco
+ no Render vs. Preflight.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Gerenciamento de cores: Convers
+o de RGB para Preto e perfis ISO.
+d18a13283cf4d3b24368f01b8402a31b72e82b73W
+Gerenciador de dobras e prioriza
+o de esquemas de dobra.
+d18a13283cf4d3b24368f01b8402a31b72e82b73Q
+Configura
+o de produtos compensados por gramatura.
+d18a13283cf4d3b24368f01b8402a31b72e82b73NC
+Impacto da gramatura do papel na compensa
+o de encolhimento 
+Creep
+d18a13283cf4d3b24368f01b8402a31b72e82b73L
+o editorial: Adicionando capas a um miolo e o uso de 
+partes
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Demonstra
+o de modelos de montagem f
+sica e 
+reas de freio na chapa.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+HRepeti
+o de aberturas de lombada em todos os cadernos selecionados.
+d18a13283cf4d3b24368f01b8402a31b72e82b7386
+Explica
+cnica sobre o freio de impress
+freio da rodana
+ e sua configura
+d18a13283cf4d3b24368f01b8402a31b72e82b73.
+Defini
+o de cadernos e sequ
+ncia de imposi
+o para lombada quadrada.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Configura
+es de abertura 
+grampo canoa vs. brochura
+d18a13283cf4d3b24368f01b8402a31b72e82b73&P
+tica: Criando novo modelo e adicionando pe
+as padr
+o a um produto.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+CXNavega
+o entre folhas e visualiza
+o de verso na montagem.
+d18a13283cf4d3b24368
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Personaliza
+o de fluxos de trabalho para demandas de produ
+o padronizadas.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808Y
+Configura
+o de esquemas de dobra e par
+metros t
+cnicos do Auto-Impose.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808U
+PDiferen
+as entre Imposi
+o Manual e Auto-Impose em fluxos automatizados.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808S
+Evolu
+o hist
+rica da imposi
+o em Hot Tickets 
+o 7 vs. Vers
+edaa82351b2bb5ab9415f6c432b6f53641c5e808L
+tica com Hot Tickets: convers
+o para tons de cinza
+ sangrias e fluxos de sa
+pidos.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808K
+xIntrodu
+o aos Hot Tickets 
+Modelos R
+pidos
+ e automa
+o de pr
+-impress
+edaa82351b2bb5ab9415f6c432b6f53641c5e808J8
+Interpreta
+o de 
+cones de status espec
+ficos ao n
+vel de trabalho 
+edaa82351b2bb5ab9415f6c432b6f53641c5e808GapMonitoramento da comunica
+o com impressoras digitais e 
+cones de status.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808E
+Message Border: alertas globais de erros do sistema e comunica
+o de rede.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Resolu
+o de erros do instalador cliente e gest
+o de compartilhamentos de rede.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+xComparativo visual entre arquivos originais e resultados rasterizados
+500ebc00-669e-4ce9-8402-988bd5aca3db7bfa6cbe0cc416804032fb695f2befdaa284ef83GapMonitoramento da comu
+o com impressoras digitais e 
+500ebc00-669e-4ce9-8402-988bd5aca3dbedaa82351b2bb5ab9415f6c432b6f53641c5e808GapMonitoramento da comu
+o com impressoras digitais e 
+cones de status.2026-02-19T16:40:00.743Z2026-02-19T16:40:00.743Z
+2876a799-41ac-4e10-b049-7f222c4a8d79edaa82351b2bb5ab9415f6c432b6f53641c5e808E
+Message Border: alertas globais de erros do sistema e comunica
+o de rede.2026-02-19T16:40:00.738Z2026-02-19T16:40:00.738Z
+1b843268-fc76-47ec-9e90-d03b098973a3edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Resolu
+o de erros do instalador cliente e gest
+o de compartilhamentos de rede.2026-02-19T16:40:00.726Z2026-02-19T16:40:00.726Z
+6ab6bee9-137f-4a3f-97b1-c7abed396b64edaa82351b2bb5ab9415f6c432b6f53641c5e8087
+0Replica
+o de backups do banco de dados e pastas de servi
+ECO3 files
+.2026-02-19T16:40:00.718Z2026-02-19T16:40:00.718Z
+86b8dc07-a257-4033-93ab-e11d9e205d87edaa82351b2bb5ab9415f6c432b6f53641c5e8083l
+Procedimentos de download e instala
+o de atualiza
+es autom
+ticas de software.2026-02-19T16:40:00.712Z2026-02-19T16:40:00.712Z
+79e901b1-cc35-470a-86bb-51a2de34bfd8edaa82351b2bb5ab9415f6c432b6f53641c5e8082
+Gerenciamento do banco de dados PostgreSQL e do Update Manager.2026-02-19T16:40:00.707Z2026-02-19T16
+:40:00.707Z
+99a0eec4-6a1c-42f4-9c4a-390eeb2ef43dedaa82351b2bb5ab9415f6c432b6f53641c5e808/5
+Estrutura de pastas do sistema 
+Echo 3 DVD
+ e riscos de altera
+o de nomenclatura.2026-02-19T16:40:00.701Z2026-02-19T16:40:00.701Z
+13d16ea7-5b51-4ba8-ace6-ffbfe68237fbedaa82351b2bb5ab9415f6c432b6f53641c5e808
+Tratamento de erros de dimensionamento de chapa e limites de m
+dia de sa
+da.2026-02-19T16:40:00.695Z2026-02-19T16:40:00.695Z
+1e77be16-418a-4a84-a156-d29b8ffd4086edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Arquitetura T
+cnica: Datastore
+ fragmenta
+o de arquivos 
+prefixo J
+ e banco de dados.2026-02-19T16:40:00.689Z2026-02-19T16:40:00.689Z
+154f95dd-69fb-47c6-9dff-b2b53ddc7c12edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Uso de vari
+veis de sistema e configura
+o da raiz do Hot Folder 
+Hot Folder Root
+.2026-02-19T16:40:00.683Z2026-02-19T16:40:00.683Z
+dc004f7e-23f9-4cf7-9824-de513943268aedaa82351b2bb5ab9415f6c432b6f53641c5e808
+o entre Par
+metros e Templates e comportamento de Hot Folders.2026-02-19T16:40:00.677Z2026-02-19T16:40:00.677Z
+b3922b86-7815-4178-9b17-519ca02114d1edaa82351b2bb5ab9415f6c432b6f53641c5e808
+o de rejei
+es: logs de erros
+ motivos e restaura
+o de estados de trabalho.2026-02-19T16:40:00.670Z2026-02-19T16:40:00.670Z
+ea7ba224-3923-415e-b771-edc6bc9dee2bedaa82351b2bb5ab9415f6c432b6f53641c5e808
+Gerenciamento de filas de renderiza
+o e libera
+o manual de arquivos TIFF.2026-02-19T16:40:00.666Z2026-02-19T16:40:00.666Z
+25cf7e7d-45e9-4704-be99-aa1003f2740dedaa82351b2bb5ab9415f6c432b6f53641c5e808
+Interpreta
+o de 
+cones de status do fluxo 
+ Export
+ Portal
+.2026-02-19T16:40:00.659Z2026-02-19T16:40:00.659Z
+64e0fb23-44f2-4811-a092-a3a9ef3fa5b7edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Processamento de Preflight Normalize e monitoramento de carga de trabalho.2026-02-19T16:40:00.652Z20
+26-02-19T16:40:00.652Z
+8447ab1c-40e6-4cea-b9e2-e5cb4b57ccb6edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Conceitos avan
+ados de visibilidade e colabora
+o no Portal de Aprova
+o.2026-02-19T16:40:00.646Z2026-02-19T16:40:00.646Z
+94c9a6d9-eb26-4f6c-aa2f-48b4bea5dd49edaa82351b2bb5ab9415f6c432b6f53641c5e808
+XInterface de edi
+o: comportamento din
+mico das abas de configura
+o.2026-02-19T16:40:00.636Z2026-02-19T16:40:00.636Z
+4f6b15c49c5c6f170b2402b785db9c5f6d1b4a142025 Mes06 17 09H08 - Poc.mp4mp42025 Mes06 17 09H08   Poc
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+fa3113c1691f23a68ce210924e91e699ef8508cd2025 Mes06 12 18H18 - Poc - Teste Grav.mp4mp42025 Mes06 12 1
+8H18   Poc   Teste Grav
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+424cc4140d2057f77d65d2fa05b420d9cfcb37dfApogee/2025 Mes10 10 17H05 - Instala
+Franklin
+.mp4mp42025 Mes10 10 17H05   Instala
+Franklin
+2026-02-19T22:18:15.781Z2026-02-20T15:47:16.147Z
+67fbb2cf6a24f0995762e17cfc41cf48cfce71d2Apogee/2025 Mes10 01 20H09 - Aula - Testes Grav 
+Felipe
+.mp4mp42025 Mes10 01 20H09   Aula   Testes Grav 
+Felipe
+2026-02-19T22:18:15.781Z2026-02-20T15:47:16.147Z
+770f288c2ef7ff56412e65f73c884315ffef0de4Apogee/2025 Mes09 03 10H12 - Cip3 
+.mp4mp42025 Mes09 03 10H12   Cip3 
+2026-02-19T22:18:15.781Z2026-02-20T15:47:16.147Z
+2572f5ac41752741a280c8200a025e2479dc3925Apogee/2025 Mes08 13 10H06 - Presite 
+.mp4mp42025 Mes08 13 10H06   Presite 
+2026-02-19T22:18:15.781Z2026-02-20T15:47:16.147Z
+251c1ffc8830902cc7f27e3b417f1874c65895afApogee/2025 Mes06 17 15H02 - Poc.mp4mp42025 Mes06 17 15H02  
+ Poc_fH
+O2026-02-19T22:18:15.781Z2026-02-20T15:47:16.147Z
+bb9fce58544d2161ed27ba6746b1dbca29818895Apogee/2025 Mes06 17 09H08 - Poc.mp4mp42025 Mes06 17 09H08  
+2026-02-19T22:18:15.781Z2026-02-20T15:47:16.147Z
+ae4e10602fe5224541abc56201be49e22210593eApogee/2025 Mes06 12 18H18 - Poc - Teste Grav.mp4mp42025 Mes
+06 12 18H18   Poc   Teste Grav
+2026-02-19T22:18:15.781Z2026-02-20T15:47:16.147Z
+d6488f616da5ddcc7ba8e15e9efb6586d1310781Apogee/2026 Mes02 05 16H05- Apogee - Aula Sem3 4Dia M.mp4mp4
+2026 Mes02 05 16H05  Apogee   Aula Sem3 4Dia M
+h2026-02-14T16:37:13.883Z2026-02-20T15:47:16.148Z4a621175c238931b4410d8b520b21c4a5a6cb04d-1771527106
+967.png
+629fa41d8bd64bd4ea7b5ef57aa123824cc26479Apogee/2026 Mes02 05 15H59 - Apogee - Aula Sem3 4Dia M.mp4mp
+42026 Mes02 05 15H59   Apogee   Aula Sem3 4Dia M
+2026-02-14T16:28:42.550Z2026-02-20T15:47:16.148Z4a621175c238931b4410d8b520b21c4a5a6cb04d-17715271069
+67.png
+7d261a62f60d4d4f9566aa8a264e64a691a5586cApogee/2026 Mes02 05 14H03 - Apogee - Aula Sem3 4Dia M.mp4mp
+42026 Mes02 05 14H03   Apogee   Aula Sem3 4Dia M
+2026-02-14T16:28:42.550Z2026-02-20T15:47:16.148Z4a621175c238931b4410d8b520b21c4a5a6cb04d-17715271069
+67.png
+2a2b920a83a9241ac0788991edef1967687bffd2Apogee/2026 Mes02 05 13H59 - Apogee - Aula Sem3 4Dia M.mp4mp
+42026 Mes02 05 13H59   Apogee   Aula Sem3 4Dia M
+2026-02-14T16:12:24.461Z2026-02-20T15:47:16.148Z4a621175c238931b4410d8b520b21c4a5a6cb04d-17715271069
+67.png
+945394de6c8d60533daadb32704eb86f0cb63de9Apogee/2026 Mes02 05 11H08 - Apogee - Aula Sem3 4Dia M.mp4mp
+42026 Mes02 05 11H08   Apogee   Aula Sem3 4Dia M
+2026-02-14T15:57:38.720Z2026-02-20T15:47:16.148Z4a621175c238931b4410d8b520b21c4a5a6cb04d-17715271069
+67.png
+9ff7b38b2a516f1bde31ee9495243fb31ef21a59Apogee/2026 Mes02 05 09H38 - Apogee - Aula Sem3 4Dia M.mp4mp
+42026 Mes02 05 09H38   Apogee   Aula Sem3 4Dia M
+2026-02-14T15:45:38.241Z2026-02-20T15:47:16.148Z4a621175c238931b4410d8b520b21c4a5a6cb04d-17715271069
+67.png
+fbfdc0a3ec2e8294ef8d334d3dcbdf33d1e658ebApogee/2026 Mes02 04 13H59 - Apogee - Aula Sem3 3Dia T.mp4mp
+42026 Mes02 04 13H59   Apogee   Aula Sem3 3Dia T
+12026-02-14T15:22:57.620Z2026-02-20T15:47:16.148Z4a621175c238931b4410d8b520b21c4a5a6cb04d-1771527106
+967.png
+57f2155729a88413a8fff6cc21d34fcdac5e492bApogee/2026 Mes02 04 10H02 - Apogee - Aula Sem3 3Dia M.mp4mp
+42026 Mes02 04 10H02   Apogee   Aula Sem3 3Dia M
+uA2026-02-14T15:02:03.656Z2026-02-20T15:47:16.148Z4a621175c238931b4410d8b520b21c4a5a6cb04d-177152710
+6967.png
+e1b1c0289f1e5bce5f1fb124205463f97e378c74&P
+tica: Criando novo modelo e adicionando pe
+as padr
+o a um produto.
+e1b1c0289f1e5bce5f1fb124205463f97e378c74
+Configura
+es de abertura 
+grampo canoa vs. brochura
+d18a13283cf4d3b24368f01b8402a31b72e82b73.
+Defini
+o de cadernos e sequ
+ncia de imposi
+o para lombada quadrada.
+d18a13283cf4d3b24368f01b8402a31b72e82b7386
+Explica
+cnica sobre o freio de impress
+freio da rodana
+ e sua configura
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+HRepeti
+o de aberturas de lombada em todos os cadernos selecionados.
+d18a13283cf4d3b24368f01b8402a31b72e82b73L
+o editorial: Adicionando capas a um miolo e o uso de 
+partes
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Demonstra
+o de modelos de montagem f
+sica e 
+reas de freio na chapa.
+e1b1c0289f1e5bce5f1fb124205463f97n
+d18a13283cf4d3b24368f01b8402a31b72e82b73W
+Gerenciador de dobras e prioriza
+o de esquemas de dobra.
+d18a13283cf4d3b24368f01b8402a31b72e82b73Q
+Configura
+o de produtos compensados por gramatura.
+d18a13283cf4d3b24368f01b8402a31b72e82b73NC
+Impacto da gramatura do papel na compensa
+o de encolhimento 
+Creep
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+HEspa
+amento entre elementos vertical e horizontal.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+vidas sobre opera
+o de imposi
+o e montagem manual.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Identifica
+o e intera
+o com o 
+bonequinho azul
+notifica
+o fatais
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Diferen
+a entre Normalize 
+Distiller
+ e Preflight no fluxo de trabalho.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Uso pr
+tico de Hot Tickets para converter PDF em curvas e cinza.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Estrat
+gias de convers
+o para PB 
+Preto e Branco
+ no Render vs. Preflight.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Gerenciamento de cores: Convers
+o de RGB para Preto e perfis ISO.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+o de perfis de regras de layout 
+ex: Corte Seco
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+HUso da tecla 
+ para repeti
+o e compensa
+o de corte duplo.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Diferencia
+o de produtos e impacto na abertura de cortes.
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Quick Proof: Impress
+o direta via arrasto e drivers GDI.y
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+S Repeti
+o de imposi
+o em partes compat
+veis.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Ajustes de cortes de p
+gina e centraliza
+o no Inspector.
+e1b1c0289f1e5bce5f1fb124205463f97e378c74
+o de perfis de regras de layout 
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+o e duplica
+o de pe
+as e l
+minas em um produto 
+nico.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+HConfigura
+es de pin
+a padr
+Generic Press
+ e deslocamento de pin
+e1b1c0289f1e5bce5f1fb124205463f97e378c74
+CXNavega
+o entre folhas e visualiza
+o de verso na montagem.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Configura
+es de abertura 
+grampo canoa vs. brochura
+d18a13283cf4d3b24368f01b8402a31b72e82b73&P
+tica: Criando novo modelo e adicionando pe
+as padr
+o a um produto.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+CXNavega
+o entre folhas e visualiza
+o de verso na montagem.
+d18a13283cf4d3b24368f01b8402a31b72e82b73 A
+gica de encaixe por quantidade no Auto-Impose.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Discuss
+o sobre o uso do Auto-Impose para materiais planos 
+Flatwork
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Processo de atualiza
+o de conte
+do de produ
+s edi
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Transi
+o de produto lado simples para lado duplo 
+frente e verso
+a627c09a-0a7d-4
+1b551961-6e53-4540-bfb4-55ba4e95f752d18a13283cf4d3b24368f01b8402a31b72e82b73L
+o editorial: Adicionando capas a um miolo e o uso de 
+partes
+.2026-02-19T16:44:01.702Z2026-02-19T16:44:01.702Z
+287dfd69-3a14-4681-a891-43efb410ec6fd18a13283cf4d3b24368f01b8402a31b72e82b73
+HUso da tecla 
+ para repeti
+o e compensa
+o de corte duplo.2026-02-19T16:44:01.622Z2026-02-19T16:44:01.622Z
+ab57d34b-9830-4856-b4df-24869404ac7bd18a13283cf4d3b24368f01b8402a31b72e82b73
+Demonstra
+o de modelos de montagem f
+sica e 
+reas de freio na chapa.2026-02-19T16:44:01.697Z2026-02-19T16:44:01.697Z
+4e999e33-1303-4297-87c7-cb72b378cd86d18a13283cf4d3b24368f01b8402a31b72e82b73
+HRepeti
+o de aberturas de lombada em todos os cadernos selecionados.2026-02-19T16:44:01.691Z2026-02-19T16:44
+:01.691Z
+3a10b78c-7167-4d9f-931f-b79c86c75b9ed18a13283cf4d3b24368f01b8402a31b72e82b7386
+Explica
+cnica sobre o freio de impress
+freio da rodana
+ e sua configura
+o.2026-02-19T16:44:01.689Z2026-02-19T16:44:01.689Z
+b182235d-c974-445c-909a-14c9f35d8862d18a13283cf4d3b24368f01b8402a31b72e82b73.
+Defini
+o de cadernos e sequ
+ncia de imposi
+o para lombada quadrada.2026-02-19T16:44:01.685Z2026-02-19T16:44:01.685Z
+4672e35c-3746-46d9-97bf-838000da745cd18a13283cf4d3b24368f01b8402a31b72e82b73
+Configura
+es de abertura 
+grampo canoa vs. brochura
+.2026-02-19T16:44:01.681Z2026-02-19T16:44:01.681Z
+f4680d21-0ba2-4bea-9a3b-42541742df15d18a13283cf4d3b24368f01b8402a31b72e82b73&P
+tica: Criando novo modelo e adicionando pe
+as padr
+o a um produto.2026-02-19T16:44:01.677Z2026-02-19T16:44:01.677Z
+bf6b65f6-8425-4a0c-8301-56a5093a70a8d18a13283cf4d3b24368f01b8402a31b72e82b73
+CXNavega
+o entre folhas e visualiza
+o de verso na montagem.2026-02-19T16:44:01.675Z2026-02-19T16:44:01.675Z
+848fd060-9849-4c7b-b518-ba355b051fefd18a13283cf4d3b24368f01b8402a31b72e82b73 A
+gica de encaixe por quantidade no Auto-Impose.2026-02-19T16:44:01.672Z2026-02-19T16:44:01.672Z
+bf970680-cf21-4633-921e-9ea46f455708d18a13283cf4d3b24368f01b8402a31b72e82b73
+Discuss
+o sobre o uso do Auto-Impose para materiais planos 
+Flatwork
+.2026-02-19T16:44:01.669Z2026-02-19T16:44:01.669Z
+afae2549-5c31-4ac5-93f4-e441cf29b410d18a13283cf4d3b24368f01b8402a31b72e82b73
+Processo de atualiza
+o de conte
+do de produ
+s edi
+es.2026-02-19T16:44:01.665Z2026-02-19T16:44:01.665Z
+68a13b2a-d569-42d8-84a3-0092ba4efff7d18a13283cf4d3b24368f01b8402a31b72e82b73
+Transi
+o de produto lado simples para lado duplo 
+frente e verso
+.2026-02-19T16:44:01.658Z2026-02-19T16:44:01.658Z
+c569ca7a-9b00-4083-a655-1291aad31a24d18a13283cf4d3b24368f01b8402a31b72e82b73
+S Repeti
+o de imposi
+o em partes compat
+veis.2026-02-19T16:44:01.655Z2026-02-19T16:44:01.655Z
+eecff83b-6407-40fb-9b03-c5356c7d64acd18a13283cf4d3b24368f01b8402a31b72e82b73
+o e duplica
+o de pe
+as e l
+minas em um produto 
+nico.2026-02-19T16:44:01.651Z2026-02-19T16:44:01.651Z
+0d128685-bced-4db8-863f-366ee9c3a002d18a13283cf4d3b24368f01b8402a31b72e82b73
+HEspa
+amento entre elementos vertical e horizontal.2026-02-19T16:44:01.646Z2026-02-19T16:44:01.646Z
+ffcb1ead-9ac9-414e-a12b-8725c641044bd18a13283cf4d3b24368f01b8402a31b72e82b73
+HConfigura
+es de pin
+a padr
+Generic Press
+ e deslocamento de pin
+a.2026-02-19T16:44:01.641Z2026-02-19T16:44:01.641Z
+9a684733-7458-4338-9dde-1669b525d9c5d18a13283cf4d3b24368f01b8402a31b72e82b73
+o de perfis de regras de layout 
+ex: Corte Seco
+.2026-02-19T16:44:01.633Z2026-02-19T16:44:01.633Z
+82fa0f72-1d78-48b3-9884-c99a1b2a244dd18a13283cf4d3b24368f01b8402a31b72e82b73
+Ajustes de cortes de p
+gina e centraliza
+o no Inspector.2026-02-19T16:44:01.626Z2026-02-19T16:44:01.626Z
+3d9ea22a6714555545b1ea2c4af136b2ffc9e5ac2025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia M1.mp4mp4Apoge
+e - Aula Sem2 3Dia M1 2025 Mes11 26 09H00Vr
+2026-02-14T09:19:43.939Z2026-02-20T15:47:16.148ZEsta aula do treinamento t
+cnico do sistema Apogee 
+Semana 2
+ Dia 3 - Manh
+ focou na padroniza
+1f953cec7ad8f8360153f83d20ac3c1d2c43f17cApogee/2025 Mes11 25 14H30 - Apogee - Aula Sem2 2Dia T.mp4mp
+4Apogee - Aula Sem2 2Dia T 2025 Mes11 25 14H30
+2026-02-14T08:21:59.348Z2026-02-20T15:47:16.148ZEsta aula do treinamento t
+cnico do sistema Apogee 
+Semana 2
+ Dia 2 - Tarde
+ concentrou-se na resolu
+o de d
+vidas operacionais complexas
+ com foco em permiss
+es de usu
+ ajustes de pagina
+o em produtos existentes e estrat
+gias avan
+adas de imposi
+o para materiais espec
+ficos
+ como o 
+Vade Mecum
+. O conte
+do detalhou o uso do recurso Number Up Scheme 
+ e se
+es de montagem para lidar com rota
+es de p
+ginas que as imposi
+es digitais padr
+o permitem.
+m da parte pr
+tica de montagem
+ a aula abordou a gest
+o de modelos 
+templates
+ para produ
+ o gerenciamento de cores especiais 
+Pantone
+ no fluxo de trabalho e a transi
+o da an
+lise t
+cnica manual para a automa
+o via Preflight. Por fim
+ foi demonstrado o uso de plugins do Apogee para o Adobe Acrobat
+ permitindo a edi
+o direta de arquivos com sincroniza
+o autom
+tica no sistema 
+Check-out/Check-in
+.4a621175c238931b4410d8b520b21c4a5a6cb04d-1771527106967.png
+d18a13283cf4d3b24368f01b8402a31b72e82b73Apogee/2025 Mes11 25 9H00 - Apogee - Aula Sem2 2Dia M.mp4mp4
+Apogee - Aula Sem2 2Dia M 2025 Mes11 25 9H00
+BR2026-02-14T07:03:03.682Z2026-02-20T15:47:16.148ZEsta aula do treinamento t
+cnico do sistema Apogee 
+Semana 2
+ Dia 2 - Manh
+ focou na aplica
+tica de ferramentas de imposi
+o e na automa
+o de processos de corre
+o de arquivos. O conte
+do detalhou t
+cnicas para lidar com montagens complexas
+ como o uso de atalhos de teclado para elimina
+o de cortes duplos e a cria
+o de perfis personalizados de regras de layout 
+ex: corte seco
+Grande parte da sess
+o foi dedicada 
+ gest
+o de cores e fontes
+ abordando estrat
+gias de convers
+o de RGB para CMYK ou tons de cinza diretamente no RIP 
+Render
+ ou via Hot Tickets 
+Tickets R
+pidos
+m disso
+ houve um aprofundamento em fluxos editoriais
+ discutindo a compensa
+o de encolhimento 
+creep
+ baseada na gramatura do papel e o gerenciamento de esquemas de dobra priorizados4a621175c238931b441
+0d8b520b21c4a5a6cb04d-1771527106967.png
+edaa82351b2bb5ab9415f6c432b6f53641c5e808Apogee/2025 Mes11 24 9H00 - Apogee - Aula Sem2  1Dia M.mp4mp
+4Apogee - Aula Sem2  1Dia M 2025 Mes11 24 9H00
+2026-02-14T06:05:00.170Z2026-02-20T15:47:16.147ZEsta aula do treinamento t
+cnico do sistema Apogee 
+Semana 2
+ Dia 1 - Manh
+ aprofundou-se na administra
+o avan
+ada do sistema e na otimiza
+o de fluxos de trabalho. O conte
+do abordou a gest
+o detalhada de licen
+as do portal de aprova
+ a arquitetura de pastas do sistema e a import
+ncia da nomenclatura correta para diferenciar pedidos 
+Orders
+ de trabalhos individuais 
+. Grande parte da sess
+o foi dedicada 
+ infraestrutura t
+cnica
+ incluindo a estrutura do banco de dados PostgreSQL
+ mecanismos de atualiza
+o autom
+tica de software e a fun
+o de pastas cr
+ticas como a Echo 3.
+m disso
+ foram ensinadas t
+cnicas de resolu
+o de problemas comuns
+ como erros de dimensionamento de chapas e falhas de comunica
+o de rede. A aula tamb
+m introduziu o uso de Hot Tickets 
+Modelos R
+pidos
+ para automatizar tarefas repetitivas
+ como a cria
+o de sangrias artificiais e convers
+es de cores 
+ finalizando com a demonstra
+o da evolu
+o das ferramentas de imposi
+o autom
+tica 
+Auto-Impose
+ no sistema.4a621175c238931b4410d8b520b21c4a5a6cb04d-1771527106967.png
+a627c09a-0a7d-4275-8ce0-d5facc8ae01be268ea9941f597c9a89de5b12887a2f1556c4f66
+HComando Fill: Preenchimento autom
+tico de toda a montagem c
+a627c09a-0a7d-4275-8ce0-d5facc8ae01bed95700a659941e0368d1d7e36936d69311df039
+HComando Fill: Preenchimento autom
+tico de toda a montagem com uma 
+nica p
+gina.2026-02-19T16:42:15.762Z2026-02-19T16:42:15.762Z
+0b46b219-b4b8-4178-ba86-5d63fcdf274ded95700a659941e0368d1d7e36936d69311df039
+Carregamento seletivo de p
+ginas PDF 
+somente pares ou somente 
+mpares
+.2026-02-19T16:42:15.756Z2026-02-19T16:42:15.756Z
+ad8fdffa-2db9-417a-bb56-7e9c920d55c1ed95700a659941e0368d1d7e36936d69311df039
+Atalhos de produtividade: Uso da tecla 
+ para rotacionar e ajustar p
+ginas.2026-02-19T16:42:15.750Z2026-02-19T16:42:15.750Z
+199849a6-ecbc-410c-95ff-b5033fab2885ed95700a659941e0368d1d7e36936d69311df039
+Pagina
+o editorial: Diferen
+a entre os 
+ndices de Room List e Label.2026-02-19T16:42:15.743Z2026-02-19T16:42:15.743Z
+04819afa-fece-444b-9fae-e734172a611fed95700a659941e0368d1d7e36936d69311df039
+XGest
+o de p
+ginas rejeitadas e inclus
+o manual de p
+ginas brancas.2026-02-19T16:42:15.735Z2026-02-19T16:42:15.735Z
+9f0583ac-540d-44a3-99e4-d9d043e1268bed95700a659941e0368d1d7e36936d69311df039
+Substitui
+o de p
+ginas individuais na montagem utilizando a tecla Shift.2026-02-19T16:42:15.728Z2026-02-19T16:42:15.7
+7bcc2983-537f-4c9f-bcfe-78135aa547feed95700a659941e0368d1d7e36936d69311df039
+Significado visual das cores no sistema: Cores de produtos vs. estados de rejei
+o.2026-02-19T16:42:15.720Z2026-02-19T16:42:15.720Z
+6021a894-509f-4661-9e23-7fed4d31248bed95700a659941e0368d1d7e36936d69311df039
+Recursos de ajuda: Utiliza
+o do User Guide e acesso 
+ Apogee Network.2026-02-19T16:42:15.711Z2026-02-19T16:42:15.711Z
+0c63ad70-4e60-4612-8a39-f8efcff2cd01ed95700a659941e0368d1d7e36936d69311df039
+Procedimento para realiza
+o de backup manual do banco de dados.2026-02-19T16:42:15.701Z2026-02-19T16:42:15.701Z
+f201acd3-43b7-4551-9d37-ee620ebceccded95700a659941e0368d1d7e36936d69311df039
+Alertas de sistema para reindexa
+o do banco de dados e erros no Job Store.2026-02-19T16:42:15.695Z2026-02-19T16:42:15.695Z
+704f088b-da96-45aa-a8bb-f0339383338ded95700a659941e0368d1d7e36936d69311df039
+O8Replica
+o e sincroniza
+o do banco de dados 
+significado do 
+cone verde de atividade
+.2026-02-19T16:42:15.689Z2026-02-19T16:42:15.689Z
+27ea2e2f-5144-48d6-9108-0c23cbac856fed95700a659941e0368d1d7e36936d69311df039
+Arquitetura do banco de dados: Fragmenta
+o de arquivos PDF e indexa
+o de tabelas.2026-02-19T16:42:15.680Z2026-02-19T16:42:15.680Z
+3cdf1432-5884-4ed6-8409-6d628ab4af55ed95700a659941e0368d1d7e36936d69311df039
+Processo de dele
+o de trabalhos e o tempo de perman
+ncia de 
+trabalhos fantasmas
+.2026-02-19T16:42:15.675Z2026-02-19T16:42:15.675Z
+05e1c26b-5872-44a5-b026-8e9fb5a73c37ed95700a659941e0368d1d7e36936d69311df039
+Job Housekeeping: Manuten
+o autom
+tica e limpeza do banco de dados 
+ meia-noite.2026-02-19T16:42:15.667Z2026-02-19T16:42:15.667Z
+6cdbd3e9-a4b9-4a31-8ce3-bb002a537452ed95700a659941e0368d1d7e36936d69311df039
+cnica para edi
+o simult
+nea de m
+ltiplos trabalhos em janelas separadas.2026-02-19T16:42:15.661Z2026-02-19T16:42:15.661Z
+f02972e7-af67-410a-8688-430829274d30ed95700a659941e0368d1d7e36936d69311df039
+Diagn
+stico de situa
+es em que o bot
+o de submeter n
+o habilita ap
+s edi
+es.2026-02-19T16:42:15.654Z2026-02-19T16:42:15.654Z
+5c422431-5019-4154-9f7e-d42fc1bcea5aed95700a659941e0368d1d7e36936d69311df039
+Boas pr
+ticas para zerar vari
+veis em modelos 
+templates
+ para evitar erros.2026-02-19T16:42:15.645Z2026-02-19T16:42:15.645Z
+9afce3ff75e744a418ab5a095838fe9ead6e09672
+lise t
+cnica de protocolos digitais: JDF e comuni
+a6382891f571df0f351b893f4f60f7e6a2a80f93s
+Gravador de Marcas: Regras de automa
+marcas fixas vs. manuais por m
+quina
+a6382891f571df0f351b893f4f60f7e6a2a80f93p
+tica de posicionamento de barra de cores e ajuste para acompanhar varia
+es de papel.9
+a6382891f571df0f351b893f4f60f7e6a2a80f93g
+gica de Ancoragem: Conceito de bordas e lados para posicionamento din
+mico de marcas.8
+a6382891f571df0f351b893f4f60f7e6a2a80f93f
+PPersonaliza
+o: Carregamento de arquivos PS/PDF externos para marcas da empresa.7
+a6382891f571df0f351b893f4f60f7e6a2a80f93d
+Hierarquia de Marcas: Diferen
+a entre marcas de p
+ folha de dobra e folha de impress
+a6382891f571df0f351b893f4f60f7e6a2a80f93a
+Gerenciamento de Marcas: Escalas de calibra
+o Agfa e elementos visuais de qualidade.5
+a6382891f571df0f351b893f4f60f7e6a2a80f93U_xModos Digitais: Cut & Stack 
+corte e empilhamento
+ Booklet e Step & Repeat.4
+a6382891f571df0f351b893f4f60f7e6a2a80f93Tu
+dulo de Impress
+o Digital: Uso do Auto-impose.3
+a6382891f571df0f351b893f4f60f7e6a2a80f93D
+o de impressoras virtuais com 
+a Zero
+ para casos especiais de orelha.2B
+a6382891f571df0f351b893f4f60f7e6a2a80f93
+Test Empty String
+a6382891f571df0f351b893f4f60f7e6a2a80f93
+Test Undefined
+9afce3ff75e744a418ab5a095838fe9ead6e0967
+Encerramento e solicita
+o da lista de d
+vidas para o retreinamento avan
+9afce3ff75e744a418ab5a095838fe9ead6e0967
+Planejamento para envolver t
+cnicos das impressoras na identifica
+o de portas espec
+ficas.
+9afce3ff75e744a418ab5a095838fe9ead6e096782
+Demonstra
+o do aplicativo de conex
+o para Digital Front-End 
+ e Fiery.
+9afce3ff75e744a418ab5a095838fe9ead6e09672
+lise t
+cnica de protocolos digitais: JDF e comunica
+o via HTTP na porta 8010.
+9afce3ff75e744a418ab5a095838fe9ead6e0967
+Recomenda
+o para uso de conta de servi
+o para gest
+o do portal.
+9afce3ff75e744a418ab5a095838fe9ead6e0967
+Sucesso na valida
+o do teste de envio de e-mail para aprova
+9afce3ff75e744a418ab5a095838fe9ead6e0967&D
+Retomada da configura
+o de e-mail com o endere
+o SMTP do servidor Mailer.
+9afce3ff75e744a418ab5a095838fe9ead6e0967
+Estrat
+gias de automa
+o para aprova
+pida e gest
+o de alta demanda.
+9afce3ff75e744a418ab5a095838fe9ead6e0967
+Conceitos do Portal: Diferen
+a entre colabora
+o e portal de aprova
+9afce3ff75e744a418ab5a095838fe9ead6e0967
+Discuss
+o sobre o cronograma de treinamento
+ instala
+o remota e c
+lculo de horas.
+9afce3ff75e744a418ab5a095838fe9ead6e0967
+Defini
+o de modelos de trabalho 
+templates
+ e padr
+es de nomenclatura 
+Ano/OS/T
+9afce3ff75e744a418ab5a095838fe9ead6e0967
+Comparativo de arquitetura: integra
+o de m
+dulos no Apogee vs. Speedflow.
+9afce3ff75e744a418ab5a095838fe9ead6e0967
+-requisitos para automa
+o: dom
+nio da montagem manual e configura
+o de templates.
+9afce3ff75e744a418ab5a095838fe9ead6e0967
+Alinhamento para a pr
+xima semana de treinamento: automa
+o e esclarecimento de d
+vidas.
+9afce3ff75e744a418ab5a095838fe9ead6e0967
+uPTentativa de autentica
+o usando usu
+rio e senha da rede da C
+mara.
+9afce3ff75e744a418ab5a095838fe9ead6e0967
+pTestes de envio de e-mail e an
+lise de erros de conex
+o com o servidor 
+9afce3ff75e744a418ab5a095838fe9ead6e0967
+PConfigura
+tica do servidor de correio eletr
+nico 
+ no Apogee.
+9afce3ff75e744a418ab5a095838fe9ead6e0967
+Prioridade para configura
+o das credenciais de e-mail do portal.
+9afce3ff75e744a418ab5a095838fe9ead6e0967
+6hSitua
+o atual do fluxo digital: montagem manual e envio de PDF offline.
+ac6f9b3e-4898-4b94-8b83-2c2adda77289v
+d5d18a4e-9be2-46d4-b19a-ac397a163614y
+d3348d9c-0901-40ca-b6bf-2bdf84489e3b
+afae2549-5c31-4ac5-93f4-e441cf29b410
+ad8fdffa-2db9-417a-bb56-7e9c920d55c1
+Td7b6ad4a-9b06-4656-8b19-06e978678679
+d771bdf2-62c2-400f-bba9-5d2aa3b1cfd5Q
+d73d3f75-b621-40ce-8bc3-ad0ed9c3aff5
+d47a7576-6571-42c7-9f03-cba5c3b99f74
+b182235d-c974-445c-909a-14c9f35d8862
+Rd8fc87fe-74c0-4806-a1e2-665fdf3fb044o
+d7d49954-6ed4-46e3-8275-a7f0b08b3048d
+c8aab469-8744-4494-ac36-2cf04c246dd0
+d91c0d32-6257-4fc2-8427-3c624706c5d5
+c198ae0e-1b9d-4b88-aade-d5ddf9cde6f7
+bcb46987-3c01-449c-a918-e127773ee712
+cf89c0f2-440b-4603-8cc9-6a13d7c5f68b
+dc13df6f-059b-4ef6-8d02-62d125caa076
+c2dccf9e-dde0-4f7f-b85b-3004ba0d44ce
+bd3cdf87-578d-4a71-b31b-5efac2bff6baq
+bcb22139-ef1e-4fa8-95d0-f8f0fd379a35
+Se5b90bca-439f-415a-b04f-a50411e10401W
+b94c91b4-6a8e-4b8f-a7c8-62f27a4788bd
+b86bdeb0-5eea-4e18-84c5-aea24db08101
+Se6953695-890e-400e-9634-dd9292ac3747i
+b79f08c7-295f-4ccb-a8c1-18e977047d60
+b7872987-684f-495d-a3a7-a4cca2d07bd1
+Tb723ad68-cbbe-4849-a3d4-6a17469eccde
+b5f15e4d-ad3e-4a60-95c4-17c63f32e978
+b5ac296a-9c00-49a2-9827-3265ab4f9e79
+e7d103f5-ae75-431f-9ca7-3a2eb6d7e4fdV
+b3922b86-7815-4178-9b17-519ca02114d1
+f3bd5f09-b2b2-4524-8dca-39b2211a5856e
+bf26d350-b0d2-4f2f-b88f-4f4f1814e331
+cc8dbd11-720b-4f42-9ae9-ad54b7e47701
+e4069311-9fd4-49e3-94fe-3270f12380bc
+e3a8bbdd-9a8e-448e-9da7-83878314d6ea
+de10f737-85eb-4200-973c-b975b7d25b70
+dc004f7e-23f9-4cf7-9824-de513943268a
+bf6b65f6-8425-4a0c-8301-56a5093a70a8
+bf970680-cf21-4633-921e-9ea46f455708
+c569ca7a-9b00-4083-a655-1291aad31a24
+ea7ba224-3923-415e-b771-edc6bc9dee2b
+9e7a3c014-ec2f-4b63-ac01-ae1dc2906829
+be12c810-d72b-4294-8432-2cfdc3923251
+fb346bd9-e449-4a89-89b9-6854ac4e7d34
+Qfeb8c6c6-6e24-44c5-af82-23f892d3709f
+fc3abfb6-0335-41f3-85bb-c312b330049e
+fbc7c48c-2378-4ce2-bef4-a2f1700bd36c
+faedf1ef-3a44-459b-adb2-3cdf6e7120c0
+f6b75388-07ed-4a4c-9c74-547855799ca0
+f5cf08fa-670f-4fa8-9adc-dbb5cbbaa47d/
+f41ea89f-91fe-4357-8ea5-098d37394be5D
+f3cb6c37-3859-4721-a0b0-fb5cd37a183a
+f3bd5f09-b2b2-4524-8dca-39b2211a5856e
+f201acd3-43b7-4551-9d37-ee620ebceccd
+f02972e7-af67-410a-8688-4308
+ffcb1ead-9ac9-414e-a12b-8725c641044b
+ff5d90d2-f6a1-43d2-8c89-6191a03327a6
+fdc67b3e-57f0-4047-9a31-ff6d3321adce
+fb346bd9-e449-4a89-89b9-6854ac4e7d34
+f9f9e183-d01e-4963-b94d-7615764b6f35
+f96e9076-a27e-46ba-b8b2-4b31de50fd1f
+f7986d27-ab44-4f4c-840a-0fb1c383896d
+f4680d21-0ba2-4bea-9a3b-42541742df15
+Tf201acd3-43b7-4551-9d37-ee620ebceccd
+f02972e7-af67-410a-8688-430829274d30
+eecff83b-6407-40fb-9b03-c5356c7d64ac
+ee65205e-5093-4fbe-8554-0d6125b761e5
+ac04268f-9525-4d8f-9067-9068a1113b18S
+ab57d34b-9830-4856-b4df-24869404ac7b
+aa0bf2e6-2578-413b-868c-f56ee16df31fk
+Ka91e8021-ae03-4710-b622-03bccad5929dN
+a8fe5505-62d0-4930-bde6-43edfa854aa0
+a79a9f4d-9fa6-4e38-a7fe-9ac1f607bd8f
+a781b1f7-cd43-427b-b28f-858dd3d26947
+a750d56b-786e-4a14-aff3-6c3a1f125984
+a627c09a-0a7d-4275-8ce0-d5facc8ae01b
+Ra588f653-30df-4dd0-95a0-2de4dbb9b8ee.
+d32a51d3-1f15-4097-8f2d-299be2b35185
+d317d666-dc7c-46dc-adb5-109ebd5d835fp
+Rce014085-32c4-4263-9ce9-f6f42068897f
+cd64523b-c7ad-4cae-bfe3-cfa8578d4e7eG
+ccc19e25-fb89-43b7-bfd9-099e7588d8af
+cac1c792-4bed-435d-9aef-c682f25eede6
+ca602ec5-d938-471b-85d7-a6afa5068cc3K
+c9392d58-c2fa-4000-a5b1-c278f8ab9ae8
+c5803feb-5064-4713-bd0a-3a4b937cf739
+c526bf9a-9436-4a0e-ae6c-9be4e08109a4
+c4158b0a-2cce-4281-a6c5-b770b76c7692
+c2b7da0e-e65d-44f8-9d85-bbadb97b9fc6Z
+c11dfd67-ad8b-4b7e-b570-3f8ddae2fb19
+bdf55a25-9721-45ea-abd1-1de046f5912e
+287dfd69-3a14-4681-a891-43efb410ec6fe1b1c0289f1e5bce5f1fb124205463f97e378c74
+HUso da tecla 
+ para repeti
+o e compensa
+o de corte
+287dfd69-3a14-4681-a891-43efb410ec6fd18a13283cf4d3b24368f01b8402a31b72e82b73
+HUso da tecla 
+ para repeti
+o e compensa
+o de corte duplo.2026-02-19T16:44:01.622Z2026-02-19T16:44:01.622Z
+1241068c-53d9-4507-b1c2-6c3466d61670d18a13283cf4d3b24368f01b8402a31b72e82b73
+Diferencia
+o de produtos e impacto na abertura de cortes.2026-02-19T16:44:01.617Z2026-02-19T16:44:01.617Z
+7ab4e367-5225-45ba-9eaf-dd591e77abf3d18a13283cf4d3b24368f01b8402a31b72e82b73
+vidas sobre opera
+o de imposi
+o e montagem manual.2026-02-19T16:44:01.607Z2026-02-19T16:44:01.607Z
+071c7249-0da9-4dc6-90ed-8f29f61e4a8aed95700a659941e0368d1d7e36936d69311df039
+8Fluxo de exporta
+o de 
+PDF de Chapa
+: Alternativa para bir
+s externos com atributos de CTP.2026-02-19T16:42:15.853Z2026-02-19T16:42:15.853Z
+b5ac296a-9c00-49a2-9827-3265ab4f9e79ed95700a659941e0368d1d7e36936d69311df039n
+XGravador de Marcas: Regras para marcas autom
+ticas baseadas no tipo de impressora.2026-02-19T16:42:15.846Z2026-02-19T16:42:15.846Z
+605c241e-50de-4f39-a293-aae9c205011bed95700a659941e0368d1d7e36936d69311df039g
+Impacto de marcas que extrapolam o papel no dimensionamento final do PDF.2026-02-19T16:42:15.839Z202
+6-02-19T16:42:15.839Z
+169a78f3-50c2-45f2-9230-541292be4c9aed95700a659941e0368d1d7e36936d69311df039V
+o de acess
+rios ao PDF: Bordas
+ marcas de p
+gina e escalas via renderiza
+o.2026-02-19T16:42:15.829Z2026-02-19T16:42:15.829Z
+4f6c6240-ee3a-4c22-bf7c-324d62fa9851ed95700a659941e0368d1d7e36936d69311df039S
+A fun
+o do n
+ de Renderiza
+o em fluxos de exporta
+o para coletar atributos.2026-02-19T16:42:15.826Z2026-02-19T16:42:15.826Z
+be12c810-d72b-4294-8432-2cfdc3923251ed95700a659941e0368d1d7e36936d69311df039e
+Personaliza
+o de marcas vari
+veis: Inclus
+o de OS
+ Nome do Job e Descri
+o.2026-02-19T16:42:15.820Z2026-02-19T16:42:15.820Z
+fb346bd9-e449-4a89-89b9-6854ac4e7d34ed95700a659941e0368d1d7e36936d69311df039E
+Diferen
+a entre sa
+das TIF e PDF e o uso do Export Root para digital.2026-02-19T16:42:15.815Z2026-02-19T16:42:15.815Z
+75fd0892-ba3e-4624-8b3e-caa87a595c3ced95700a659941e0368d1d7e36936d69311df039B
+Configura
+o e cadastro de novos formatos de papel no Vis
+o do Sistema.2026-02-19T16:42:15.811Z2026-02-19T16:42:15.811Z
+333286c9-254e-407c-919a-de0c5472e780ed95700a659941e0368d1d7e36936d69311df039
+Monitoramento de mem
+ria do servidor e reinicializa
+o de processos 
+ travados.2026-02-19T16:42:15.804Z2026-02-19T16:42:15.804Z
+4fb851dc-4dfb-4c44-a070-eb0a905f6518ed95700a659941e0368d1d7e36936d69311df039
+Identifica
+o de gargalos e travamentos no est
+gio de verifica
+o de arquivos 
+Preflight
+.2026-02-19T16:42:15.797Z2026-02-19T16:42:15.797Z
+1aa13794-67ae-45ad-8b3e-ec155f9c7cefed95700a659941e0368d1d7e36936d69311df0399
+0Gerenciamento de prioridades de processamento e impacto na fila de trabalhos.2026-02-19T16:42:15.79
+1Z2026-02-19T16:42:15.791Z
+68762e5b-8126-43da-89db-c43633ae9ee8ed95700a659941e0368d1d7e36936d69311df0397w8Impacto de arquivos m
+al estruturados 
+ Powerclip
+ no desempenho do Preflight.2026-02-19T16:42:15.783Z2026-02-19T16:42:15.783Z
+784356c9-c663-4249-874c-aea9155cc40ced95700a659941e0368d1d7e36936d69311df0391
+Verifica
+cnica de caixas de PDF 
+ Media
+ via Acrobat.2026-02-19T16:42:15.777Z2026-02-19T16:42:15.777Z
+27968466-5b2d-4e3f-82e4-80b64a8ec702ed95700a659941e0368d1d7e36936d69311df039
+Ajuste e centraliza
+o do formato original do PDF ao formato final de imposi
+o.2026-02-19T16:42:15.770Z2026-02-19T16:42:15.770Z
+1b551961-6e53-4540-bfb4-55ba4e95f752e1b1c0289f1e5bce5f1fb124205463f97e378c74L
+o editorial: Adicionando capas a um miolo e o uso de 
+partes
+1b551961-6e53-4540-bfb4-55ba4e95f752d18a13283cf4d3b24368f01b8402a31b72e82b73L
+o editorial: Adicionando capas a um miolo e o uso de 
+partes
+.2026-02-19T16:44:01.702Z2026-02-19T16:44:01.702Z
+ab57d34b-9830-4856-b4df-24869404ac7bd18a13283cf4d3b24368f01b8402a31b72e82b73
+Demonstra
+o de modelos de montagem f
+sica e 
+reas de freio na chapa.2026-02-19T16:44:01.697Z2026-02-19T16:44:01.697Z
+4e999e33-1303-4297-87c7-cb72b378cd86d18a13283cf4d3b24368f01b8402a31b72e82b73
+HRepeti
+o de aberturas de lombada em todos os cadernos selecionados.2026-02-19T16:44:01.691Z2026-02-19T16:44
+:01.691Z
+3a10b78c-7167-4d9f-931f-b79c86c75b9ed18a13283cf4d3b24368f01b8402a31b72e82b7386
+Explica
+cnica sobre o freio de impress
+freio da rodana
+ e sua configura
+o.2026-02-19T16:44:01.689Z2026-02-19T16:44:01.689Z
+b182235d-c974-445c-909a-14c9f35d8862d18a13283cf4d3b24368f01b8402a31b72e82b73.
+Defini
+o de cadernos e sequ
+ncia de imposi
+o para lombada quadrada.2026-02-19T16:44:01.685Z2026-02-19T16:44:01.685Z
+4672e35c-3746-46d9-97bf-838000da745cd18a13283cf4d3b24368f01b8402a31b72e82b73
+Configura
+es de abertura 
+grampo canoa vs. brochura
+.2026-02-19T16:44:01.681Z2026-02-19T16:44:01.681Z
+f4680d21-0ba2-4bea-9a3b-42541742df15d18a13283cf4d3b24368f01b8402a31b72e82b73&P
+tica: Criando novo modelo e adicionando pe
+as padr
+o a um produto.2026-02-19T16:44:01.677Z2026-02-19T16:44:01.677Z
+bf6b65f6-8425-4a0c-8301-56a5093a70a8d18a13283cf4d3b24368f01b8402a31b72e82b73
+CXNavega
+o entre folhas e visualiza
+o de verso na montagem.2026-02-19T16:44:01.675Z2026-02-19T16:44:01.675Z
+848fd060-9849-4c7b-b518-ba355b051fefd18a13283cf4d3b24368f01b8402a31b72e82b73 A
+gica de encaixe por quantidade no Auto-Impose.2026-02-19T16:44:01.672Z2026-02-19T16:44:01.672Z
+bf970680-cf21-4633-921e-9ea46f455708d18a13283cf4d3b24368f01b8402a31b72e82b73
+Discuss
+o sobre o uso do Auto-Impose para materiais planos 
+Flatwork
+.2026-02-19T16:44:01.669Z2026-02-19T16:44:01.669Z
+afae2549-5c31-4ac5-93f4-e441cf29b410d18a13283cf4d3b24368f01b8402a31b72e82b73
+Processo de atualiza
+o de conte
+do de produ
+s edi
+es.2026-02-19T16:44:01.665Z2026-02-19T16:44:01.665Z
+68a13b2a-d569-42d8-84a3-0092ba4efff7d18a13283cf4d3b24368f01b8402a31b72e82b73
+Transi
+o de produto lado simples para lado duplo 
+frente e verso
+.2026-02-19T16:44:01.658Z2026-02-19T16:44:01.658Z
+c569ca7a-9b00-4083-a655-1291aad31a24d18a13283cf4d3b24368f01b8402a31b72e82b73
+S Repeti
+o de imposi
+o em partes compat
+veis.2026-02-19T16:44:01.655Z2026-02-19T16:44:01.655Z
+eecff83b-6407-40fb-9b03-c5356c7d64acd18a13283cf4d3b24368f01b8402a31b72e82b73
+o e duplica
+o de pe
+as e l
+minas em um produto 
+nico.2026-02-19T16:44:01.651Z2026-02-19T16:44:01.651Z
+0d128685-bced-4db8-863f-366ee9c3a002d18a13283cf4d3b24368f01b8402a31b72e82b73
+HEspa
+amento entre elementos vertical e horizontal.2026-02-19T16:44:01.646Z2026-02-19T16:44:01.646Z
+ffcb1ead-9ac9-414e-a12b-8725c641044bd18a13283cf4d3b24368f01b8402a31b72e82b73
+HConfigura
+es de pin
+a padr
+Generic Press
+ e deslocamento de pin
+a.2026-02-19T16:44:01.641Z2026-02-19T16:44:01.641Z
+9a684733-7458-4338-9dde-1669b525d9c5d18a13283cf4d3b24368f01b8402a31b72e82b73
+o de perfis de regras de layout 
+ex: Corte Seco
+.2026-02-19T16:44:01.633Z2026-02-19T16:44:01.633Z
+82fa0f72-1d78-48b3-9884-c99a1b2a244dd18a13283cf4d3b24368f01b8402a31b72e82b73
+Ajustes de cortes de p
+gina e centraliza
+o no Inspector.2026-02-19T16:44:01.626Z2026-02-19T16:44:01.626Z
+660406e34a78b29ad78179537367d22219851773
+Discuss
+cnica sobre o motor de desti
+ed95700a659941e0368d1d7
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Gerenciamento de filas de renderiza
+o e libera
+o manual de arquivos TIFF.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Interpreta
+o de 
+cones de status do fluxo 
+ Export
+ Portal
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Processamento de Preflight Normalize e monitoramento de carga de trabalho.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Conceitos avan
+ados de visibilidade e colabora
+o no Portal de Aprova
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+XInterface de edi
+o: comportamento din
+mico das abas de configura
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Diferen
+a estrutural entre Order e Job e nomenclatura de servi
+ed95700a659941e0368d1d7e36936d6931
+edaa82351b2bb5ab9415f6c432b6f53641c5e808/5
+Estrutura de pastas do sistema 
+Echo 3 DVD
+ e riscos de altera
+o de nomenclatura.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Tratamento de erros de dimensionamento de chapa e limites de m
+dia de sa
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Arquitetura T
+cnica: Datastore
+ fragmenta
+o de arquivos 
+prefixo J
+ e banco de dados.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Uso de vari
+veis de sistema e configura
+o da raiz do Hot Folder 
+Hot Folder Root
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+o entre Par
+metros e Templates e comportamento de Hot Folders.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+o de rejei
+es: logs de erros
+ motivos e restaura
+o de estados de trabalho.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808u0Licen
+as do portal de aprova
+o e gerenciamento de contas de usu
+rios.
+ed95700a659941e0368d1d7e36936d69311df039
+8Fluxo de exporta
+o de 
+PDF de Chapa
+: Alternativa para bir
+s externos com atributos de CTP.
+ed95700a659941e0368d1d7e36936d69311df039n
+XGravador de Marcas: Regras para marcas autom
+ticas baseadas no tipo de impressora.
+ed95700a659941e0368d1d7e36936d69311df039g
+Impacto de marcas que extrapolam o papel no dimensionamento final do PDF.
+ed95700a659941e0368d
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Personaliza
+o de fluxos de trabalho para demandas de produ
+o padronizadas.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808Y
+Configura
+o de esquemas de dobra e par
+metros t
+cnicos do Auto-Impose.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808U
+PDiferen
+as entre Imposi
+o Manual e Auto-Impose em fluxos automatizados.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808S
+Evolu
+o hist
+rica da imposi
+o em Hot Tickets 
+o 7 vs. Vers
+edaa82351b2bb5ab9415f6c432b6f53641c5e808L
+tica com Hot Tickets: convers
+o para tons de cinza
+ sangrias e fluxos de sa
+pidos.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808K
+xIntrodu
+o aos Hot Tickets 
+Modelos R
+pidos
+ e automa
+o de pr
+-impress
+edaa82351b2bb5ab9415f6c432b6f53641c5e808J8
+Interpreta
+o de 
+cones de status espec
+ficos ao n
+vel de trabalho 
+edaa82351b2bb5ab9415f6c432b6f53641c5e808GapMonitoramento da comunica
+o com impressoras digitais e 
+cones de status.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808E
+Message Border: alertas globais de erros do sistema e comunica
+o de rede.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Resolu
+o de erros do instalador cliente e gest
+o de compartilhamentos de rede.
+edaa82351b2bb5ab9415f6c432b6f53641c5e8087
+0Replica
+o de backups do banco de dados e pastas de servi
+ECO3 files
+edaa82351b2bb5ab9415f6c432b6f53641c5e8083l
+Procedimentos de download e instala
+o de atualiza
+es autom
+ticas de software.
+edaa82351b2bb5ab9415f6c432b6f53641c5e8082
+Gerenciamento do banco de dados PostgreSQL e do Update Manager.
+199add80-2620-435a-a782-5a2dbfad4fad1f953cec7ad8f8360153f83d20ac3c1d2c43f17c
+Como alterar a quantidade de p
+ginas ou partes em produtos j
+ criados.2026-02-19T16:45:28.332Z2026-02-20T16:30:47.405Zteste 2
+4d83d9f0-8709-47a2-8c45-e169d486fc491f953cec7ad8f8360153f83d20ac3c1d2c43f17c
+Como transformar um trabalho finalizado em um modelo de imposi
+Job Template
+.2026-02-19T16:45:28.365Z2026-02-19T16:45:28.365Z
+bcb46987-3c01-449c-a918-e127773ee7121f953cec7ad8f8360153f83d20ac3c1d2c43f17c
+o de Templates: organiza
+ duplica
+o e nomenclatura de tickets.2026-02-19T16:45:28.361Z2026-02-19T16:45:28.361Z
+cf89c0f2-440b-4603-8cc9-6a13d7c5f68b1f953cec7ad8f8360153f83d20ac3c1d2c43f17c
+Automotiza
+o de layouts Vade Mecum atrav
+s do Auto-Impose.2026-02-19T16:45:28.355Z2026-02-19T16:45:28.355Z
+ff5d90d2-f6a1-43d2-8c89-6191a03327a61f953cec7ad8f8360153f83d20ac3c1d2c43f17c
+Uso de Esquemas de Numera
+ e Se
+es para layouts complexos.2026-02-19T16:45:28.344Z2026-02-19T16:45:28.344Z
+c2dccf9e-dde0-4f7f-b85b-3004ba0d44ce1f953cec7ad8f8360153f83d20ac3c1d2c43f17c
+jpDesafio t
+cnico: Imposi
+o de 
+Vade Mecum
+ginas invertidas e intercaladas
+.2026-02-19T16:45:28.338Z2026-02-19T16:45:28.338Z
+199add80-2620-435a-a782-5a2dbfad4fad4541a8d7a77067664d35b56c468b111c2919c175
+Como alterar a quantidade de p
+ginas ou partes em produtos j
+ criados.2026-02-19T16:45:28.332Z2026-02-19T16:45:28.332Z
+85e30681-6ace-4fdc-8ed9-3cb975b12dfa1f953cec7ad8f8360153f83d20ac3c1d2c43f17cProblemas de interface: 
+es desabilitadas e permiss
+es de perfil de usu
+rio.2026-02-19T16:45:28.326Z2026-02-19T16:45:28.326Z
+bf26d350-b0d2-4f2f-b88f-4f4f1814e331d18a13283cf4d3b24368f01b8402a31b72e82b73
+xComparativo visual entre arquivos originais e resultados rasterizados2026-02-19T16:44:01.750Z2026-0
+2-19T16:44:01.750Z
+cc8dbd11-720b-4f42-9ae9-ad54b7e47701d18a13283cf4d3b24368f01b8402a31b72e82b73
+Extra
+o de p
+ginas espec
+ficas via Acrobat para corre
+o pontual.2026-02-19T16:44:01.746Z2026-02-19T16:44:01.746Z
+fdc67b3e-57f0-4047-9a31-ff6d3321adced18a13283cf4d3b24368f01b8402a31b72e82b73
+Discuss
+o sobre o tempo de processamento ao converter arquivos em curvas.2026-02-19T16:44:01.743Z2026-02-19T
+16:44:01.743Z
+b86bdeb0-5eea-4e18-84c5-aea24db08101d18a13283cf4d3b24368f01b8402a31b72e82b73
+Identifica
+o e intera
+o com o 
+bonequinho azul
+notifica
+o fatais
+.2026-02-19T16:44:01.739Z2026-02-19T16:44:01.739Z
+880b197e-e85f-4ebf-84c5-eec41b6f4bafd18a13283cf4d3b24368f01b8402a31b72e82b73
+Diferen
+a entre Normalize 
+Distiller
+ e Preflight no fluxo de trabalho.2026-02-19T16:44:01.736Z2026-02-19T16:44:01.736Z
+02c3abff-948a-4e71-b00e-953e8eecaf48d18a13283cf4d3b24368f01b8402a31b72e82b73
+Uso pr
+tico de Hot Tickets para converter PDF em curvas e cinza.2026-02-19T16:44:01.732Z2026-02-19T16:44:01
+.732Z
+24d7730e-c91f-4614-9878-a8340f1e8bd2d18a13283cf4d3b24368f01b8402a31b72e82b73
+Estrat
+gias de convers
+o para PB 
+Preto e Branco
+ no Render vs. Preflight.2026-02-19T16:44:01.727Z2026-02-19T16:44:01.727Z
+bcb22139-ef1e-4fa8-95d0-f8f0fd379a35d18a13283cf4d3b24368f01b8402a31b72e82b73
+Gerenciamento de cores: Convers
+o de RGB para Preto e perfis ISO.2026-02-19T16:44:01.724Z2026-02-19T16:44:01.724Z
+d3348d9c-0901-40ca-b6bf-2bdf84489e3bd18a13283cf4d3b24368f01b8402a31b72e82b73W
+Gerenciador de dobras e prioriza
+o de esquemas de dobra.2026-02-19T16:44:01.719Z2026-02-19T16:44:01.719Z
+de10f737-85eb-4200-973c-b975b7d25b70d18a13283cf4d3b24368f01b8402a31b72e82b73Q
+Configura
+o de produtos compensados por gramatura.2026-02-19T16:44:01.714Z2026-02-19T16:44:01.714Z
+7f3558c0-de75-4e2f-acb4-31d4960f28c7d18a13283cf4d3b24368f01b8402a31b72e82b73NC
+Impacto da gramatura do papel na compensa
+o de encolhimento 
+Creep
+.2026-02-19T16:44:01.708Z2026-02-19T16:44:01.708Z
+a6382890
+a6382891f571df0f351b893f4f60f7e6a2a80f93d
+a6382891f571df0f351b893f4f60f7e6a2a80f93a
+a6382891f571df0f351b893f4f60f7e6a2a80f93U_x4
+a6382891f571df0f351b893f4f60f7e6a2a80f2
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73W
+d18a13283cf4d3b24368f01b8402a31b72e82b73Q
+d18a13283cf4d3b24368f01b8402a31b72e82b73NC
+d18a13283cf4d3b24368f01b8402a31b72e82b73L
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73&P
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73 A
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe:
+e1b1c00
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe5
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe5
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe/p
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe&L
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+a6382891f571df0f351b893f4f60f7e6a2a80f93D
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+a6382891f571df0f351b893f4f60f7e6a2a80f93
+a6382891f571df0f351b893f4f60f7e6a2a80f93
+a6382891f571df0f351b893f4f60f7e6a2a80f93u
+a6382891f571df0f351b893f4f60f7e6a2a80f93s
+a6382891f571df0f351b893f4f60f7e6a2a80f93p
+a6382891f571df0f351b893f4f60f7e6a2a80f93g
+a6382891f571df0f351b893f4f60f7e6a2a80f93f
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbeT.
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbeQ
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbeP
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbeG
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbeCZ0o1
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b7386
+d18a13283cf4d3b24368f01b8402a31b72e82b73.
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+a6382891f571df0f351b893f4f60f7e6a2a80f93Tu
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+e1b1c0289f1e5bce5f1fb124205463f97e378c74
+e1b1c0289f1e5bce5f1fb124205463f97e378c74
+e1b1c0289f1e5bce5f1fb124205463f97e378c74
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+e4069311-9fd4-49e3-94fe-3270f12380bc7acab91367fe83a66d6c806f4efb2c02234fa735
+HGerenciamento de Cores: cria
+o de par
+metros para manter ou converter Spots para CMYK.2026-02-19T16:47:18.128Z2026-02-19T16:47:18.128Z
+f96e9076-a27e-46ba-b8b2-4b31de50fd1f7acab91367fe83a66d6c806f4efb2c02234fa735&1XDiscuss
+o sobre notifica
+es de cores especiais 
+Pantone
+ e tomada de decis
+o operacional.2026-02-19T16:47:18.123Z2026-02-19T16:47:18.123Z
+5bf4230a-df15-4bff-862f-4075863b4b617acab91367fe83a66d6c806f4efb2c02234fa735
+dulo de Preflight: uso de padr
+es Standard e perfis de corre
+o autom
+tica.2026-02-19T16:47:18.117Z2026-02-19T16:47:18.117Z
+6ea0d6bc-26a1-4533-9d3f-3e3e0e3a37367acab91367fe83a66d6c806f4efb2c02234fa735
+Nomenclatura de Parameter Sets 
+prefixo SFC
+ e limpeza de par
+metros de f
+brica.2026-02-19T16:47:18.112Z2026-02-19T16:47:18.112Z
+18296af5-9729-492b-8d94-59aff7faf5f37acab91367fe83a66d6c806f4efb2c02234fa735
+Configura
+o do n
+ Normalize: diferen
+as entre perfis com e sem Render 
+.2026-02-19T16:47:18.107Z2026-02-19T16:47:18.107Z
+468217f5-e038-48ef-83de-2f7cf91b0a997acab91367fe83a66d6c806f4efb2c02234fa735
+Configura
+o do n
+ de Entrada 
+Input
+ e sele
+o de padr
+es de Hot Folder.2026-02-19T16:47:18.102Z2026-02-19T16:47:18.102Z
+f7986d27-ab44-4f4c-840a-0fb1c383896d7acab91367fe83a66d6c806f4efb2c02234fa735
+o de um 
+Blank Job
+ para demonstra
+o da montagem de fluxo do zero.2026-02-19T16:47:18.098Z2026-02-19T16:47:18.098Z
+c8aab469-8744-4494-ac36-2cf04c246dd07acab91367fe83a66d6c806f4efb2c02234fa735
+tica de duplica
+o e modifica
+o de templates a partir de modelos existentes.2026-02-19T16:47:18.094Z2026-02-19T16:47:18.094Z
+13e49604-f2cf-4d19-b7cb-f78dd05d3cfa7acab91367fe83a66d6c806f4efb2c02234fa735
+xGerenciamento de Templates padr
+em negrito
+ e facilita
+o para o operador.2026-02-19T16:47:18.090Z2026-02-19T16:47:18.090Z
+d73d3f75-b621-40ce-8bc3-ad0ed9c3aff57acab91367fe83a66d6c806f4efb2c02234fa735
+Organiza
+o de modelos: cria
+o de categorias de templates para Offset e Digital.2026-02-19T16:47:18.085Z2026-02-19T16:47:18.085Z
+972772b9-19b1-4c0f-b791-71a2ffc217057acab91367fe83a66d6c806f4efb2c02234fa735
+Explica
+o sobre reprocessamento de l
+minas e gera
+o autom
+tica de CIP3 
+Ink Drive
+.2026-02-19T16:47:18.077Z2026-02-19T16:47:18.077Z
+0e283a18-7cbf-4ea9-9ea0-0b54123d1e347acab91367fe83a66d6c806f4efb2c02234fa735
+XProcedimentos para reenvio e regenera
+o de arquivos no fluxo de trabalho.2026-02-19T16:47:18.068Z2026-02-19T16:47:18.068Z
+55568efc-baea-4c03-8c40-9edfba01a0cd7acab91367fe83a66d6c806f4efb2c02234fa735
+Discuss
+o sobre localiza
+o de pastas de arquivos e reprocessamento de TIFFs.2026-02-19T16:47:18.060Z2026-02-19T16:47:18.060Z
+5982710d-81d2-4287-b5be-ebdc8b7f89b81f953cec7ad8f8360153f83d20ac3c1d2c43f17cQL
+Demonstra
+tica: Plugins do Acrobat para Check-out e edi
+o direta de PDFs.2026-02-19T16:45:28.394Z2026-02-19T16:45:28.394Z
+7752b0be-35dd-4cc3-8921-fe641c585ffb1f953cec7ad8f8360153f83d20ac3c1d2c43f17cF
+Limita
+es do sistema: identifica
+o de fontes rasterizadas vs. vetoriais.2026-02-19T16:45:28.387Z2026-02-19T16:45:28.387Z
+c198ae0e-1b9d-4b88-aade-d5ddf9cde6f71f953cec7ad8f8360153f83d20ac3c1d2c43f17c:
+0Automa
+o de Preflight: substituindo a an
+lise visual de formatos
+ overprint e resolu
+o.2026-02-19T16:45:28.380Z2026-02-19T16:45:28.380Z
+21aeeecd-2d1f-4ae5-9d87-3aa140da031e1f953cec7ad8f8360153f83d20ac3c1d2c43f17c7
+Erros comuns: impossibilidade de carregar documentos em modo de edi
+o.2026-02-19T16:45:28.376Z2026-02-19T16:45:28.376Z
+42e3db16-e425-40ed-b1d4-f2881a6f766d1f953cec7ad8f8360153f83d20ac3c1d2c43f17c
+Gerenciamento de cores: manter cores especiais vs. converter no RIP.2026-02-19T16:45:28.371Z2026-02-
+19T16:45:28.371Z
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+pia de par
+metros entre deriva
+Sinal de Maior/Menor
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Deriva
+o de sa
+das simult
+neas 
+CTP e Prova Digital/Plotter
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Recurso 
+Mante
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Diferen
+a entre Normalize 
+Distiller
+ e Preflight no fluxo de trabalho.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Uso pr
+tico de Hot Tickets para converter PDF em curvas e cinza.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Estrat
+gias de convers
+o para PB 
+Preto e Branco
+ no Render vs. Preflight.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Gerenciamento de cores: Convers
+o de RGB para Preto e perfis ISO.
+d18a13283cf4d3b24368f01b8402a31b72e82b73W
+Gerenciador de dobras e prioriza
+o de esquemas de dobra.
+d18a13283cf4d3b24368f01b8402a31b72e82b73Q
+Configura
+o de produtos compensados por gramatura.
+d18a13283cf4d3b24368f01b8402a31b72e82b73NC
+Impacto da gramatura do papel na compensa
+o de encolhimento 
+Creep
+d18a13283cf4d3b24368f01b8402a31b72e82b73L
+o editorial: Adicionando capas a um miolo e o uso de 
+partes
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Demonstra
+o de modelos de montagem f
+sica e 
+reas de freio na chapa.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+HRepeti
+o de aberturas de lombada em todos os cadernos selecionados.
+d18a13283cf4d3b24368f01b8402a31b72e82b7386
+Explica
+cnica sobre o freio de impress
+freio da rodana
+ e sua configura
+d18a13283cf4d3b24368f01b8402a31b72e82b73.
+Defini
+o de cadernos e sequ
+ncia de imposi
+o para lombada quadrada.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Configura
+es de abertura 
+grampo canoa vs. brochura
+d18a13283cf4d3b24368f01b8402a31b72e82b73&P
+tica: Criando novo modelo e adicionando pe
+as padr
+o a um produto.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+CXNavega
+o entre folhas e visualiza
+o de verso na montagem.
+d18a13283cf4d3b24368f01b8402a31b72e82b73 A
+gica de encaixe por quantidade no Auto-Impose.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Discuss
+o sobre o uso do Auto-Impose para materiais planos 
+Flatwork
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Processo de atualiza
+o de conte
+do de produ
+s edi
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Transi
+o de produto lado simples para lado duplo 
+frente e verso
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+S Repeti
+o de imposi
+o em partes compat
+veis.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+o e duplica
+o de pe
+as e l
+minas em um produto 
+nico.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+HEspa
+amento entre elementos vertical e horizontal.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+HConfigura
+es de pin
+a padr
+Generic Press
+ e deslocamento de pin
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+o de perfis de regras de layout 
+ex: Corte Seco
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Ajustes de cortes de p
+gina e centraliza
+o no Inspector.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+HUso da tecla 
+ para repeti
+o e compensa
+o de corte duplo.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+Diferencia
+o de produtos e impacto na abertura de cortes.
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+vidas sobre opera
+o de imposi
+o e montagem manual.
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Quick Proof: Impress
+o direta via arrasto e drivers GDI.y
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Configura
+o de caminhos de exporta
+o autom
+tica por OS.x
+6964ed3aae4d60fb1fdd4693f65183f737ef351a2026 Mes02 05 14H03 - Apogee - Aula Sem3 4Dia M.mp4mp42026 M
+es02 05 14H03   Apogee   Aula Sem3 4Dia M
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+201349c52aaf6d237baa9346ac9092d0768d2c302026 Mes02 05 13H59 - Apogee - Aula Sem3 4Dia M.mp4mp42026 M
+es02 05 13H59   Apogee   Aula Sem3 4Dia M
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+7e2de330aca72a147d05eb176f390a8e69b08fdc2026 Mes02 05 11H08 - Apogee - Aula Sem3 4Dia M.mp4mp42026 M
+es02 05 11H08   Apogee   Aula Sem3 4Dia M
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+9ab61b66bea10da596e7e16e1d910118fee172e92026 Mes02 05 09H38 - Apogee - Aula Sem3 4Dia M.mp4mp42026 M
+es02 05 09H38   Apogee   Aula Sem3 4Dia M
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+bb277fa5c8e9a70644d04c9b6686c1303af9c22d2026 Mes02 04 13H59 - Apogee - Aula Sem3 3Dia T.mp4mp42026 M
+es02 04 13H59   Apogee   Aula Sem3 3Dia T
+12026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+1954bbfbc377696ebc9d4d9590ee196479c2a29f2026 Mes02 04 10H02 - Apogee - Aula Sem3 3Dia M.mp4mp42026 M
+es02 04 10H02   Apogee   Aula Sem3 3Dia M
+uA2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+4728367b54cb730311982b29a248be29748ce8be2026 Mes02 03 14H38 - Apogee - Aula Sem3 2Dia M.mp4mp42026 M
+es02 03 14H38   Apogee   Aula Sem3 2Dia MDx
+s2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+bdbbd1ba7c8266d5e934d709216b669d59a07fb82026 Mes02 03 14H34 - Apogee - Aula Sem3 2Dia M.mp4mp42026 M
+es02 03 14H34   Apogee   Aula Sem3 2Dia M
+Z2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+f7def78c7c572dd3e8ac14747e0a46874f9ff8aa2026 Mes02 02 15H59 - Apogee - Aula Sem3 1Dia T.mp4mp42026 M
+es02 02 15H59   Apogee   Aula Sem3 1Dia TR
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+aaf1f0fef8adfa347a4e759a40e4b4eb303a36fc2026 Mes02 02 14H32 - Apogee - Aula Sem3 1Dia T.mp4mp42026 M
+es02 02 14H32   Apogee   Aula Sem3 1Dia TKA
+M2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+84b6c23eb56fafa07db2b3089307d3e293f590052026 Mes02 02 14H23 - Apogee - Aula Sem3 1Dia T.mp4mp42026 M
+es02 02 14H23   Apogee   Aula Sem3 1Dia T
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+5fdc629bd7b12fa639c6ef5f27313b36753e59a22025 Mes12 05 10H00 - Configs 
+Felipe
+.mp4mp42025 Mes12 05 10H00   Configs 
+Felipe
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+2982af9d24a35aa4beeeed72eccd0857882b891a2025 Mes11 27 14H00 - Apogee - Aula Sem2 4Dia T.mp4mp42025 M
+es11 27 14H00   Apogee   Aula Sem2 4Dia T
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+4a621175c238931b4410d8b520b21c4a5a6cb04d2025 Mes11 27 09H00 - Apogee - Aula Sem2 4Dia M.mp4mp42025 M
+es11 27 09H00   Apogee   Aula Sem2 4Dia M
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+725ac69b1eefa9b0c5aa8a0f15a1821852560a382025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia T.mp4mp42025 M
+es11 26 09H00   Apogee   Aula Sem2 3Dia T
+O2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+2c864291d5cac8f5ebeda121f66f61be8a4ac6372025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia M2.mp4mp42025 
+Mes11 26 09H00   Apogee   Aula Sem2 3Dia M2
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+3d9ea22a6714555545b1ea2c4af136b2ffc9e5ac2025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia M1.mp4mp42025 
+Mes11 26 09H00   Apogee   Aula Sem2 3Dia M1Vr
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+e1b1c0289f1e5bce5f1fb124205463f97e378c742025 Mes11 25 9H00 - Apogee - Aula Sem2 2Dia M.mp4mp42025 Me
+s11 25 9H00   Apogee   Aula Sem2 2Dia M
+BR2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+4541a8d7a77067664d35b56c468b111c2919c1752025 Mes11 25 14H30 - Apogee - Aula Sem2 2Dia T.mp4mp42025 M
+es11 25 14H30   Apogee   Aula Sem2 2Dia T
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+e1b1co
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe/p
+metros individuais de ret
+cula e sa
+da no fluxo misto.lq
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe5
+xEditorial Avan
+ado: Adi
+o de capas a produtos encadernados.m
+e1b1c0289f1e5bce5f1fb124205463f97e378c74 A
+gica de enu
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbeT.
+Problemas comuns de transpar
+ncia e modos de mesclagem 
+Multiply
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbeQ
+Uso de sangria da primeira capa para criar a lombada.rq
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbeP
+Estrat
+gias para receber capas 
+abertas vs. lombada separada
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbeG
+Uso do micr
+metro para alimentar a espessura da folha no c
+lculo.pr
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbeCZ0C
+lculo autom
+tico de largura de lombada baseada em gramatura.op
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe5
+Configura
+o de lombada
+ orelhas 
+flaps
+ginas casadas.n
+a6382891f571df0f351b893f4f60f7e6a2a80f93
+Estudo de Caso Final: Montagem de miolo 
+ginas
+ com capa integrada no mesmo ticket.
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+pia de par
+metros entre deriva
+Sinal de Maior/Menor
+.w nu
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Deriva
+o de sa
+das simult
+neas 
+CTP e Prova Digital/Plotter
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Recurso 
+Manter Resultados
+ para agilizar o reprocessamento.u
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Configura
+o de exibi
+o de sobreimpress
+Simulate Overprint
+ no Acrobat.t
+e1b1c0289f1e5bce5f1fb124205463f97e378c74
+vidas sobre opera
+o de imposi
+o e montagem manual.
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+PFluxo Misto: Gerenciamento de m
+ltiplas m
+quinas no mesmo trabalho.kx
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe&L
+Convers
+o para Preto e Branco diretamente na Renderiza
+Render
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+nPConfigura
+o de fluxo: Parar para an
+lise vs. Somente Alertar.in
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Divis
+o de p
+ginas duplas ou espelhadas 
+Resolve Spreads
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Convers
+o autom
+tica para Tons de Cinza 
+Greyscale
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+o autom
+tica de sangria espelhada 
+Bleed Creator
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Convers
+o de textos em curvas 
+Outlines
+ via Modelo R
+pido.eu
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+hUso de Modelos R
+pidos para exporta
+o e convers
+o de arquivos.dq
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+0Interpreta
+o de relat
+rios de Preflight 
+Avisos vs. Erros
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+PVerifica
+o de fontes
+ contornos cruzados e problemas de renderiza
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+RGB Device vs. Perfil ICC incorporado 
+Efeito Gray-out
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Auto-ajuste de Trim Box e identifica
+o de sangria.
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Configura
+o de par
+metros de Preflight por categoria._z
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+es de corre
+o autom
+tica 
+Achatamento
+ CMYK
+ Remo
+o de ICC
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+XDiferen
+cnicas: Transpar
+ncia e RGB em arquivos PDF/X.
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+Normas ISO e Vers
+es de PDF/X 
+ X-4 e o novo X-6
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+es da ind
+stria e o papel do Ghent Workgroup 
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe
+8Recursos de verifica
+o e gerenciamento de cores 
+Preflight ATP
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbe:
+Introdu
+ Normaliza
+o de PDF e Preflight.Y
+a6382891f571df0f351b893f4f60f7e6a2a80f93
+8Ajustes finais de pin
+a vari
+vel e compensa
+o de folha para grava
+o de chapas.
+c88ef595-9a2a-462f-858c-8f732434aee7660406e34a78b29ad78179537367d22219851773Introdu
+o ao projeto de troca do workflow Speedflow pelo Apogee.2026-02-19T2
+9d58ca31-2447-4e86-ac1e-0d6da6ae96392cfb7f6679355bd01d586bca3687f5376fd9c50b
+Discuss
+cnica sobre o motor de destila
+Normalize
+ vs. Distiller cl
+ssico.2026-02-19T22:10:29.273Z2026-02-19T22:10:29.273Z
+d92ec7d6-baf5-49d9-af39-bd44bb39dc952cfb7f6679355bd01d586bca3687f5376fd9c50b
+Manuten
+sica: Limpeza de trabalhos antigos e arquivamento.2026-02-19T22:10:29.268Z2026-02-19T22:10:29.268Z
+2f00b864-8ad8-4ae5-bf9c-1ca72c9e7a772cfb7f6679355bd01d586bca3687f5376fd9c50bw
+XDiferen
+a entre prova digital de layout e prova de contrato.2026-02-19T22:10:29.265Z2026-02-19T22:10:29.265Z
+b552ed93-5805-4927-844f-f0fcc299d4e32cfb7f6679355bd01d586bca3687f5376fd9c50b
+Gerenciamento de Sa
+da: Configura
+o de dispositivos CTP e filas de grava
+o.2026-02-19T22:10:29.260Z2026-02-19T22:10:29.260Z
+5480519a-e17e-4ba2-97f0-59a7d6a007ca2cfb7f6679355bd01d586bca3687f5376fd9c50bEF
+Visualiza
+o de Resultados: Uso do visualizador raster para conferir separa
+o de cores.2026-02-19T22:10:29.252Z2026-02-19T22:10:29.252Z
+2d6a2f4f-88f4-4c6b-a653-dffae1f699387acab91367fe83a66d6c806f4efb2c02234fa735R
+hImport
+ncia de nomes 
+nicos para evitar conflitos de automa
+o no banco de dados.2026-02-19T16:47:18.181Z2026-02-19T16:47:18.181Z
+62ff7d1d-1a11-45c6-b773-8ee2a969aae87acab91367fe83a66d6c806f4efb2c02234fa735M
+Automa
+o via Keywords: como o sistema associa o nome da m
+quina aos par
+metros de sa
+da.2026-02-19T16:47:18.176Z2026-02-19T16:47:18.176Z
+58c56f82-2c3d-4dfd-b57f-12f2b13080dd7acab91367fe83a66d6c806f4efb2c02234fa735G
+Corre
+cnica de orienta
+o de chapa 
+ e largura de m
+dia.2026-02-19T16:47:18.170Z2026-02-19T16:47:18.170Z
+2c87e510-7c64-4cc4-8d36-385df6fecd187acab91367fe83a66d6c806f4efb2c02234fa735B
+Calibra
+o e gerenciamento de cores baseado na norma ISO 12647.2026-02-19T16:47:18.167Z2026-02-19T16:47:18.16
+f9f9e183-d01e-4963-b94d-7615764b6f357acab91367fe83a66d6c806f4efb2c02234fa735
+HConfigura
+o da Sa
+Output
+: caminhos de rede para o TIFF e limites de m
+dia de chapa.2026-02-19T16:47:18.163Z2026-02-19T16:47:18.163Z
+ee65205e-5093-4fbe-8554-0d6125b761e57acab91367fe83a66d6c806f4efb2c02234fa735
+Ajustes de ret
+cula: liniaturas
+ngulos e tipos de ponto 
+ptico
+.2026-02-19T16:47:18.157Z2026-02-19T16:47:18.157Z
+6b0090e7-7004-4586-8851-be26e4e7395f7acab91367fe83a66d6c806f4efb2c02234fa7355
+Gerenciamento de Cores no RIP: preserva
+o de pretos 100
+ e simula
+o de perfis 
+Fogra
+.2026-02-19T16:47:18.150Z2026-02-19T16:47:18.150Z
+3f38dab7-3113-42a7-a439-5c28f8c4c7817acab91367fe83a66d6c806f4efb2c02234fa73535
+Configura
+o do n
+ Render: par
+metros de Trapping e separa
+o de cores.2026-02-19T16:47:18.144Z2026-02-19T16:47:18.144Z
+5ca0b458-faf4-41f0-9ec3-121ce121d1497acab91367fe83a66d6c806f4efb2c02234fa735/E
+Explica
+o sobre o recurso de 
+Indefinido
+ na imposi
+o para permitir salvar o Job sem montagem final.2026-02-19T16:47:18.141Z2026-02-19T16:47:18.141Z
+4918567c-c4cc-45cc-96d9-b91e705948bd7acab91367fe83a66d6c806f4efb2c02234fa735-
+metros de ajuste de p
+gina: centraliza
+o do PDF na montagem.2026-02-19T16:47:18.135Z2026-02-19T16:47:18.135Z
+47e95df0-5ef6-4567-9e88-e7905be620847acab91367fe83a66d6c806f4efb2c02234fa735
+Configura
+o do n
+ de Imposi
+Impose
+ e Run List 
+banco de p
+ginas
+.2026-02-19T16:47:18.131Z2026-02-19T16:47:18.131Z
+392e0b65-f2be-4add-8f9e-48b437e498572cfb7f6679355bd01d586bca3687f5376fd9c50bR
+Introdu
+ Imposi
+o: Vis
+o geral das abas de P
+ginas e Produtos.2026-02-19T22:10:29.256Z2026-02-19T22:10:29.256Z
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e808u0
+edaa82351b2bb5ab9415f6c432b6f53641c5e808J8
+edaa82351b2bb5ab9415f6c432b6f53641c5e808Gap
+edaa82351b2bb5ab9415f6c432b6f53641c5e808E
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e8087
+edaa82351b2bb5ab9415f6c432b6f53641c5e8083l
+edaa82351b2bb5ab9415f6c432b6f53641c5e8082
+edaa82351b2bb5ab9415f6c432b6f53641c5e808/5
+e1b1c0289f1e5bce5f1fb124205463f97e378c74
+e1b1c0289f1e5bce5f1fb124205463f97e378c74
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+d18a13283cf4d3b24368f01b8402a31b72e82b73
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+edaa82351b2bb5ab9415f6c432b6f53641c5e808Y
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039ix
+e1b1c0289f1e5bce5f1fb124205463f97e378c74
+e1b1c0289f1e5bce5f1fb124205463f97e378c74
+e1b1c0289f1e5bce5f1fb124205463f97e378c74W
+e1b1c0289f1e5bce5f1fb124205463f97e378c74Q
+e1b1c0289f1e5bce5f1fb124205463f97e378c74NC
+e1b1c0289f1e5bce5f1fb124205463f97e378c74L
+e1b1c0289f1e5bce5f1fb124205463f97e378c74
+edaa82351b2bb5ab9415f6c432b6f53641c5e808U
+edaa82351b2bb5ab9415f6c432b6f53641c5e808S
+edaa82351b2bb5ab9415f6c432b6f53641c5e808L
+edaa82351b2bb5ab9415f6c432b6f53641c5e808K
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039n
+ed95700a659941e0368d1d7e36936d69311df039g
+ed95700a659941e0368d1d7e36936d69311df039e
+ed95700a659941e0368d1d7e36936d69311df039V
+ed95700a659941e0368d1d7e36936d69311df039S
+ed95700a659941e0368d1d7e36936d69311df039E
+ed95700a659941e0368d1d7e36936d69311df039B
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df0399
+ed95700a659941e0368d1d7e36936d69311df0397w8
+ed95700a659941e0368d1d7e36936d69311df0391
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ed95700a659941e0368d1d7e36936d69311df039
+ef2beed1-0acd-47e3-ae29-023ffbb22177
+d92ec7d6-baf5-49d9-af39-bd44bb39dc95
+Td7df2ae1-f2b0-4785-b648-ae4826f897d5
+e2e6918e-6eae-4a82-97d1-f504bc8fe10c
+ffcb1ead-9ac9-414e-a12b-8725c641044b
+ff5d90d2-f6a1-43d2-8c89-6191a03327a6
+feb8c6c6-6e24-44c5-af82-23f892d3709f
+fdc67b3e-57f0-4047-9a31-ff6d3321adce
+Rfc3abfb6-0335-41f3-85bb-c312b330049e
+fbc7c48c-2378-4ce2-bef4-a2f1700bd36c
+fb346bd9-e449-4a89-89b9-6854ac4e7d34
+faedf1ef-3a44-459b-adb2-3cdf6e7120c0
+f9f9e183-d01e-4963-b94d-7615764b6f35
+f96e9076-a27e-46ba-b8b2-4b31de50fd1f
+f7986d27-ab44-4f4c-840a-0fb1c383896d
+Rf6b75388-07ed-4a4c-9c74-547855799ca0
+f5cf08fa-670f-4fa8-9adc-dbb5cbbaa47d/
+f4680d21-0ba2-4bea-9a3b-42541742df15
+Rf41ea89f-91fe-4357-8ea5-098d37394be5D
+f3cb6c37-3859-4721-a0b0-fb5cd37a183a
+f3bd5f09-b2b2-4524-8dca-39b2211a5856e
+f201acd3-43b7-4551-9d37-ee620ebceccd
+f02972e7-af67-410a-8688-430829274d30
+eecff83b-6407-40fb-9b03-c5356c7d64ac
+ee65205e-5093-4fbe-8554-0d6125b761e5
+ea7ba224-3923-415e-b771-edc6bc9dee2b
+e7d103f5-ae75-431f-9ca7-3a2eb6d7e4fdV
+e7a3c014-ec2f-4b63-ac01-ae1dc2906829
+e7420705-ddc4-4bba-b431-b06891a3a4101
+e6953695-890e-400e-9634-dd9292ac3747i
+e5b90bca-439f-415a-b04f-a50411e10401W
+e4069311-9fd4-49e3-94fe-3270f12380bc
+e3a8bbdd-9a8e-448e-9da7-83878314d6ea
+e3841387-24cc-438c-b6ff-635b0926009c
+e2f5d8e1-8274-42f9-826e-d0c45342be44
+Re18d0750-6c8b-4d32-bf3d-35fec5cb86a1
+e186c9c7-0297-42ec-a2d9-215c2d6e98c3
+de10f737-85eb-4200-973c-b975b7d25b70
+dc13df6f-059b-4ef6-8d02-62d125caa076
+dc004f7e-23f9-4cf7-9824-de513943268a
+Rdaf5fb79-a061-4823-8639-5b1263cc6a04M
+da45d006-656b-48b2-b8c9-90de19e7ea10
+d91c0d32-6257-4fc2-8427-3c624706c5d5
+d8fc87fe-74c0-4806-a1e2-665fdf3fb044o
+d7d49954-6ed4-46e3-8275-a7f0b08b3048d
+d7b6ad4a-9b06-4656-8b19-06e978678679
+d771bdf2-62c2-400f-bba9-5d2aa3b1cfd5Q
+d73d3f75-b621-40ce-8bc3-ad0ed9c3aff5
+d5d18a4e-9be2-46d4-b19a-ac397a163614y
+d47a7576-6571-42c7-9f03-cba5c3b99f74
+ef2beed1-0acd-47e3-ae29-023ffbb221776410ef300ce2e203af8dfcf199f73e1a4dc5de82
+:Pteste 22026-02-20T16:17:31.745Z2026-02-20T16:17:31.745Z
+371eab8f-911b-49bf-89e2-17be5809d28d6410ef300ce2e203af8dfcf199f73e1a4dc5de82
+teste2026-02-20T16:17:27.361Z2026-02-20T16:17:27.361Z
+70997fc0-6f91-42dc-9262-2505d42f997ca6382891f571df0f351b893f4f60f7e6a2a80f93
+Test Empty String2026-02-19T23:42:30.136Z2026-02-19T23:42:30.136Z
+2572a70c-0b1a-4f38-b3ac-8868ef51858da6382891f571df0f351b893f4f60f7e6a2a80f93
+Test Undefined2026-02-19T23:40:36.332Z2026-02-19T23:40:36.332Z
+9d58ca31-2447-4e86-ac1e-0d6da6ae9639660406e34a78b29ad78179537367d22219851773
+Discuss
+cnica sobre o motor de dest
+9d58ca31-2447-4e86-ac1e-0d6da6ae96392cfb7f6679355bd01d586bca3687f5376fd9c50b
+Discuss
+cnica sobre o motor de destila
+Normalize
+ vs. Distiller cl
+ssico.2026-02-19T22:10:29.273Z2026-02-19T22:10:29.273Z
+d92ec7d6-baf5-49d9-af39-bd44bb39dc952cfb7f6679355bd01d586bca3687f5376fd9c50b
+Manuten
+sica: Limpeza de trabalhos antigos e arquivamento.2026-02-19T22:10:29.268Z2026-02-19T22:10:29.268Z
+2f00b864-8ad8-4ae5-bf9c-1ca72c9e7a772cfb7f6679355bd01d586bca3687f5376fd9c50bw
+XDiferen
+a entre prova digital de layout e prova de contrato.2026-02-19T22:10:29.265Z2026-02-19T22:10:29.265Z
+b552ed93-5805-4927-844f-f0fcc299d4e32cfb7f6679355bd01d586bca3687f5376fd9c50b
+Gerenciamento de Sa
+da: Configura
+o de dispositivos CTP e filas de grava
+o.2026-02-19T22:10:29.260Z2026-02-19T22:10:29.260Z
+392e0b65-f2be-4add-8f9e-48b437e498572cfb7f6679355bd01d586bca3687f5376fd9c50bR
+Introdu
+ Imposi
+o: Vis
+o geral das abas de P
+ginas e Produtos.2026-02-19T22:10:29.256Z2026-02-19T22:10:29.256Z
+5480519a-e17e-4ba2-97f0-59a7d6a007ca2cfb7f6679355bd01d586bca3687f5376fd9c50bEF
+Visualiza
+o de Resultados: Uso do visualizador raster para conferir separa
+o de cores.2026-02-19T22:10:29.252Z2026-02-19T22:10:29.252Z
+09673bea-316d-4aeb-a1ef-59f66ae25ad32cfb7f6679355bd01d586bca3687f5376fd9c50b
+PGerenciamento de Fontes: Importa
+o e substitui
+o de fontes no servidor.2026-02-19T22:10:29.246Z2026-02-19T22:10:29.246Z
+2a267627-9fb5-4bb3-a4b9-5958518ce0c82cfb7f6679355bd01d586bca3687f5376fd9c50b.
+Normaliza
+Normalize
+: Convers
+o de PDFs e verifica
+o de integridade.2026-02-19T22:10:29.241Z2026-02-19T22:10:29.241Z
+8e3855ea-bc96-4390-91d0-98d886a7c4d52cfb7f6679355bd01d586bca3687f5376fd9c50b&
+XMonitoramento de Status: Identificando arquivos em espera
+ erro ou processamento.2026-02-19T22:10:29.236Z2026-02-19T22:10:29.236Z
+d7df2ae1-f2b0-4785-b648-ae4826f897d52cfb7f6679355bd01d586bca3687f5376fd9c50b 
+dulo de Entrada: Configura
+o de Hot Folders e submiss
+o manual de PDFs.2026-02-19T22:10:29.230Z2026-02-19T22:10:29.230Z
+b5350b48-3187-43ec-9b63-cd49261817052cfb7f6679355bd01d586bca3687f5376fd9c50b
+Fluxo de Trabalho 
+Plano
+: Entrada de arquivos
+ Normaliza
+o e Renderiza
+o.2026-02-19T22:10:29.226Z2026-02-19T22:10:29.226Z
+c5ef3ec9-f7e8-4af8-a4c6-c1cf853d27ea2cfb7f6679355bd01d586bca3687f5376fd9c50b
+hO conceito de 
+Tickets
+: Como as configura
+es de processamento s
+o salvas.2026-02-19T22:10:29.218Z2026-02-19T22:10:29.218Z
+173d1de3-0001-49d3-939c-c8f2cec142492cfb7f6679355bd01d586bca3687f5376fd9c50b
+o do primeiro trabalho: Definindo OS
+ Cliente e Nome do Job.2026-02-19T22:10:29.214Z2026-02-19T22:10:29.214Z
+6145e3c2-7d9b-4fc3-a10a-25e2468678432cfb7f6679355bd01d586bca3687f5376fd9c50b
+Configura
+o de Prefer
+ncias de Usu
+rio e idioma da interface.2026-02-19T22:10:29.206Z2026-02-19T22:10:29.206Z
+71b4be01-0dcd-4cd6-9f87-1f5b0a65ac2a2cfb7f6679355bd01d586bca3687f5376fd9c50b
+Interface Principal: Navega
+o pelas janelas de Jobs
+ Planos e Resultados.2026-02-19T22:10:29.186Z2026-02-19T22:10:29.186Z
+e268ea9941f597c9a89de5b12887a2f1556c4f662025 Mes11 24 9H00 - Apogee - Aula Sem2 1Dia T.mp4mp42025 Me
+s11 24 9H00   Apogee   Aula Sem2 1Dia T
+9BID2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+7bfa6cbe0cc416804032fb695f2befdaa284ef832025 Mes11 24 9H00 - Apogee - Aula Sem2  1Dia M.mp4mp42025 M
+es11 24 9H00   Apogee   Aula Sem2  1Dia M
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+76021544fd9c4d32a0e8c306dea32675043362432025 Mes11 19 13H02 - Apogee - Config Email 
+Franklin
+.mp4mp42025 Mes11 19 13H02   Apogee   Config Email 
+Franklin
+/2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+cd9a153d3fcb091c1318596a6e8db401cda38a702025 Mes11 07 13H30 - Apogee - Aula Sem1 5Dia M.mp4mp42025 M
+es11 07 13H30   Apogee   Aula Sem1 5Dia M
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+510c84dbcc0e46b9e4e9bd633822e2f55ea288422025 Mes11 06 17H56 - Apogee - Aula Sem1 4Dia T.mp4mp42025 M
+es11 06 17H56   Apogee   Aula Sem1 4Dia T
+aK /.
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+07f21767cb2aa02f63b58da23aa42232c6fc41e92025 Mes11 06 14H26 - Apogee - Aula Sem1 4Dia M.mp4mp42025 M
+es11 06 14H26   Apogee   Aula Sem1 4Dia ME
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+2ef130f7f81a52d4eabd3c6f2b673ca8797fd0d52025 Mes11 06 11H59 - Apogee - Aula Sem1 4Dia M.mp4mp42025 M
+es11 06 11H59   Apogee   Aula Sem1 4Dia M
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+426bd299e5481ca4bb4e433e74ac9b3cc96092f92025 Mes11 05 18H30 - Apogee - Aula Sem1 3Dia T.mp4mp42025 M
+es11 05 18H30   Apogee   Aula Sem1 3Dia T
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+9828c068f5109e47d396ac98870982213c1e83272025 Mes11 05 13H30 - Apogee - Aula Sem1 3Dia M.mp4mp42025 M
+es11 05 13H30   Apogee   Aula Sem1 3Dia M0
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+1c97b535a8a24ee95b245b5527e4f8b2a652e87f2025 Mes11 04 18h30 - Apogee - Aula sem1 2dia t.mp4mp42025 M
+es11 04 18h30   Apogee   Aula sem1 2dia t
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+660406e34a78b29ad78179537367d222198517732025 Mes11 03 17H10 - Apogee - Aula Sem1 1Dia T 
+Intro
+.mp4mp42025 Mes11 03 17H10   Apogee   Aula Sem1 1Dia T 
+Intro
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+06df3d5483769de79b5261acdc38f1588c4f7df12025 Mes10 29 16H31 - Apogee - Configs Iniciais E Portal 
+Franklin
+.mp4mp42025 Mes10 29 16H31   Apogee   Configs Iniciais E Portal 
+Franklin
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+6410ef300ce2e203af8dfcf199f73e1a4dc5de822025 Mes10 14 13H31 - Apogee Instala
+ao Server 
+Felipe
+.mp4mp42025 Mes10 14 13H31   Apogee Instala
+ao Server 
+Felipe
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+9c72b4c9ef8668ec818c458a0488f45ff705fab32025 Mes10 10 17H05 - Instala
+Franklin
+.mp4mp42025 Mes10 10 17H05   Instala
+Franklin
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+c2f1dcd1fa6a43c70172c049908ecfb9a6bcafb82025 Mes10 01 20H09 - Aula - Testes Grav 
+Felipe
+.mp4mp42025 Mes10 01 20H09   Aula   Testes Grav 
+Felipe
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+887b5f9901c8b65e0253375eb8a61434e01a7b832025 Mes09 03 10H12 - Cip3 
+.mp4mp42025 Mes09 03 10H12   Cip3 
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+2cd13d182264e98e31231ff61eb15b319f22083d2025 Mes08 13 10H06 - Presite 
+.mp4mp42025 Mes08 13 10H06   Presite 
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+a5d157bd0de0a5cd10ed5eb09b243d169a6cbf412025 Mes06 17 15H02 - Poc.mp4mp42025 Mes06 17 15H02   Poc_fH
+O2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+00e20450-e127-4495-b642-dbb55b4b3a24teste 12026-02-20T16:30:07.482ZApogee
+0547ea52-13cf-4612-bf22-513c41c5cd54teste 22026-02-20T16:30:N
+0547ea52-13cf-4612-bf22-513c41c5cd54teste 22026-02-20T16:30:47.392ZApogee
+0547ea52-13cf-4612-bf22-513c41c5cd54
+00e20450-e127-4495-b642-dbb55b4b3a24
+teste 2
+teste 1
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Resolu
+o de erros do instalador cliente e gest
+o de compartilhamentos de rede.
+ed95700a659941e0368d1d7e36936d69311df039g
+Impacto de marcas que extrapolam o papel no dimensionamento final do PDF.
+ed95700a659941e0368d1d7e36936d69311df039n
+XGravador de Marcas: Regras para marcas autom
+ticas baseadas no tipo de impressora.
+ed95700a659941e0368d1d7e36936d69311df039E
+Diferen
+a entre sa
+das TIF e PDF e o uso do Export Root para digital.
+ed95700a659941e0368d1d7e36936d69311df039B
+Configura
+o e cadastro de novos formatos de papel no Vis
+o do Sistema.
+ed95700a659941e0368d1d7e36936d69311df039
+Monitoramento de mem
+ria do servidor e reinicializa
+o de processos 
+ travados.
+ed9570
+ed95700a659941e0368d1d7e36936d69311df0399
+0Gerenciamento de prioridades de processamento e impacto na fila de trabalhos.
+ed95700a659941e0368d1d7e36936d69311df0397w8Impacto de arquivos mal estruturados 
+ Powerclip
+ no desempenho do Preflight.
+ed95700a659941e0368d1d7e36936d69311df0391
+Verifica
+cnica de caixas de PDF 
+ Media
+ via Acrobat.
+ed95700a659941e0368d1d7e36936d69311df039
+Ajuste e centraliza
+o do formato original do PDF ao formato final de imposi
+ed95700a659941e0368d1d7e36936d69311df039
+HComando Fill: Preenchimento autom
+tico de toda a montagem com uma 
+nica p
+gina.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Processamento de Preflight Normalize e monitoramento de carga de trabalho.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Conceitos avan
+ados de visibilidade e colabora
+o no Portal de Aprova
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+XInterface de edi
+o: comportamento din
+mico das abas de configura
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Diferen
+a estrutural entre Order e Job e nomenclatura de servi
+edaa82351b2bb5ab9415f6c432b6f53641c5e808u0Licen
+as do portal de aprova
+o e gerenciamento de contas de usu
+rios.
+ed95700a659941e0368d1d7e36936d69311df039
+8Fluxo de exporta
+o de 
+PDF de Chapa
+: Alternativa para bir
+s externos com atributos de CTP.
+ed95700a659941e0368d1d7e36936d69311df039V
+o de acess
+rios ao PDF: Bordas
+ marcas de p
+gina e escalas via renderiza
+ed95700a659941e0368d1d7e36936d69311df039S
+A fun
+o do n
+ de Renderiza
+o em fluxos de exporta
+o para coletar atributos.
+ed95700a659941e0368d1d7e36936d69311df039e
+Personaliza
+o de marcas vari
+veis: Inclus
+o de OS
+ Nome do Job e Descri
+edaa82351b2bb5ab9415f6c432b6f53641c5e8087
+0Replica
+o de backups do banco de dados e pastas de servi
+ECO3 files
+edaa82351b2bb5ab9415f6c432b6f53641c5e8083l
+Procedimentos de download e instala
+o de atualiza
+es autom
+ticas de software.
+edaa82351b2bb5ab9415f6c432b6f53641c5e8082
+Gerenciamento do banco de dados PostgreSQL e do Update Manager.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808/5
+Estrutura de pastas do sistema 
+Echo 3 DVD
+ e riscos de altera
+o de nomenclatura.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Tratamento de erros de dimensionamento de chapa e limites de m
+dia de sa
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Uso de vari
+veis de sistema e configura
+o da raiz do Hot Folder 
+Hot Folder Root
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+o entre Par
+metros e Templates e comportamento de Hot F
+ed95700a659941e0368d1d7e36936d69311df039
+Identifica
+o de gargalos e travamentos no est
+gio de verifica
+o de arquivos 
+Preflight
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Gerenciamento de filas de renderiza
+o e libera
+o manual de arquivos TIFF.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Interpreta
+o de 
+cones de status do fluxo 
+ Export
+ Portal
+6ed95700a659941e0368d1d7e36936d69311df039Apogee/2025 Mes11 24 9H00 - Apogee - Aula Sem2 1Dia T.mp4mp
+4Apogee - Aula Sem2 1Dia T 2025 Mes11 24 9H00
+9BID2026-02-14T05:15:43.004Z2026-02-20T15:47:16.148ZEsta aula do treinamento t
+cnico do sistema Apogee 
+Semana 2
+ Dia 1 - Tarde
+ concentrou-se nos fluxos avan
+ados de imposi
+o editorial e na gest
+cnica do banco de dados do sistema. O conte
+do explorou detalhadamente os cinco ciclos essenciais para completar uma imposi
+ as regras de encaderna
+brochura vs. grampo
+ e a l
+gica de montagem de cadernos complexos. Al
+m disso
+ houve um aprofundamento na arquitetura t
+cnica
+ abordando processos de manuten
+o autom
+tica 
+Job Housekeeping
+ replica
+o de banco de dados e resolu
+o de travamentos de processos no servidor. A aula tamb
+m ensinou a personaliza
+o de marcas din
+micas e a utiliza
+o estrat
+gica do n
+ de renderiza
+o para adicionar metadados e funcionalidades a arquivos PDF destinados 
+ exporta
+o digital.4a621175c238931b4410d8b520b21c4a5a6cb04d-1771527106967.png
+9afce3ff75e744a418ab5a095838fe9ead6e0967Apogee/2025 Mes11 19 13H02 - Apogee - Config Email 
+Franklin
+.mp4mp4Apogee - Config Email 
+Franklin
+ 2025 Mes11 19 13H02Aul
+/2026-02-14T05:02:17.543Z2026-02-20T15:47:16.147ZEsta reuni
+o de alinhamento t
+cnico do sistema Apogee focou na resolu
+o de pend
+ncias para a integra
+o das impressoras digitais e na configura
+o do portal de aprova
+o. O conte
+do abordou a necessidade de testes de comunica
+o de rede 
+portas e protocolos
+ com destaque para os desafios encontrados no protocolo JDF e na ferramenta Submit Test Tools. Al
+m disso
+ houve uma discuss
+o estrat
+gica sobre o fluxo de trabalho
+ comparando a integra
+o total do Apogee com a estrutura anterior do Speedflow
+ e o planejamento para a segunda semana de treinamento
+ que priorizar
+ a automa
+o e o esclarecimento de d
+vidas operacionais.4a621175c238931b4410d8b520b21c4a5a6cb04d-1771527106967.png
+2babf0647a04bb345d4a236e9c08da9510feadb8Apogee/2025 Mes11 07 13H30 - Apogee - Aula Sem1 5Dia M.mp4mp
+42025 Mes11 07 13H30   Apogee   Aula Sem1 5Dia M
+2026-02-14T03:03:59.278Z2026-02-20T15:47:16.147Z4a621175c238931b4410d8b520b21c4a5a6cb04d-17715271069
+67.png
+c2076d72e85f4a9d0817b9e0a0d38a601c408bbeApogee/2025 Mes11 06 17H56 - Apogee - Aula Sem1 4Dia T.mp4mp
+4Apogee - Aula Sem1 4Dia T 2025 Mes11 06 17H56
+aK /.
+2026-02-14T01:27:24.782Z2026-02-20T15:47:16.147ZEsta aula do treinamento t
+cnico do sistema Apogee 
+Dia 4 - Tarde
+ focou na normaliza
+o e corre
+o de arquivos PDF
+ detalhando o uso do m
+dulo de Preflight para garantir a integridade dos arquivos antes da produ
+o. Foram discutidos os padr
+es da ind
+stria estabelecidos pelo Ghent Workgroup e as diferen
+cnicas entre as vers
+es de PDF/X 
+ X-4 e X-6
+ com 
+nfase no suporte a transpar
+ncias e perfis de cores. A aula tamb
+m demonstrou a automa
+o via 
+Modelos R
+pidos
+ para tarefas como convers
+o de textos em curvas
+ cria
+o de sangrias espelhadas e divis
+o de p
+ginas. Por fim
+ foram abordados t
+picos de editorial avan
+ como a configura
+o de capas
+lculo autom
+tico de lombadas e fluxos de sa
+da simult
+neos para CTP e Prova Digital.4a621175c238931b4410d8b520b21c4a5a6cb04d-1771527106967.png
+3e4ae62195bce997a83e95b86d8f3ba28c521c8bApogee/2025 Mes11 06 14H26 - Apogee - Aula Sem1 4Dia M.mp4mp
+42025 Mes11 06 14H26   Apogee   Aula Sem1 4Dia ME
+2026-02-14T00:51:11.116Z2026-02-20T15:47:16.147Z4a621175c238931b4410d8b520b21c4a5a6cb04d-17715271069
+67.png
+8a8c6056b4601c12e1475f670782217e187d51c7Apogee/2025 Mes11 06 11H59 - Apogee - Aula Sem1 4Dia M.mp4mp
+4Apogee - Aula Sem1 4Dia M 2025 Mes11 06 11H59
+2026-02-13T23:21:27.624Z2026-02-20T15:47:16.147Z4a621175c238931b4410d8b520b21c4a5a6cb04d-17715271069
+67.png
+8a8c6056b4601c12e1475f670782217e187d51c7
+gica de ancoragem din
+mica de marcas em rela
+s bordas da chapa.W
+a6382891f571df0f351b893f4f60f7e
+8a8c6056b4601c12e1475f670782217e187d51c7
+UXUso de vari
+veis de sistema 
+8a8c6056b4601c12e1475f670782217e187d51c7x
+Configura
+o de m
+ltiplas sa
+das: CTP e Prova Digital rasterizada 
+PDF Proofer
+8a8c6056b4601c12e1475f670782217e187d51c7tMpInclus
+o de encartes e marcadores de p
+gina no fluxo editorial.T
+8a8c6056b4601c12e1475f670782217e187d51c7lV
+Multi-produtos: Rodar capas de dois materiais diferentes na mesma montagem/chapa.S
+7bfa6cbe0cc416804032fb695f2befdaa284ef83U
+PDiferen
+as entre Imposi
+o Manual e Auto-Impose em fluxos automatizados.
+7bfa6cbe0cc416804032fb695f2befdaa284ef83S
+Evolu
+o hist
+rica da imposi
+o em Hot Tickets 
+o 7 vs. Vers
+8a8c6056b4601c12e1475f670782217e187d51c7g
+Recurso para ajustar automaticamente o tamanho da p
+gina da imposi
+o ao PDF do cliente.Rz
+8a8c6056b4601c12e1475f670782217e187d51c7dW
+o de capas com abas/orelhas e ajuste autom
+tico de pagina
+8a8c6056b4601c12e1475f670782217e187d51c7aFXConfigura
+o de lombada 
+manual vs. autom
+ginas casadas.Ps
+8a8c6056b4601c12e1475f670782217e187d51c7
+Editorial Avan
+ado: Adi
+o de capas em materiais encadernados.O
+8a8c6056b4601c12e1475f670782217e187d51c7
+Ajustes individuais de ret
+ trapping e convers
+o de cores no fluxo misto.N
+8a8c6056b4601c12e1475f670782217e187d51c7W
+hFluxo Misto: Gerenciamento de cadernos que saem em
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Personaliza
+o de fluxos de trabalho para demandas de produ
+o padronizadas.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808Y
+Configura
+o de esquemas de dobra e par
+metros t
+cnicos do Auto-Impose.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808U
+PDiferen
+as entre Imposi
+o Manual e Auto-Impose em fluxos automatizados.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808S
+Evolu
+o hist
+rica da imposi
+o em Hot Tickets 
+o 7 vs. Vers
+edaa82351b2bb5ab9415f6c432b6f53641c5e808L
+tica com Hot Tickets: convers
+o para tons de cinza
+ sangrias e fluxos de sa
+pidos.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808K
+xIntrodu
+o aos Hot Tickets 
+Modelos R
+pidos
+ e automa
+o de pr
+-impress
+edaa82351b2bb5ab9415f6c432b6f53641c5e808J8
+Interpreta
+o de 
+cones de status espec
+ficos ao n
+vel de trabalho 
+edaa82351b2bb5ab9415f6c432b6f53641c5e808GapMonitoramento da comunica
+o com impressoras digitais e 
+cones de status.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808E
+Message Border: alertas globais de erros do sistema e comunica
+o de rede.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Resolu
+o de erros do instalador cliente e gest
+o de compartilhamentos de rede.
+edaa82351b2bb5ab9415f6c432b6f53641c5e8087
+0Replica
+o de backups do banco de dados e pastas de servi
+ECO3 files
+edaa82351b2bb5ab9415f6c432b6f53641c5e8083l
+Procedimentos de download e instala
+o de atualiza
+es autom
+ticas de software.
+edaa82351b2bb5ab9415f6c432b6f53641c5e8082
+Gerenciamento do banco de dados PostgreSQL e do Update Manager.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808/5
+Estrutura de pastas do sistema 
+Echo 3 DVD
+ e riscos de altera
+o de nomenclatura.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Tratamento de erros de dimensionamento de chapa e limites de m
+dia de sa
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Arquitetura T
+cnica: Datastore
+ fragmenta
+o de arquivos 
+prefixo J
+ e banco de dados.
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+Uso de vari
+veis de sistema e configura
+o da raiz do Hot Folder 
+Hot Folder Root
+edaa82351b2bb5ab9415f6c432b6f53641c5e808
+o entre Par
+metros e Templates e comportamento de Hot Folders.
+Apogee/2026 Mes02 05 16H05- Apogee - Aula Sem3 4Dia M.mp4
+Apogee/2026 Mes02 05 15H59 - Apogee - Aula Sem3 4Dia M.mp4
+Apogee/2026 Mes02 05 14H03 - Apogee - Aula Sem3 4Dia M.mp4
+Apogee/2026 Mes02 05 13H59 - Apogee - Aula Sem3 4Dia M.mp4
+Apogee/2026 Mes02 05 11H08 - Apogee - Aula Sem3 4Dia M.mp4
+Apogee/2026 Mes02 05 09H38 - Apogee - Aula Sem3 4Dia M.mp4
+Apogee/2026 Mes02 04 13H59 - Apogee - Aula Sem3 3Dia T.mp4
+Apogee/2026 Mes02 04 10H02 - Apogee - Aula Sem3 3Dia M.mp4
+Apogee/2026 Mes02 03 14H38 - Apogee - Aula Sem3 2Dia M.mp4
+Apogee/2026 Mes02 03 14H34 - Apogee - Aula Sem3 2Dia M.mp4
+Apogee/2026 Mes02 02 15H59 - Apogee - Aula Sem3 1Dia T.mp4z
+Apogee/2026 Mes02 02 14H32 - Apogee - Aula Sem3 1Dia T.mp4y
+Apogee/2026 Mes02 02 14H23 - Apogee - Aula Sem3 1Dia T.mp4x5
+Apogee/2025 Mes12 05 10H00 - Configs 
+Felipe
+.mp4w
+Apogee/2025 Mes11 27 14H00 - Apogee - Aula Sem2 4Dia T.mp4v
+Apogee/2025 Mes11 27 09H00 - Apogee - Aula Sem2 4Dia M.mp4u
+Apogee/2025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia T.mp4t
+Apogee/2025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia M2.mp4s
+Apogee/2025 Mes11 26 09H00 - Apogee - Aula Sem2 3Dia M1.mp4r
+Apogee/2025 Mes11 25 9H00 - Apogee - Aula Sem2 2Dia M.mp4p
+Apogee/2025 Mes11 25 14H30 - Apogee - Aula Sem2 2Dia T.mp4q
+EApogee/2025 Mes11 24 9H00 - Apogee - Aula Sem2 1Dia T.mp4n
+Apogee/2025 Mes11 24 9H00 - Apogee - Aula Sem2  1Dia M.mp4o
+Apogee/2025 Mes11 19 13H02 - Apogee - Config Email 
+Franklin
+.mp4m
+Apogee/2025 Mes11 07 13H30 - Apogee - Aula Sem1 5Dia M.mp4l
+Apogee/2025 Mes11 06 17H56 - Apogee - Aula Sem1 4Dia T.mp4k
+Apogee/2025 Mes11 06 14H26 - Apogee - Aula Sem1 4Dia M.mp4j
+Apogee/2025 Mes11 06 11H59 - Apogee - Aula Sem1 4Dia M.mp4i
+Apogee/2025 Mes11 05 18H30 - Apogee - Aula Sem1 3Dia T.mp4c
+Apogee/2025 Mes11 05 13H30 - Apogee - Aula Sem1 3Dia M.mp4h
+2ffb8816d37d1a0946407982cb3abc4cac8d87f32026 Mes02 05 16H05- Apogee - Aula Sem3 4Dia M.mp4mp42026 Me
+s02 05 16H05  Apogee   Aula Sem3 4Dia M
+h2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z
+c725a500fcb5b5320b47b5cf534e3139f5e85b4d2026 Mes02 05 15H59 - Apogee - Aula Sem3 4Dia M.mp4mp42026 M
+es02 05 15H59   Apogee   Aula Sem3 4Dia M
+2026-02-25T22:59:25.746Z2026-02-25T22:59:25.746Z

@@ -1,0 +1,1 @@
+ALTER TABLE markers ADD COLUMN group_name TEXT DEFAULT NULL;

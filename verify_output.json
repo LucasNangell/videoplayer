@@ -1,0 +1,17 @@
+{
+  "statusCode": 200,
+  "total": 46,
+  "firstItem": {
+    "id": "6410ef300ce2e203af8dfcf199f73e1a4dc5de82",
+    "path": "2025 Mes10 14 13h31 - Apogee Instalaçao Server (Felipe).mp4",
+    "type": "mp4",
+    "title": "2025 Mes10 14 13h31   Apogee Instalaçao Server (Felipe)",
+    "description": null,
+    "transcription_path": null,
+    "duration_ms": 8705133,
+    "size_bytes": 825998389,
+    "playback_url": "/media/2025%20Mes10%2014%2013h31%20-%20Apogee%20Instala%C3%A7ao%20Server%20(Felipe).mp4",
+    "created_at": "2026-02-13T16:06:34.191Z",
+    "updated_at": "2026-02-13T16:06:34.191Z"
+  }
+} 

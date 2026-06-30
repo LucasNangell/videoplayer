@@ -1,0 +1,35 @@
+{
+  "tables": [
+    "schema_migrations",
+    "sqlite_sequence",
+    "videos",
+    "markers"
+  ],
+  "videos": [
+    {
+      "id": "fa3113c1691f23a68ce210924e91e699ef8508cd",
+      "path": "2025 Mes06 12 18h18 - PoC - Teste Grav.mp4",
+      "title": "2025 Mes06 12 18h18   PoC   Teste Grav"
+    },
+    {
+      "id": "09229e54ed672be676114c87c2bce4b69494d038",
+      "path": "Otimizados/2025 Mes06 12 18H18 - Poc - Teste Grav.mp4",
+      "title": "2025 Mes06 12 18H18   Poc   Teste Grav"
+    },
+    {
+      "id": "4f6b15c49c5c6f170b2402b785db9c5f6d1b4a14",
+      "path": "2025 Mes06 17 09h08 - PoC.mp4",
+      "title": "2025 Mes06 17 09h08   PoC"
+    },
+    {
+      "id": "5e0b2035b67feb15dc3829698dca647778b65f39",
+      "path": "Otimizados/2025 Mes06 17 09H08 - Poc.mp4",
+      "title": "2025 Mes06 17 09H08   Poc"
+    },
+    {
+      "id": "a5d157bd0de0a5cd10ed5eb09b243d169a6cbf41",
+      "path": "2025 Mes06 17 15h02 - PoC.mp4",
+      "title": "2025 Mes06 17 15h02   PoC"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+Checking for transcripts in: G:\Laboratorio\Equipamentos\Apogee Workflow\Videos Meeting\Transcriptions
+Found 1 .txt files
+ - 2025 Mes08 13 10h06 - Presite (ECO3)_transcricao.txt
